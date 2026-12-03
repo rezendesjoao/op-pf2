@@ -10,6 +10,12 @@ import { PACOTES, clonar, funcao, paragrafos, saberQueSobe } from "./fabrica.mjs
  * A regra de cada classe é a oficial, sem mudança: o slug continua o mesmo, então os talentos de classe
  * oficiais e as características de classe continuam valendo. Só o nome e o texto de apresentação mudam.
  */
+/**
+ * O PF2e não tem ícone para estas três classes (usa o brasão genérico). Os do módulo foram pintados no mesmo
+ * estilo dos medalhões oficiais e ficam em assets/classes; a origem está em foundry/icones.
+ */
+const ICONES_PROPRIOS = ["comandante", "guardiao", "portador"];
+
 const classe = (chave, nomeOficial, nome, fantasia, naObra, momento, extra = "") =>
   clonar({
     chave,
@@ -17,6 +23,7 @@ const classe = (chave, nomeOficial, nome, fantasia, naObra, momento, extra = "")
     oficial: nomeOficial,
     alteracoes: {
       name: nome,
+      ...(ICONES_PROPRIOS.includes(chave) ? { img: `modules/op-pf2/assets/classes/${chave}.webp` } : {}),
       "system.description.value": paragrafos(
         `<strong>${fantasia}</strong>`,
         `<strong>Na obra:</strong> ${naObra}.`,

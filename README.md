@@ -1,6 +1,6 @@
 # Módulo de Foundry: One Piece PF2e
 
-O módulo `op-pf2` põe o homebrew dentro do sistema Pathfinder 2e do Foundry VTT. Versão 0.2.0, testada no Foundry 14.371 com o PF2e 8.7.2.
+O módulo `op-pf2` põe o homebrew dentro do sistema Pathfinder 2e do Foundry VTT. Versão 0.2.1, testada no Foundry 14.371 com o PF2e 8.7.2.
 
 ## O que ele entrega
 
@@ -41,6 +41,7 @@ A pasta do módulo é esta pasta. As ferramentas citadas como `foundry/...` (var
 | `op-pf2/regras` | os documentos em Markdown que viram o diário |
 | `op-pf2/scripts` | o código: construtor dos compêndios, configuração do cenário, restrições, ficha (`ficha.mjs`) e Belly (`belly.mjs`) |
 | `op-pf2/packs` | os compêndios já montados |
+| `op-pf2/assets/classes` | os ícones de Guardião, Comandante e Portador, que o PF2e não tem |
 | `op-pf2/traducoes/pt-BR` | traduções dos compêndios oficiais, lidas pelo Babele |
 | `op-pf2/lang/pt-BR.json` | textos da interface que a tradução da comunidade não tem |
 | `varredura` | lotes da tradução: o original (`lotes`), o traduzido (`saida`) e o glossário |

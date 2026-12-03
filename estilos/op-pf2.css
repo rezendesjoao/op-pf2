@@ -26,9 +26,9 @@ body.op-pf2-ficha .sheet.character .non-editable.gender {
   display: none !important;
 }
 
-/* A classe ocupa a linha inteira no lugar que era da divindade. */
-body.op-pf2-ficha .sheet.character .tab.character .abcd .detail.class {
-  grid-column: span 2;
+/* Sem a divindade, a classe fica ao lado da biografia e o separador sobe para perto dos campos. */
+body.op-pf2-ficha .sheet.character .tab.character .subsection.details > hr {
+  margin-top: 0.35rem;
 }
 
 /* A aba da Sociedade Pathfinder, na barra e na lista de abas. */
