@@ -1,18 +1,40 @@
 /** One Piece PF2e: ponto de entrada do módulo. */
 
 import { MODULO, idDe, uuid } from "./constantes.mjs";
-import { aplicarConfiguracao, desfazerConfiguracao, oferecerConfiguracao, registrarConfiguracoes } from "./configuracao.mjs";
+import {
+  aplicarConfiguracao,
+  desfazerConfiguracao,
+  oferecerConfiguracao,
+  oferecerPortugues,
+  registrarConfiguracoes,
+} from "./configuracao.mjs";
 import { conferirCompendios, construirCompendios } from "./construtor.mjs";
 import { filtrarNavegadorDeTalentos, instalarSecoesPorPersonagem, ocultarOficiaisDoSeletor } from "./restricoes.mjs";
+import { instalarFicha, removerPericiasDeMagia, trocarTextos, trocarTextosDaFicha } from "./ficha.mjs";
+import { instalarBelly, trocarTextosDeBelly } from "./belly.mjs";
 
 Hooks.once("init", () => {
   registrarConfiguracoes();
+  removerPericiasDeMagia();
   instalarSecoesPorPersonagem();
 });
 
-// No cenário, os Pontos Heroicos se chamam Pontos de Vontade.
 Hooks.once("i18nInit", () => {
-  foundry.utils.setProperty(game.i18n.translations, "PF2E.Actor.Resource.HeroPoints", "Pontos de Vontade");
+  // No cenário, os Pontos Heroicos se chamam Pontos de Vontade.
+  trocarTextos({ "PF2E.Actor.Resource.HeroPoints": "Pontos de Vontade" });
+  trocarTextosDaFicha();
+  trocarTextosDeBelly();
+});
+
+// Com o Babele ligado, o módulo entrega a tradução dos itens oficiais que a tradução da comunidade
+// (pathfinder-2e-pt-br) ainda não cobre: características e talentos das classes do cenário, ações e efeitos.
+Hooks.once("babele.init", (babele) => {
+  babele.register({ module: MODULO, lang: "pt-BR", dir: "traducoes/pt-BR" });
+});
+
+Hooks.once("setup", () => {
+  instalarFicha();
+  instalarBelly();
 });
 
 Hooks.once("ready", async () => {
@@ -23,6 +45,8 @@ Hooks.once("ready", async () => {
     ocultarOficiaisDoSeletor();
     filtrarNavegadorDeTalentos();
   }
+
+  oferecerPortugues();
 
   if (!game.user.isGM) return;
 

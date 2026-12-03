@@ -1,0 +1,44 @@
+{
+ "entries": {
+  "AHMUpMbaVkZ5A1KX": {
+   "name": "Efeito: Auxiliar",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Aid]</p>\n<p>Você recebe um bônus de circunstância no teste auxiliado com base no resultado do teste de Auxiliar do seu aliado.</p>"
+  },
+  "I9lfZUiCwMiGogVi": {
+   "name": "Efeito: Cobertura",
+   "description": "<p>Quando você está atrás de um obstáculo que poderia bloquear armas, proteger você contra explosões e tornar você mais difícil de detectar, você está atrás de cobertura. A cobertura padrão concede a você um bônus de circunstância de +2 na CA, nos salvamentos de Reflexos contra efeitos de área e nos testes de Furtividade para Esconder, Esgueirar ou de outra forma evitar a detecção. Você pode aumentar isso para cobertura maior usando a ação básica Obter Cobertura, aumentando o bônus de circunstância para +4. Se a cobertura for especialmente leve, normalmente quando é fornecida por uma criatura, você tem cobertura leve, que concede um bônus de circunstância de +1 na CA. Uma criatura com cobertura padrão ou cobertura maior pode tentar usar Furtividade para Esconder, mas a cobertura leve não é suficiente.</p>"
+  },
+  "EpvyTaklBQAOr1eT": {
+   "name": "Efeito: Desarmar (Bônus)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Disarm] por meio de Efeito Efêmero.</p>\n<p>Você recebe um bônus de circunstância de +2 para Desarmar.</p>"
+  },
+  "PuDS0DEq0CnaSIFV": {
+   "name": "Efeito: Desarmar (Sucesso)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Disarm]</p>\n<p>Você sofre uma penalidade de circunstância de –2 nos ataques usando o item alvo. Novas tentativas de Desarmar você recebem um bônus de circunstância de +2.</p>"
+  },
+  "ZXUOdZqUW22OX3ge": {
+   "name": "Efeito: Desviar Olhar",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Avert Gaze]</p>\n<p>Você recebe um bônus de circunstância de +2 nos salvamentos contra habilidades visuais que exigem que você olhe para uma criatura ou objeto, como o olhar petrificante de uma medusa.</p>"
+  },
+  "EMqGwUi3VMhCjTlF": {
+   "name": "Efeito: Patrulhar",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Scout]</p>\n<p>Você recebe um bônus de circunstância de +1 na sua jogada de iniciativa.</p>"
+  },
+  "VCSpuc3Tf3XWMkd3": {
+   "name": "Efeito: Seguir o Especialista",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Follow the Expert]</p>\n<p>Você pode somar o seu nível como bônus de proficiência ao teste de perícia associado, mesmo que seja destreinado. Além disso, você recebe um bônus de circunstância no seu teste de perícia com base na proficiência do seu aliado.</p>"
+  },
+  "wHWWHkjDXmJl4Ia6": {
+   "name": "Efeito: Situação Adversa para Subsistir",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Subsist]</p>\n<p>Você sofre uma penalidade de circunstância de –2 nos testes para Subsistir.</p>"
+  },
+  "TGGdM7XnjQkkijK7": {
+   "name": "Efeito: Tratar Doença",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Treat Disease]</p>\n<p>Você recebe um bônus ou penalidade de circunstância no seu próximo salvamento contra a doença.</p>"
+  },
+  "1FrAlPeNseApVrX3": {
+   "name": "Efeito: Tratar Veneno",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Treat Poison]</p>\n<p>Você recebe um bônus ou penalidade de circunstância no seu próximo salvamento contra o veneno.</p>"
+  }
+ }
+}

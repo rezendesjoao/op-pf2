@@ -18,7 +18,7 @@ O corpo humano neste mundo é uma caixa de surpresas. Gente de um metro e meio d
 | **Velocidade** | 25 pés (7,5 m) |
 | **Melhorias de Atributo** | Duas melhorias livres |
 | **Falha de Atributo** | Nenhuma |
-| **Idiomas** | Comum, mais idiomas adicionais em número igual a 1 + seu modificador de Inteligência (se positivo) |
+| **Idiomas** | O cenário não usa idiomas: todo mundo fala a mesma língua. |
 | **Traços** | Humano, Humanoide |
 
 Este bloco é idêntico ao do [Humano oficial](https://pf2.d20pfsrd.com/ancestry/human/). O que muda são as heranças e uma parte dos talentos.
@@ -228,7 +228,7 @@ Você aprendeu a lutar com o braço inteiro. Seu alcance com os braços passa a 
 
 - Golpes com o punho e com outros ataques desarmados feitos com as mãos ou os braços (o soco longo já tem esse alcance e não ganha mais);
 - as ações de Atletismo Desarmar, Empurrar, Reposicionar e Derrubar, quando feitas com uma mão livre;
-- magias e habilidades com distância de toque.
+- técnicas e habilidades com distância de toque.
 
 O alcance de armas empunhadas não muda.
 
@@ -288,4 +288,3 @@ Três personagens de 1º nível, só com as escolhas de ancestralidade:
 
 1. **Meio-Gigante em navio.** Um personagem de 2 × 2 quadrados em mapas de convés e corredores pode travar a mesa. Se travar, a saída oficial existe: uma herança que nasce Média e cresce por talento, como o Oni Form do Hungerseed.
 2. **Soco longo e chute longo.** São a parte mais forte do protótipo, principalmente para quem luta desarmado. Os freios escolhidos foram a mão livre no soco e o alcance só no próprio turno no chute. Vale observar em jogo se ficaram no ponto.
-3. **Idiomas.** A linha de idiomas adicionais depende da lista de idiomas do cenário, que ainda não existe.

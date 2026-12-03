@@ -104,7 +104,7 @@ Quem não tem fruta compete por outro lado: sabe nadar, não teme kairoseki, e p
 - **Brado.** Toda técnica tem nome, e o jogador o diz em voz alta. Regra opcional: na primeira vez que um inimigo vê uma técnica, você ganha +1 de bônus de circunstância contra ele.
 - **Nocaute.** Quem derruba decide: a criatura que chega a 0 PV fica nocauteada, não morrendo.
 - **Tropas.** Um pelotão de marinheiros é uma única ficha de tropa, que encolhe conforme apanha. Ataques em área atravessam vários limiares de uma vez.
-- **Recompensa.** O subsistema oficial de reputação, medido em berries.
+- **Recompensa.** O subsistema oficial de reputação, medido em Belly.
 - **Banquete.** O fim de um arco é um banquete: cura completa e uma lembrança que a tripulação leva adiante.
 
 ## Níveis e fases da obra

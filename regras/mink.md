@@ -18,7 +18,7 @@ Minks são calorosos de um jeito que desarma qualquer forasteiro. Cumprimentam c
 | **Velocidade** | 25 pés (7,5 m) |
 | **Melhorias de Atributo** | Destreza, Carisma, Livre |
 | **Falha de Atributo** | Sabedoria |
-| **Idiomas** | Comum, mais idiomas adicionais em número igual ao seu modificador de Inteligência (se positivo) |
+| **Idiomas** | O cenário não usa idiomas: todo mundo fala a mesma língua. |
 | **Traços** | Humanoide, Mink |
 | **Visão na Penumbra** | Você enxerga na penumbra como se fosse luz plena. |
 | **Eletro** | Você ganha a ação Eletro (abaixo). |
@@ -210,7 +210,7 @@ Você cresceu ouvindo as histórias do Ducado. Você fica treinado em Acrobatism
 
 `ELETRICIDADE` `MINK`
 
-Sua descarga deixa os músculos do alvo dormentes. Quando um Golpe seu gasta a carga de Eletro, o alvo faz um salvamento de Fortitude contra a maior entre a sua CD de classe e a sua CD de magia.
+Sua descarga deixa os músculos do alvo dormentes. Quando um Golpe seu gasta a carga de Eletro, o alvo faz um salvamento de Fortitude contra a sua CD de classe (ou a sua CD de técnica, se for maior).
 
 - **Sucesso.** Sem efeito.
 - **Falha.** O alvo fica desajeitado 1 até o início do próximo turno do mink.
@@ -242,7 +242,7 @@ Com a herança Mink Saltador, isso significa subir 10 ou 15 pés num pulo só.
 
 `ELETRICIDADE` `MINK` · **Frequência** uma vez por hora
 
-Você salta e, no ar, solta toda a carga do corpo de uma vez. Você pode Saltar. Em seguida, cada criatura em uma emanação de 10 pés ao seu redor, menos você, sofre 5d6 de dano de eletricidade, com um salvamento básico de Reflexos contra a maior entre a sua CD de classe e a sua CD de magia. A descarga não escolhe lado: aliados na área também são atingidos. O dano aumenta em 1d6 no 11º nível e a cada 2 níveis depois dele.
+Você salta e, no ar, solta toda a carga do corpo de uma vez. Você pode Saltar. Em seguida, cada criatura em uma emanação de 10 pés ao seu redor, menos você, sofre 5d6 de dano de eletricidade, com um salvamento básico de Reflexos contra a sua CD de classe (ou a sua CD de técnica, se for maior). A descarga não escolhe lado: aliados na área também são atingidos. O dano aumenta em 1d6 no 11º nível e a cada 2 níveis depois dele.
 
 *Base oficial: Fleeing Shriek (kobold, talento 9, Player Core 2), com os mesmos números: duas ações, uma vez por hora, emanação de 10 pés, 5d6 que crescem do mesmo jeito, mesma CD, e um deslocamento embutido. Lá o dano é sônico e o deslocamento vem depois.*
 

@@ -1,0 +1,1005 @@
+{
+ "entries": {
+  "fHM9xvCBWrBqcDQY": {
+   "name": "Efeito: Acupunturista",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Acupuncturist]</p>\n<p>Você concede ao seu aliado a escolha de um bônus de circunstância em um teste de perícia de uma atividade de recesso. Em uma falha crítica, seu aliado sofre –1 de penalidade de circunstância em todos os testes de perícia de atividades de recesso.</p>"
+  },
+  "ahkqz1fpSBM3BSdn": {
+   "name": "Efeito: Agarrão Degolador",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Cutthroat Grapple]</p>\n<p>Você sofre –4 de penalidade de circunstância na sua tentativa de Escapar.</p>"
+  },
+  "dDdxIy1bAvwfuhx0": {
+   "name": "Efeito: Agarre Inescapável",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Inescapable Grasp]</p>\n<p>Se você tentar usar uma magia ou efeito de teleporte enquanto estiver agarrado, você precisa ser bem-sucedido em um teste simples contra CD 15, ou a magia falha.</p>"
+  },
+  "MbtWd4PvUHmwPtFO": {
+   "name": "Efeito: Ajuste Prestativo",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Helpful Tinkering]</p>\n<p>Seus Golpes com a arma escolhida recebem o mesmo reforço ofensivo que a inovação do seu aliado inventor tem.</p>"
+  },
+  "P6hfR6mJHqQpR1c8": {
+   "name": "Efeito: Andar pioneiro",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Trailblazing Stride]</p>\n<p>Você recebe um bônus de circunstância de +10 pés nos seus Deslocamentos.</p>"
+  },
+  "FkouUFpwUrPjhMNw": {
+   "name": "Efeito: Aparada Extravagante",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Extravagant Parry]</p>\n<p>Você recebe +1 de bônus de circunstância na CA até o início do seu próximo turno, ou +2 de bônus de circunstância se tiver uma mão livre ou estiver empunhando uma arma com o traço aparar.</p>"
+  },
+  "4USRFNH06dwOlgL5": {
+   "name": "Efeito: Aproveite o Espetáculo",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Enjoy the Show]</p>\n<p>Você sofre uma penalidade de circunstância em jogadas de ataque contra criaturas que não sejam você, ou recebe +1 de bônus de circunstância em jogadas de ataque que tenham você como alvo.</p>"
+  },
+  "o7qm13OmaYOMwgib": {
+   "name": "Efeito: Arma Adulterada (Sucesso Crítico)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Tamper]</p>\n<p>Sua arma foi adulterada! Você sofre uma penalidade de circunstância de -2 nas jogadas de ataque e de dano com essa arma. O efeito dura até você @UUID[Compendium.pf2e.actionspf2e.Item.Interact]{Interagir} para removê-lo.</p>"
+  },
+  "4QWayYR3JSL9bk2T": {
+   "name": "Efeito: Arma Adulterada (Sucesso)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Tamper]</p>\n<p>Sua arma foi adulterada! Você sofre uma penalidade de circunstância de -2 nas jogadas de ataque e de dano com essa arma. O efeito termina no início do próximo turno do inventor, ou até você @UUID[Compendium.pf2e.actionspf2e.Item.Interact]{Interagir} para removê-lo.</p>"
+  },
+  "rzcpTJU9MvW1x1gz": {
+   "name": "Efeito: Armadura Adulterada (Sucesso Crítico)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Tamper]</p>\n<p>Você está @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard] e sofre –10 pés de penalidade nos seus Deslocamentos.</p>"
+  },
+  "IfRkgjyh0JzGalIy": {
+   "name": "Efeito: Armadura Adulterada (Sucesso)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Tamper]</p>\n<p>Você está @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard] e sofre –10 pés de penalidade nos seus Deslocamentos.</p>"
+  },
+  "98ChTLCwnGo9ksZq": {
+   "name": "Efeito: Armadura de Área",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Area Armor]</p>\n<p>Você recebe +1 de bônus de circunstância em salvamentos de Reflexos contra efeitos de área. Se a origem for mestre na própria armadura, o bônus é +2.</p>"
+  },
+  "ewEZ9zB5cjdUMtQj": {
+   "name": "Efeito: Arremesso Superdimensionado",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Oversized Throw]</p>\n<p>Você recebe um Golpe à distância. É uma arma simples à distância que causa 1d10 de dano contundente, tem incremento de distância de 20 pés e possui o traço arremesso. O dano aumenta para 2d10 de dano contundente se você tiver especialização em arma com armas simples, ou para 3d10 de dano contundente se você tiver especialização em arma maior.</p>"
+  },
+  "wmBSuZPqiDyUNwXH": {
+   "name": "Efeito: Asas da Fúria de Dragão",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Dragon's Rage Wings]</p>\n<p>Enquanto estiver em fúria, você recebe um Deslocamento de voo igual ao seu Deslocamento terrestre.</p>"
+  },
+  "SZY4zxhxoeehYRdN": {
+   "name": "Efeito: Ascensão Ciclônica",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Cyclonic Ascent]</p>\n<p>Você recebe um Deslocamento de voo igual ao seu Deslocamento terrestre ou 30 pés, o que for maior.</p>"
+  },
+  "bWvOkRT3alzllsiG": {
+   "name": "Efeito: Atiçar Chamas Interiores",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Kindle Inner Flames]</p>\n<p>Você recebe um bônus de estado nos salvamentos de Reflexos e nos testes de Acrobatismo.</p>"
+  },
+  "pLurcSPQb2gjAzoP": {
+   "name": "Efeito: Aura Cinética",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Channel Elements]</p>\n<p>Você ativa sua aura cinética.</p>"
+  },
+  "Ru4BNABCZ0hUbX7S": {
+   "name": "Efeito: Aura do Marechal",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Marshal Dedication]</p>\n<p>Você recebe um bônus de estado de +1 nos salvamentos contra medo.</p>"
+  },
+  "RxDDXK52lwyHXl7v": {
+   "name": "Efeito: Aviso do Batedor",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Scout's Warning]</p>\n<p>Você recebe um bônus de circunstância de +1 na sua jogada de iniciativa (+2 se você também se beneficiar de @UUID[Compendium.pf2e.actionspf2e.Item.Scout]).</p>"
+  },
+  "uG1EljvrnC9HGwUh": {
+   "name": "Efeito: Bálsamo do Oceano",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Ocean's Balm]</p>\n<p>Você recebe resistência a fogo.</p>"
+  },
+  "3MVVaD8hAJnGSyfm": {
+   "name": "Efeito: Benefício de Campo do Mutagenista",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.classfeatures.Item.Mutagenist]</p>\n<p>Você recebe Pontos de Vida temporários iguais ao seu modificador de Inteligência mais metade do seu nível.</p>"
+  },
+  "ukdRbANZICKl29k9": {
+   "name": "Efeito: Bombas excepcionais",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Uncanny Bombs]</p>\n<p>Você reduz em 1 qualquer bônus de circunstância na CA do alvo proveniente de cobertura.</p>"
+  },
+  "RmJ5qosNpE8DUX2a": {
+   "name": "Efeito: Bracelete de Seda",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Silk Bracelet]</p>\n<p>Você sofre uma penalidade de estado de -10 pés em todos os seus Deslocamentos por 1 rodada.</p>"
+  },
+  "uBJsxCzNhje8m8jj": {
+   "name": "Efeito: Bravata",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.classfeatures.Item.Panache]</p>\n<p>Você recebe bravata.</p>"
+  },
+  "fJD0yIkVPMwdNjLy": {
+   "name": "Efeito: Bravata (Nota Efêmera)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Flashy Dodge], @UUID[Compendium.pf2e.feats-srd.Item.Extravagant Parry] por meio de Efeito Efêmero.</p>\n<p>Se o seu Golpe errar, a origem recebe bravata.</p>"
+  },
+  "paKKHPds77fq5VTH": {
+   "name": "Efeito: Bravata (Temporária)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Flashy Dodge], @UUID[Compendium.pf2e.feats-srd.Item.Extravagant Parry], @UUID[Compendium.pf2e.feats-srd.Item.Elegant Buckler], @UUID[Compendium.pf2e.feats-srd.Item.Charmed Life], @UUID[Compendium.pf2e.feats-srd.Item.Guardian's Deflection (Swashbuckler)]{Deflexão do Guardião} e pelas ações de bravata em uma falha.</p>\n<p>Você recebe bravata.</p>"
+  },
+  "T7AJQbfmlA57y625": {
+   "name": "Efeito: Bravata Vivaz",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Vivacious Bravado].</p>\n<p>Você recebe Pontos de Vida temporários iguais ao seu nível mais o seu modificador de Carisma.</p>"
+  },
+  "NMmsJyeMTawpgLVR": {
+   "name": "Efeito: Bravura Retumbante",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Resounding Bravery]</p>\n<p>Você recebe um bônus de estado de +1 nos salvamentos e uma quantidade de Pontos de Vida temporários igual à metade do seu nível. Esses benefícios são dobrados se você obtiver um sucesso crítico contra um efeito de medo.</p>"
+  },
+  "wQy8QddWBtzXYjw3": {
+   "name": "Efeito: Brutalidade Animalística",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Animalistic Brutality]</p>\n<p>Seu ataque desarmado da fúria bestial ganha um dos seguintes traços até você parar de usar a fúria: oscilante, enérgica, aparar, rasgando ou amplitude.</p>"
+  },
+  "W2tWq0gdAcnoz2MO": {
+   "name": "Efeito: Caçador de Monstros",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Monster Hunter]</p>\n<p>Você recebe um bônus de circunstância de +1 na sua próxima jogada de ataque contra a criatura avaliada. Esse bônus aumenta para +2 se a origem tiver Lendário Caçador de Monstros.</p>"
+  },
+  "MeXyXqWY9qN42bSQ": {
+   "name": "Efeito: Caçar Presa",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Hunt Prey]</p>\n<p>Você marca uma criatura como sua presa.</p>"
+  },
+  "tMsVpICbBU3kL1lp": {
+   "name": "Efeito: Choque Cirúrgico (Falha)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Surgical Shock]</p>\n<p>Você recebe um bônus de circunstância de +1 na próxima ação de ataque que tentar contra o alvo.</p>"
+  },
+  "xatDR4tSzpu3qddJ": {
+   "name": "Efeito: Circulação de Tributario",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Tributary Circulation]</p>\n<p>Você recebe um bônus de circunstância de +2 nos salvamentos de Vontade e nos salvamentos contra veneno.</p>"
+  },
+  "iqvurepX0zyu9OlI": {
+   "name": "Efeito: Compartilhar Excelência de Caçador (Despiste, Magistral)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Animal Companion (Ranger)] com @UUID[Compendium.pf2e.feats-srd.Item.Masterful Companion]</p>\n<p>Você recebe um bônus de circunstância de +4 nos testes de Dissimulação, nos testes de Intimidação, nos testes de Furtividade e em quaisquer testes para Recordar Conhecimento sobre a criatura marcada, e um bônus de circunstância de +2 na CA contra os ataques da criatura marcada.</p>"
+  },
+  "ltIvO9ZQlmqGD89Y": {
+   "name": "Efeito: Compartilhar Excelência de Caçador (Despiste)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Animal Companion (Ranger)], @UUID[Compendium.pf2e.feats-srd.Item.Shared Prey], @UUID[Compendium.pf2e.feats-srd.Item.Triple Threat], @UUID[Compendium.pf2e.feats-srd.Item.Warden's Boon]</p>\n<p>Você recebe um bônus de circunstância de +2 nos testes de Dissimulação, nos testes de Intimidação, nos testes de Furtividade e em quaisquer testes para Recordar Conhecimento sobre a criatura marcada, e um bônus de circunstância de +1 na CA contra os ataques da criatura marcada.</p>"
+  },
+  "Lt5iSfx8fxHSdYXz": {
+   "name": "Efeito: Compartilhar Excelência de Caçador (Precisão, Magistral)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Animal Companion (Ranger)] com @UUID[Compendium.pf2e.feats-srd.Item.Masterful Companion]</p>\n<p>Na primeira vez em que você acertar a criatura marcada em uma rodada, você causa 2d8 de dano de precisão adicional. No 19º nível, o dano extra aumenta para 3d8 de dano de precisão.</p>\n<p>Na segunda vez em uma rodada em que você acertar a criatura marcada, você também causa 1d8 de dano de precisão. No 19º nível, esse dano extra aumenta para 2d8 de dano de precisão, e o seu terceiro acerto em uma rodada contra a criatura marcada causa 1d8 de dano de precisão.</p>"
+  },
+  "mNk0KxsZMFnDjUA0": {
+   "name": "Efeito: Compartilhar Excelência de Caçador (Precisão)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Animal Companion (Ranger)], @UUID[Compendium.pf2e.feats-srd.Item.Shared Prey], @UUID[Compendium.pf2e.feats-srd.Item.Triple Threat], @UUID[Compendium.pf2e.feats-srd.Item.Warden's Boon]</p>\n<p>Na primeira vez em que você acertar a criatura marcada em uma rodada, você causa 1d8 de dano de precisão adicional. No 11º nível, o dano extra aumenta para 2d8 de dano de precisão, e no 19º nível, o dano extra aumenta para 3d8 de dano de precisão.</p>"
+  },
+  "4UNQfMrwfWirdwoV": {
+   "name": "Efeito: Compartilhar Excelência de Caçador (Rajada, Magistral)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Animal Companion (Ranger)] com @UUID[Compendium.pf2e.feats-srd.Item.Masterful Companion]</p>\n<p>Sua penalidade por ataques múltiplos nos ataques contra a criatura marcada é –2 (–1 com um ataque ágil) no seu segundo ataque do turno em vez de –5, e –4 (–2 com um ataque ágil) no seu terceiro ataque do turno e nos seguintes, em vez de –10.</p>"
+  },
+  "uXCU8GgriUjuj5FV": {
+   "name": "Efeito: Compartilhar Excelência de Caçador (Rajada)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Animal Companion (Ranger)], @UUID[Compendium.pf2e.feats-srd.Item.Shared Prey], @UUID[Compendium.pf2e.feats-srd.Item.Triple Threat], @UUID[Compendium.pf2e.feats-srd.Item.Warden's Boon]</p>\n<p>Sua penalidade por ataques múltiplos nos ataques contra a criatura marcada é –3 (–2 com um ataque ágil) no seu segundo ataque do turno em vez de –5, e –6 (–4 com um ataque ágil) no seu terceiro ataque do turno e nos seguintes, em vez de –10.</p>"
+  },
+  "LpudOmKE8bHZgYeL": {
+   "name": "Efeito: Compartilhar Excelência de Caçador (Vindicação)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Animal Companion (Ranger)], @UUID[Compendium.pf2e.feats-srd.Item.Shared Prey], @UUID[Compendium.pf2e.feats-srd.Item.Triple Threat], @UUID[Compendium.pf2e.feats-srd.Item.Warden's Boon]</p>\n<p>Você recebe um bônus de estado de +1 nas suas jogadas de ataque de magia contra a criatura marcada, e ela sofre uma penalidade de estado de –1 nos seus salvamentos contra magias divinas que você conjurar.</p>"
+  },
+  "RoGEt7lrCdfaueB9": {
+   "name": "Efeito: Compartilhar Fúria",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Share Rage]</p>\n<p>Você recebe uma quantidade de Pontos de Vida temporários igual ao seu nível mais o seu modificador de Constituição. Enquanto estiver em fúria, você causa 2 de dano adicional nos Golpes corpo a corpo. Esse dano adicional é reduzido à metade se a sua arma ou ataque desarmado for ágil.</p>"
+  },
+  "XQpTyjXFYYNexyOk": {
+   "name": "Efeito: Conceber um Estratagema",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Devise a Stratagem]</p>\n<p>Escolha uma criatura que você possa ver. Role um d20 e então decida entre um estratagema de ataque ou um estratagema de perícia.</p>\n<p><strong>Estratagema de Ataque</strong> Se você Golpear a criatura escolhida antes do início do seu próximo turno, seu Golpe ganha o traço fortuna e você precisa usar o resultado da rolagem do d20 na jogada de ataque do seu próximo Golpe nesta rodada, em vez de rolar. Quando fizer essa substituição, você pode adicionar seu modificador de Inteligência à jogada de ataque em vez do seu modificador de Força ou Destreza.</p>\n<p><strong>Estratagema de Perícia</strong> Você recebe +1 de bônus de circunstância no seu próximo teste de perícia baseado em Inteligência, Sabedoria ou Carisma, ou teste de Percepção, envolvendo o alvo antes do início do seu próximo turno. Se você fosse receber o seu bônus de investigação de Seguir uma Pista em tal teste, esse bônus aumenta em 1 em vez de você receber o bônus de +1 listado</p>"
+  },
+  "BBGg5gpMmuBSo7Mi": {
+   "name": "Efeito: Congelamento Profundo",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Deep Freeze]</p>\n<p>Com um <strong>Sucesso</strong>, você sofre –5 pés de penalidade de estado nos seus Deslocamentos.</p>\n<p>Com uma <strong>Falha</strong>, você sofre –10 pés de penalidade de estado nos seus Deslocamentos.</p>\n<p>Com uma <strong>Falha Crítica</strong>, você fica desacelerado 1 e sofre –15 pés de penalidade de estado nos seus Deslocamentos.</p>"
+  },
+  "m5kXngVAHiprZea1": {
+   "name": "Efeito: Consumir Poder",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Consume Power]</p>\n<p>Você recebe um bônus de estado igual à metade do seu nível no dano do seu impulso de metal.</p>"
+  },
+  "AwJBbxeoE0YhmT57": {
+   "name": "Efeito: Continue a Boa Luta",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Keep Up the Good Fight]</p>\n<p>Você recebe Pontos de Vida temporários iguais ao seu nível.</p>"
+  },
+  "TfhcbqC3cjFdimeh": {
+   "name": "Efeito: Contragolpe Elétrico",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Electric Counter]</p>\n<p>Você recebe resistência a eletricidade igual ao seu nível.</p>"
+  },
+  "Ddp2VNh2ldMhWJGQ": {
+   "name": "Efeito: Coragem Blindada",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Armored Courage]</p>\n<p>Você recebe uma quantidade de Pontos de Vida temporários igual ao seu nível.</p>"
+  },
+  "ReqVLQUQy7Y91IiB": {
+   "name": "Efeito: Corpo Adamantino",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Adamantine Body]</p>\n<p>Você recebe resistência igual a 2 + metade do seu nível contra todo o dano do ataque ou efeito que acionou.</p>"
+  },
+  "v2HDcrxQF2Dncjbs": {
+   "name": "Efeito: Crueldade Extravagante",
+   "description": "<p>Concedido quando você usa @UUID[Compendium.pf2e.feats-srd.Item.Flamboyant Cruelty]</p>\n<p>Quando você faz um Golpe corpo a corpo com arma contra um oponente que tenha pelo menos duas das seguintes condições: desajeitado, drenado, enfraquecido, assustado, enjoado e estupefato, você recebe um bônus de circunstância na sua jogada de dano igual ao número dessas condições que o oponente tem.</p>\n<p>Se você acertar tal oponente, você recebe +1 de bônus de circunstância em testes de perícia para Atravessar Acrobaticamente e para realizar as ações do seu estilo que concedem Bravata até o fim do seu turno.</p>"
+  },
+  "4HNPQ6pnMDRe8jaN": {
+   "name": "Efeito: Debilitações Metódicas (Cobertura)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Methodical Debilitations]</p>\n<p>Você não pode receber bônus de circunstância na CA por Erguer um Escudo, por cobertura leve ou por cobertura padrão.</p>"
+  },
+  "emSh1VxHVtTmt925": {
+   "name": "Efeito: Debilitações Metódicas (Flanqueamento)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Methodical Debilitations]</p>\n<p>Você é incapaz de flanquear ou de proporcionar flanqueamento.</p>"
+  },
+  "ZZXIUvZqqIxkMfYa": {
+   "name": "Efeito: Debilitações Precisas",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Precise Debilitations]</p>\n<p>O alvo sofre 2d6 de dano de precisão adicional dos seus ataques.</p>"
+  },
+  "JUgx48XHMz4QM4Ir": {
+   "name": "Efeito: Debilitações Táticas (Sem Flanqueamento)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Tactical Debilitations]</p>\n<p>O alvo não pode flanquear nem contribuir para o flanqueamento dos aliados.</p>"
+  },
+  "Rgt9hH3W1oh9dvku": {
+   "name": "Efeito: Debilitações Viciosas",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Vicious Debilitations]</p>\n<p>Você recebe fraqueza 5 a sua escolha de dano contundente, perfurante ou cortante.</p>"
+  },
+  "f2Y19Msvnv23h8g9": {
+   "name": "Efeito: Dedicação aos Cinco",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Dedication to the Five]{Dedicação aos Cinco}</p>\n<p>Você recebe Pontos de Vida temporários iguais ao dobro do círculo da sua magia de foco.</p>"
+  },
+  "D32aR6cVq0YyHEP6": {
+   "name": "Efeito: Defesa Abrangente",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Blanket Defense]</p>\n<p>Você recebe o bônus de circunstância de escudo da origem na CA.</p>"
+  },
+  "w0k59TPWUZ9Me4yF": {
+   "name": "Efeito: Defesa Equitativa",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Equitable Defense]</p>\n<p>Você recebe +1 de bônus de circunstância no próximo Golpe que fizer contra a criatura marcada.</p>"
+  },
+  "w6X7io56B2HHTOvs": {
+   "name": "Efeito: Deflexão do Protetor",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Guardian's Deflection (Fighter)] ou @UUID[Compendium.pf2e.feats-srd.Item.Guardian's Deflection (Swashbuckler)].</p>\n<p>Você recebe +2 de bônus de circunstância na CA contra o ataque que acionou.</p>"
+  },
+  "3WzaQKb10AYLdTsQ": {
+   "name": "Efeito: Desafio do Matador de Cadáveres",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Corpse-Killer's Defiance]</p>\n<p>Você recebe +2 de bônus de estado em jogadas de ataque e de dano contra mortos-vivos.</p>"
+  },
+  "ctiTtuRWFjAnWdYQ": {
+   "name": "Efeito: Desafio do Matador de Cadáveres (Nível Inferior)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Corpse-Killer's Defiance]</p>\n<p>Você recebe +1 de bônus de estado em jogadas de ataque e de dano contra mortos-vivos.</p>"
+  },
+  "0kO3M46aK64a8ru8": {
+   "name": "Efeito: Desafio do Pistolero",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Pistolero's Challenge]</p>\n<p>Tanto você quanto o oponente recebem um bônus de estado de +2 nas jogadas de dano com Golpes feitos um contra o outro. Se você for mestre na perícia que usou para o teste, o bônus de estado nas jogadas de dano aumenta para +3, e se for lendário, aumenta para +4.</p>"
+  },
+  "eS9I5kaig0i1j3z0": {
+   "name": "Efeito: Descoberta de Campo de Pesquisa (Cirurgião)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.classfeatures.Item.Chirurgeon]</p>\n<p>A criatura recebe uma quantidade de Pontos de Vida temporários igual ao seu modificador de Inteligência.</p>"
+  },
+  "9yDGgsjW3vTZt0ez": {
+   "name": "Efeito: Disparo Chamado",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Called Shot]</p>\n<p>Você recebe um efeito baseado na parte do corpo selecionada.</p><ul><li><strong>Braço (ou outro membro usado para ataques, como um tentáculo)</strong> Você fica enfraquecido 2.</li><li><strong>Cabeça</strong> Você fica estupefato 2.</li><li><strong>Pernas</strong> Você sofre –10 pés de penalidade de estado nos seus Deslocamentos.</li></ul>"
+  },
+  "kcxz1zHReNt8zm8Y": {
+   "name": "Efeito: Disparo Chamado (Crítico)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Called Shot]</p>\n<p>Você recebe um efeito baseado na parte do corpo selecionada.</p><ul><li><strong>Braço (ou outro membro usado para ataques, como um tentáculo)</strong> Você fica enfraquecido 1.</li><li><strong>Cabeça</strong> Você fica estupefato 1.</li><li><strong>Pernas</strong> Você sofre –5 pés de penalidade de estado nos seus Deslocamentos.</li></ul>"
+  },
+  "SiegLMJpVOGuoyWJ": {
+   "name": "Efeito: Domador de Fantasmas",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Ghost Wrangler]</p>\n<p>Seus punhos recebem os efeitos da runa de propriedade toque fantasma.</p>"
+  },
+  "Df9NeqlUatsTVvy9": {
+   "name": "Efeito: Durao",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Tough Cookie]</p>\n<p>Você recebe uma quantidade de Pontos de Vida temporários igual à metade dos seus Pontos de Vida máximos, que duram 1 minuto.</p>"
+  },
+  "HoNojV4S2Yb6CoZR": {
+   "name": "Efeito: Endureca!",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Steel Yourself!]</p>\n<p>Você recebe Pontos de Vida temporários e um bônus de circunstância de +2 nos salvamentos de Fortitude.</p>"
+  },
+  "zocU4IYIlWwRKUuE": {
+   "name": "Efeito: Energy Shot (Guns & Gears)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Energy Shot]</p>\n<p>Nos seus três primeiros Golpes deste encontro com uma arma de fogo ou besta, você causa 1 de dano adicional de ácido, frio, fogo ou eletricidade. Você escolhe qual tipo de dano causar como parte de cada Golpe.</p>"
+  },
+  "nlMZCi8xi9YSvlYR": {
+   "name": "Efeito: Engenho de Destruição",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Engine of Destruction]</p>\n<p>Sua inovação constructo recebe +2 de bônus de circunstância em suas jogadas de ataque.</p>"
+  },
+  "XAdhPJqssO3v4Zvw": {
+   "name": "Efeito: Envenenador Preciso",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Pinpoint Poisoner]</p>\n<p>Você sofre uma penalidade de circunstância de –2 no seu salvamento inicial contra o veneno.</p>"
+  },
+  "SXYcrnGzWCuj8zq7": {
+   "name": "Efeito: Envenenar Arma",
+   "description": "<p>Aplicado quando você aplica um veneno criado com @UUID[Compendium.pf2e.feats-srd.Item.Poison Weapon].</p>"
+  },
+  "XFnNmos2R1nOFl9O": {
+   "name": "Efeito: Escudo contra Flechas",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Shield from Arrows]</p>\n<p>Você recebe um bônus de circunstância de +4 na CA.</p>"
+  },
+  "6hh788S8hznyD66m": {
+   "name": "Efeito: Escudos Estilhaçantes",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Shattershields]</p>\n<p>Você recebe um bônus de circunstância de +1 na CA.</p>"
+  },
+  "sl3umfGcLROU3U5U": {
+   "name": "Efeito: Esfera Condutora",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Conductive Sphere]</p>\n<p>Você recebe resistência a eletricidade igual ao nível da origem e adiciona a runa <em>choque</em> a todos os seus Golpes com objetos de metal.</p>"
+  },
+  "dA8AzlayuQ1hIeEx": {
+   "name": "Efeito: Especialidade Regional",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Regional Specialty]</p>\n<p>Você recebe um bônus de item em certos salvamentos, dependendo do elemento escolhido.</p><ul><li><strong>Madeira</strong> Contra efeitos de doença e veneno.</li><li><strong>Fogo</strong> Contra ficar condenado ou assustado.</li><li><strong>Terra</strong> Contra ficar enfraquecido.</li><li><strong>Metal</strong> Contra ficar estupefato.</li><li><strong>Água</strong> Contra ficar surdo ou drenado.</li></ul>"
+  },
+  "Zy7rrPCgMTeSzKj9": {
+   "name": "Efeito: Estandarte Desafiante",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Defiant Banner]</p>\n<p>Você recebe resistência a dano contundente, perfurante e cortante igual ao modificador de Inteligência da origem.</p>"
+  },
+  "JZWi6512m9RlMrNO": {
+   "name": "Efeito: Estandarte do Comandante",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.classfeatures.Item.Commander's Banner]</p>\n<p>Você recebe +1 de bônus de estado em salvamentos de Vontade e CDs contra efeitos de medo. Se a origem tiver o talento Estandarte Glorioso, esse bônus aumenta para +2, e você recebe +1 de bônus de estado na CA, em salvamentos de Fortitude e em salvamentos de Reflexos.</p>"
+  },
+  "8x5T5e5Gzh3NJ86H": {
+   "name": "Efeito: Estandarte Glorioso",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Glorious Banner]</p>\n<p>Você sofre –2 de penalidade de estado em salvamentos de Vontade enquanto puder ver o estandarte da origem.</p>"
+  },
+  "6VrKQ0PhRXuteusQ": {
+   "name": "Efeito: Estatura de Gigante",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Giant's Stature]</p>\n<p>Você se torna Grande, aumentando seu alcance em 5 pés e recebendo a condição @UUID[Compendium.pf2e.conditionitems.Item.Clumsy]{Desajeitado 1} até parar de usar a fúria</p>"
+  },
+  "N2CSGvtPXloOEPrK": {
+   "name": "Efeito: Estocada de Gigante",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Giant's Lunge]</p>\n<p>Todas as suas armas corpo a corpo e ataques desarmados recebem alcance 10.</p>"
+  },
+  "7HXxtWO5MAJWkwnt": {
+   "name": "Efeito: Estrangular",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Strangle]</p>\n<p>Você precisa ser bem-sucedido em um teste simples contra CD 10, ou perde qualquer ação que exija fala. Para uma ação que exija fala e que também seja uma ação de manuseio, como Lançar uma Magia com os traços concentração e manuseio, você rola apenas um único teste simples contra CD 10, em vez de um teste simples adicional contra CD 5 por estar agarrado.</p>"
+  },
+  "K0Sv9AHgq245hSLC": {
+   "name": "Efeito: Estratégia Inspirada",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Inspired Stratagem]</p>\n<p>Você rola duas vezes o teste que acionou e fica com o melhor dos dois resultados.</p>"
+  },
+  "x8PD5easD2GdXkbh": {
+   "name": "Efeito: Evasão Sanguínea",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Sanguine Evasion]</p>\n<p>Você perde qualquer bônus de item na sua CA, recebe resistência 8 a dano físico, imunidade a dano de precisão e um Deslocamento de voo igual ao seu Deslocamento em terra.</p>"
+  },
+  "3wA2IOyZXjFssheT": {
+   "name": "Efeito: Excelência de Vindicação",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.classfeatures.Item.Vindicator]</p>\n<p>Você sofre uma penalidade de estado de –1 nos seus salvamentos contra magias divinas.</p>"
+  },
+  "mmaJYXBUxVncsOsx": {
+   "name": "Efeito: Fantasmas na Tempestade",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feat-effects.Item.Stance: Ghosts in the Storm]</p>\n<p>Você recebe +2 de bônus de estado em salvamentos de Reflexos e testes de Acrobatismo.</p>"
+  },
+  "Sb3ZdFs61atILypS": {
+   "name": "Efeito: Fantasmas na Tempestade (Mover)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Ghosts in the Storm]</p>\n<p>Você está ocultado, e seus Golpes recebem a runa <em>choque</em>.</p>"
+  },
+  "se36qcZiG3T0ps5U": {
+   "name": "Efeito: Finalização Direcionada",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Targeting Finisher]</p>\n<p>Você recebe um efeito com base na parte do corpo selecionada.</p><ul><li><strong>Braço (ou outro membro usado para atacar, como um tentáculo)</strong> Você fica enfraquecido 2.</li><li><strong>Cabeça</strong> Você fica estupefato 2.</li><li><strong>Pernas</strong> Você sofre uma penalidade de estado de –10 pés nos seus Deslocamentos.</li></ul>"
+  },
+  "hbWnrLZpqemQVdvb": {
+   "name": "Efeito: Finalização Direcionada (Crítico)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Targeting Finisher]</p>\n<p>Você recebe um efeito com base na parte do corpo selecionada.</p><ul><li><strong>Braço (ou outro membro usado para atacar, como um tentáculo)</strong> Você fica enfraquecido 1.</li><li><strong>Cabeça</strong> Você fica estupefato 1.</li><li><strong>Pernas</strong> Você sofre uma penalidade de estado de –5 pés nos seus Deslocamentos.</li></ul>"
+  },
+  "fgz7lwg1xHsVW4dX": {
+   "name": "Efeito: Finalização Exemplar (Maroto)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.classfeatures.Item.Exemplary Finisher]</p>\n<p>O oponente sofre –10 de penalidade de circunstância no deslocamento dele até o início do seu próximo turno.</p>"
+  },
+  "cu10OjQUdY0a9gpj": {
+   "name": "Efeito: Finalização Exemplar (Zombeteiro)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.classfeatures.Item.Exemplary Finisher]</p>\n<p>O oponente sofre –2 de penalidade de circunstância em jogadas de ataque contra você até o início do seu próximo turno.</p>"
+  },
+  "VxaHh8r8QVfPfxcw": {
+   "name": "Efeito: Finalização Furiosa",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Furious Finish]</p>\n<p>Você recebe um bônus de circunstância no dano igual ao número de rodadas restantes da sua Fúria.</p>"
+  },
+  "EgOcWruvNdVIpNAC": {
+   "name": "Efeito: Finalizador Revitalizante",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Revitalizing Finisher]</p>\n<p>Você recebe Pontos de Vida temporários.</p>"
+  },
+  "7hRgBo0fRQBxMK7g": {
+   "name": "Efeito: Finta de Distração",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Distracting Feint]</p>\n<p>Enquanto você estiver desprevenido por causa da Finta da origem, você também sofre –2 de penalidade de circunstância em testes de Percepção e salvamentos de Reflexos.</p>"
+  },
+  "rflbFzV44Fd6aBLE": {
+   "name": "Efeito: Finta Provocadora",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Goading Feint]</p>\n<p>Você sofre –2 de penalidade de circunstância em jogadas de ataque contra o oponente.</p>"
+  },
+  "xtqOIXCe0Nsd0QCt": {
+   "name": "Efeito: Fixar Alvo",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Lock On]</p>\n<p>Você recebe um bônus de circunstância nas jogadas de ataque contra o inimigo designado.</p>"
+  },
+  "aQkzGG9RCII50a4b": {
+   "name": "Efeito: Flâmula da Vitória",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Pennant of Victory]</p>\n<p>Você recebe um bônus de estado de +4 nas jogadas de ataque e de dano, um bônus de estado de +10 pés em todos os seus Deslocamentos e 40 Pontos de Vida temporários.</p>"
+  },
+  "Tw9MjeQHL3qFY1PO": {
+   "name": "Efeito: Forma de Fornalha",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Furnace Form]</p>\n<p>Você recebe imunidade a fogo, resistência 10 a dano de precisão, fraqueza 5 a frio e a água, e um Deslocamento de voo de 40 pés. Qualquer criatura que tocar você ou causar dano a você com um ataque desarmado ou arma corpo a corpo sem alcance sofre @Damage[3d6[fire]] de dano.</p>\n<p>Seus ataques desarmados causam 1d4 de dano de fogo adicional, e suas magias de fogo causam um dado de dano de fogo adicional (do mesmo dado de dano que a magia usa). Suas Rajadas Elementais de fogo causam um dado de dano adicional.</p>"
+  },
+  "vhSYlQiAQMLuXqoc": {
+   "name": "Efeito: Fornecer Pista",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Clue In]</p>\n<p>Você recebe +1 de bônus de circunstância no seu teste. Se a origem tiver proficiência de especialista como investigador, esse bônus aumenta para +2.</p>"
+  },
+  "EfMaI6AnROP4X9lN": {
+   "name": "Efeito: Fortaleza da Montanha",
+   "description": "<p>Você se concentra na sua conexão com a terra e invoca a montanha para bloquear os ataques contra você. Você recebe um bônus de circunstância de +2 na CA até o início do seu próximo turno.</p>"
+  },
+  "fRlvmul3LbLo2xvR": {
+   "name": "Efeito: Fortificação Viva",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Living Fortification]</p>\n<p>Você recebe um bônus de circunstância de +1 na CA até o início do seu próximo turno.</p>"
+  },
+  "DvyyA11a63FBwV7x": {
+   "name": "Efeito: Fraquezas Conhecidas",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Known Weaknesses].</p>\n<p>Você recebe um bônus de circunstância de +1 na sua próxima jogada de ataque contra a criatura marcada.</p>"
+  },
+  "fqK8TsXmHr1JiM5e": {
+   "name": "Efeito: Frascos Calmantes",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Soothing Vials]</p>\n<p>A criatura recebe um bônus de item de +1 no novo salvamento de Vontade.</p>"
+  },
+  "z3uyCMBddrPK5umr": {
+   "name": "Efeito: Fúria",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Rage]</p>\n<p>Você recebe uma quantidade de Pontos de Vida temporários igual ao seu nível mais o seu modificador de Constituição.</p>\n<p>Você causa dano adicional nos Golpes corpo a corpo. Esse dano adicional é reduzido à metade se a sua arma ou ataque desarmado for ágil.</p>\n<p>Quando você deixar de estar em fúria, você perde quaisquer Pontos de Vida temporários restantes da Fúria e não pode receber Pontos de Vida temporários ao usar a ação Fúria novamente por 1 minuto.</p>"
+  },
+  "x9xNnTl1sRGCqthu": {
+   "name": "Efeito: Golpe Afortunado",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Fortunate Blow]</p>\n<p>Você rola duas vezes na sua próxima jogada de ataque contra o alvo marcado e fica com o maior resultado.</p>"
+  },
+  "uUIpCXtvKvPVNunx": {
+   "name": "Efeito: Golpe Desestabilizador",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Unsteadying Strike]</p>\n<p>Você sofre uma penalidade de circunstância de –2 na sua CD de Fortitude para resistir a ser Agarrado, Reposicionado ou Empurrado e uma penalidade de circunstância de –2 na sua CD de Reflexos para resistir a ser Desarmado.</p>"
+  },
+  "72THfaqak0F4XnON": {
+   "name": "Efeito: Golpe Didático",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Didactic Strike].</p>\n<p>Seu primeiro ataque contra o alvo designado antes do próximo turno do investigador causa 2d6 de dano de precisão extra ao alvo, se acertar.</p>"
+  },
+  "VBsWZHdYymig9WsH": {
+   "name": "Efeito: Golpe Direcionado",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Targeting Strike]</p>\n<p>Seu ataque contra o alvo marcado causa uma quantidade de dano de precisão adicional igual ao modificador de Inteligência da origem.</p>"
+  },
+  "ESnzqtwSgahLcxg2": {
+   "name": "Efeito: Golpe no Tendão",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Hamstringing Strike]</p>\n<p>Você sofre –5 pés de penalidade de estado no Deslocamento. Em um acerto crítico, você sofre –10 pés de penalidade de estado no Deslocamento.</p>"
+  },
+  "G7tYqJYFX8YBnF3r": {
+   "name": "Efeito: Grande Estreia",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Big Debut]</p>\n<p>Você recebe +1 de bônus de circunstância em testes de perícia baseados em Carisma até o fim do seu turno.</p>"
+  },
+  "6QFg5v5iW4I3rcAm": {
+   "name": "Efeito: Guarda-Costas",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Bodyguard]</p>\n<p>Quando o alvo da Provocação da origem faz uma jogada de ataque contra você, ou você faz um salvamento contra uma ação desse alvo, a penalidade de circunstância dele aumenta para –2.</p>"
+  },
+  "e1iDfrbJnqp1p4UD": {
+   "name": "Efeito: Guarda-Costas (Penalidade)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Bodyguard] via Efeito Efêmero</p>\n<p>Sua penalidade nas jogadas de ataque devido à Provocação contra o alvo aumenta para –2.</p>"
+  },
+  "nlaxROgSSLVHZ1hx": {
+   "name": "Efeito: Guardião Contra Monstros",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Monster Warden]</p>\n<p>Você recebe um bônus de circunstância de +2 na sua CA na próxima vez que a criatura avaliada atacar você, ou no seu próximo salvamento contra um efeito dessa criatura em particular.</p>"
+  },
+  "LOql7Rc5anCse9Nx": {
+   "name": "Efeito: Guardioes de Vidro do Mar",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Sea Glass Guardians]</p>\n<p>Você recebe um bônus de estado de +1 na CA e nos salvamentos.</p>"
+  },
+  "58QyKgMWfsUPqZn1": {
+   "name": "Efeito: Igualar as Chances",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Even the Odds]</p>\n<p>Você recebe bravata.</p>"
+  },
+  "2XEYQNZTCGpdkyR6": {
+   "name": "Efeito: Imunidade a Medicina de Batalha",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Battle Medicine]</p>\n<p>Você está temporariamente imune à Medicina de Batalha dessa pessoa.</p>"
+  },
+  "MaepXeSHiMoWDm7u": {
+   "name": "Efeito: Imunidade a Pontos de Vida Temporários da Fúria",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Rage]</p>\n<p>Você não pode receber Pontos de Vida temporários ao usar a ação Fúria.</p>"
+  },
+  "Lb4q2bBAgxamtix5": {
+   "name": "Efeito: Imunidade a Tratar Ferimentos",
+   "description": "<p>Concedido quando alguém usa @UUID[Compendium.pf2e.actionspf2e.Item.Treat Wounds]{Tratar Ferimentos} em você, tornando você temporariamente imune a Tratar Ferimentos pela duração.</p>"
+  },
+  "zezKegTvOArcDQ0x": {
+   "name": "Efeito: Infusao de Arma",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Weapon Infusion].</p>\n<p>Se a sua próxima ação for uma Rajada Elemental, escolha uma forma de arma para ela assumir. Você pode escolher mudar o tipo de dano da rajada para contundente, perfurante ou cortante, o que combinar com a forma da arma, e pode escolher outras alterações dependendo de você fazer uma rajada corpo a corpo ou à distância.</p>\n<ul>\n<li><strong>Corpo a corpo</strong> Adicione um dos seguintes traços à sua escolha: ágil, oscilante, enérgica, alcance, amplitude.</li>\n<li><strong>À distância</strong> Escolha uma de três opções: incremento de distância de 100 pés e o traço saraivada 30 pés, incremento de distância de 50 pés e o traço propulsiva, ou incremento de distância de 20 pés e o traço arremesso.</li>\n</ul>"
+  },
+  "RIBExSLZDxRUqPPT": {
+   "name": "Efeito: Interferência dos Espíritos",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Spirits' Interference] por meio de Efeito Efêmero.</p>\n<p>Você precisa ser bem-sucedido em um teste simples contra CD 5, ou o seu ataque contra a origem erra sem nenhum efeito.</p>"
+  },
+  "wjNNHgX6ceKLbn8Q": {
+   "name": "Efeito: Investida de Reagrupamento (Marechal)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Rallying Charge (Marshal)]</p>\n<p>Você recebe Pontos de Vida temporários iguais ao modificador de Carisma da criatura que usou Investida de Reagrupamento.</p>"
+  },
+  "91qBP1n04xsKeXkE": {
+   "name": "Efeito: Investida Desmoralizante",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Demoralizing Charge]</p>\n<p>Você sofre uma penalidade de circunstância no seu salvamento de Vontade.</p>"
+  },
+  "sfUsodcGb4atcSyN": {
+   "name": "Efeito: Ira Desesperada",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Desperate Wrath]</p>\n<p>Você recebe +2 de bônus de circunstância em jogadas de ataque, –1 de penalidade na CA e –1 de penalidade em salvamentos. Esses bônus e penalidades duram até a sua Fúria acabar ou até você ter mais da metade dos Pontos de Vida, o que ocorrer primeiro.</p>"
+  },
+  "s8LMK2zCQgUT3HoY": {
+   "name": "Efeito: Junção de Aura (Água)",
+   "description": "<p>Você recebe resistência a fogo igual a metade do nível do cineticista.</p>"
+  },
+  "Mnvd3jV4EW6nAJKI": {
+   "name": "Efeito: Junção de Aura (Ar)",
+   "description": "<p>Você recebe +10 pés de bônus de estado no Deslocamento terrestre e no de voo.</p>"
+  },
+  "QOWjsM4GYUHw6pFA": {
+   "name": "Efeito: Junção de Aura (Fogo)",
+   "description": "<p>Os inimigos na sua aura cinética ganham fraqueza a fogo contra os seus impulsos de fogo. A fraqueza é igual a metade do seu nível (fraqueza mínima 1).</p>"
+  },
+  "su5qLXoweaHxt6ZP": {
+   "name": "Efeito: Junção de Aura (Madeira)",
+   "description": "<p>Qualquer aliado que comece o turno na aura recebe 1 Ponto de Vida temporário, que dura até o início do próximo turno dele. Isso aumenta para 2 Pontos de Vida temporários se você for de 10º nível ou superior, e para 3 Pontos de Vida temporários se for de 15º nível ou superior.</p>"
+  },
+  "MFCcEWCC9PR46qPy": {
+   "name": "Efeito: Junção de Aura (Metal)",
+   "description": "<p>As criaturas com o traço metal sofrem -1 de penalidade de estado na CA.</p>"
+  },
+  "LbcYBHlxcaaSBSLH": {
+   "name": "Efeito: Libertar os Presos",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Free the Bound]</p>\n<p>Você recebe +1 de bônus de circunstância no teste de Escapar.</p>"
+  },
+  "JzVfTeHDopKAA5P0": {
+   "name": "Efeito: Ligar Carne e Aço",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Alloy Flesh and Steel]</p>\n<p>Você recebe resistência 10 a dano físico, exceto adamantino. Você é imune a efeitos de morte, doença, drenado, fatigado, cura, ataques não letais, paralisado, veneno, enjoado, vitalidade e vazio.</p>\n<p>Seus Golpes de punho têm um dado de dano 1d10, e suas magias de metal causam um dado de dano adicional (do mesmo dado de dano e tipo de dano que a magia usa). Suas Rajadas Elementais de metal causam um dado de dano adicional.</p>"
+  },
+  "4a7g78DOZqHE9pRD": {
+   "name": "Efeito: Ligar os Pontos",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Connect the Dots]</p>\n<p>Seu aliado recebe o seu bônus de investigação de @UUID[Compendium.pf2e.actionspf2e.Item.Pursue a Lead] como bônus de circunstância nos Golpes ou testes de perícia dele.</p>"
+  },
+  "1TsRE7J3BZrcyogi": {
+   "name": "Efeito: Mira do Caçador",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Hunter's Aim] via Efeito Efêmero</p>\n<p>Sua cobertura leve é ignorada pela jogada de ataque à distância da origem.</p>"
+  },
+  "IIjE6NOYpOfRuCBR": {
+   "name": "Efeito: Muralha Espelhada",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Mirrored Wall]</p>\n<p>Você sofre uma penalidade de circunstância no seu salvamento de Fortitude.</p>"
+  },
+  "uaWIJU1m2eHgfkDp": {
+   "name": "Efeito: Nascido para as Árvores",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Born to the Trees]</p>\n<p>Você recebe um Deslocamento de escalada igual ao seu Deslocamento e +1 de bônus de circunstância em testes de Acrobatismo para Equilibrar e em testes de Atletismo para Salto em Distância e Salto em Altura.</p>"
+  },
+  "1WqXbwhfT1f6OrPU": {
+   "name": "Efeito: Nimbus Termico",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Thermal Nimbus]</p>\n<p>Você recebe resistência a frio ou a fogo.</p>"
+  },
+  "KqyxpiGpEuju3d4z": {
+   "name": "Efeito: Palma dos Deuses (Pontos de Vida Temporários)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Gods' Palm]</p>\n<p>Você recebe Pontos de Vida temporários iguais à metade do seu nível.</p>"
+  },
+  "la8rWwUtReElgTS6": {
+   "name": "Efeito: Patrulhar (Explorador Incrível)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Incredible Scout]</p>\n<p>Você recebe um bônus de circunstância de +2 na sua jogada de iniciativa.</p>"
+  },
+  "pFEk5cwegWqXvX4D": {
+   "name": "Efeito: Pele Espinhosa",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Spike Skin]</p>\n<p>Você recebe resistência a todo dano físico, exceto adamantino.</p>"
+  },
+  "SScln8qRQgVC6Brz": {
+   "name": "Efeito: Pergunta Pontual",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Pointed Question]</p>\n<p>Você recebe um bônus de circunstância na sua CD de Percepção se a criatura marcada tentar Mentir para você, e a criatura marcada fica desprevenida contra o Golpe que você fizer contra ela usando Conceber um Estratagema.</p>"
+  },
+  "ZkYDgSSlKML9BUjg": {
+   "name": "Efeito: Planejador de Batalha",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Battle Planner]</p>\n<p>Role um teste de Saber de Guerra. Desde que a informação fosse precisa e continue precisa quando você rolar iniciativa contra esses inimigos, você pode usar o resultado de Saber de Guerra que rolou antes na sua jogada de iniciativa.</p>"
+  },
+  "KsUQjLQO62BY0lk4": {
+   "name": "Efeito: Plantar Estandarte",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Plant Banner]</p>\n<p>Você recebe 4 Pontos de Vida temporários, mais 4 Pontos de Vida temporários adicionais se a origem for de 4º nível e a cada 4 níveis a partir de então.</p>"
+  },
+  "COsdMolZraFRTdP8": {
+   "name": "Efeito: Posição Prevalente",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Prevailing Position]</p>\n<p>Você recebe um bônus de circunstância de +4 no salvamento que acionou o efeito ou na sua CA contra o ataque que o acionou.</p>"
+  },
+  "jACKRmVfr9ATsmwg": {
+   "name": "Efeito: Postura Astuta de Devrin",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Devrin's Cunning Stance]</p>\n<p>Você recebe +1 de bônus de estado em testes de perícia. Quando você Golpeia um inimigo desprevenido, esse inimigo não pode usar reações até o início do próximo turno dele.</p>"
+  },
+  "KBEJVRrie2JTHWIK": {
+   "name": "Efeito: Postura de Marechal Pavoroso",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Dread Marshal Stance]</p>\n<p>Você recebe +1 de bônus de estado em jogadas de dano. Quando o marechal ou um aliado na aura acerta um inimigo com um acerto crítico em um Golpe, esse inimigo fica @UUID[Compendium.pf2e.conditionitems.Item.Frightened]{Assustado 1}. Se o marechal estiver empunhando uma arma com mais de um dado de dano (tipicamente devido a uma runa de golpe), você pode fazer o bônus de estado igual ao número de dados de dano da arma, em vez de +1.</p>"
+  },
+  "no8vv18N7YmEKvOH": {
+   "name": "Efeito: Postura do Estratégista",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Strategist Stance]</p>\n<p>A aura de marechal concede a você e aos aliados um bônus de estado de +1 nos salvamentos de Reflexos.</p>"
+  },
+  "kzEPq4aczYb6OD2h": {
+   "name": "Efeito: Postura Inspiradora de Marshal",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Inspiring Marshal Stance]</p>\n<p>Você recebe +1 de bônus de estado em jogadas de ataque e em salvamentos contra efeitos mentais.</p>"
+  },
+  "ZqEOsqnGFLI2ob9m": {
+   "name": "Efeito: Preparar Medicina Elemental",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Prepare Elemental Medicine]</p>\n<p>Você recebe um bônus de circunstância nos salvamentos contra uma aflição, ou uma penalidade de circunstância de –1 em uma falha crítica.</p>\n<p>Se você tiver @UUID[Compendium.pf2e.feats-srd.Item.Energy Fortification] e usar Ocultismo para Preparar Medicina Elemental, o receptor recebe resistência e fraqueza a dano de vitalidade e dano de vazio com base no elemento que você escolheu.</p>"
+  },
+  "XM1AA8z5cHm8sJXM": {
+   "name": "Efeito: Presença Iluminada",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Enlightened Presence].</p>\n<p>Você e os aliados a até 15 pés de você recebem +2 de bônus de estado em salvamentos de Vontade contra efeitos mentais.</p>"
+  },
+  "5v0ndPPMfZwhiVZF": {
+   "name": "Efeito: Previsível!",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Predictable!]</p>\n<p>Você recebe um bônus de circunstância na CA e no seu próximo salvamento contra o alvo. Em uma falha crítica, você sofre uma penalidade de circunstância de –1 em vez disso.</p>"
+  },
+  "MqUZKmLRL3ntnCZS": {
+   "name": "Efeito: Previsível! (Salvamento)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Predictable!]{Previsível}</p>\n<p>Você recebe um bônus de circunstância no seu próximo salvamento contra o alvo. Em uma falha crítica, você sofre uma penalidade de circunstância de –1 em vez disso.</p>"
+  },
+  "2GWZgsvMJF9DN0DO": {
+   "name": "Efeito: Produção Fresca",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Fresh Produce]</p>\n<p>Você recebe resistência a dano de vazio.</p>"
+  },
+  "fDLJIA6Kl81WA6gy": {
+   "name": "Efeito: Proteção Perfeita",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Perfect Protection]</p>\n<p>Quando você causa um acerto crítico na origem, ela rola um teste simples contra CD 14. Em um sucesso, o acerto se torna um acerto normal. Se a armadura da origem tiver uma runa de fortificação, ela rola apenas um teste simples, mas a CD é 12 (ou 10 se for uma runa de fortificação maior).</p>"
+  },
+  "YU6NYuil87dSrRh7": {
+   "name": "Efeito: Proteja Seus Olhos",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Shield Your Eyes]</p>\n<p>Se você obtiver um sucesso crítico contra a CD da origem com um traço luz ou visual, em vez disso é um sucesso.</p>"
+  },
+  "FlyWq9znOHvpISNW": {
+   "name": "Efeito: Provocar",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Taunt]</p>\n<p>Você sofre uma penalidade de circunstância de –1 nas jogadas de ataque e nas CDs que não tenham a origem como alvo. Se você realizar uma ação hostil que não tenha a origem como alvo, você também fica @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard]{Desprevenido} até o início do seu próximo turno.</p>"
+  },
+  "m0hi0jpIF6tNJzzo": {
+   "name": "Efeito: Pulso Abrigador",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Sheltering Pulse]</p>\n<p>Você recebe um bônus de estado de +1 na CA.</p>"
+  },
+  "SLXhPgaeKB0W3k1D": {
+   "name": "Efeito: Quanto Maiores Eles São",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.The Bigger They Are]</p>\n<p>Você recebe fraqueza ao dano de precisão da origem.</p>"
+  },
+  "9Kjnwzu3DWs5U7NH": {
+   "name": "Efeito: Quanto Maiores Eles São (Comandante)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.The Bigger They Are]</p>\n<p>Você recebe um bônus de circunstância no seu teste para Reposicionar, Empurrar ou Derrubar.</p>"
+  },
+  "mXn36jST9Qu1u0zD": {
+   "name": "Efeito: Quebra-Cerco",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Siegebreaker]</p>\n<p>Você fica imobilizado e recebe um bônus de circunstância de +1 na CA, ou um bônus de circunstância de +2 se a arma escolhida tiver o traço aparar.</p>"
+  },
+  "hfhdvgObjnGStW07": {
+   "name": "Efeito: Reaja! (Marshal)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Snap Out of It! (Marshal)]</p>\n<p>Você recebe um bônus de circunstância de +1 no seu salvamento de Vontade.</p>"
+  },
+  "OeZ0E1oUKyGPxPy0": {
+   "name": "Efeito: Rechaçar os Mortos!",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Push Back the Dead!]</p>\n<p>Você recebe um bônus de circunstância de +2 nos salvamentos contra efeitos originados de mortos-vivos. Você também recebe resistência a dano de Golpes feitos por criaturas mortas-vivas.</p>"
+  },
+  "KOVUFiN6nkttuiRb": {
+   "name": "Efeito: Recuperação com Escudo",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Shielded Recovery]</p>\n<p>Você recebe um bônus de circunstância de +1 na CA e nos salvamentos de Reflexos.</p>"
+  },
+  "ut5SVyCSXel69nnd": {
+   "name": "Efeito: Reforço Ofensivo",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.classfeatures.Item.Offensive Boost]</p>\n<p>Seus aprimoramentos fazem com que quaisquer Golpes que dependam da sua inovação causem 1d6 de dano adicional, com um tipo determinado pelo impulso que você escolher. Se a sua inovação for uma armadura, o impulso se aplica aos seus Golpes corpo a corpo com uma arma que você escolher durante os preparativos diários; se a sua inovação for um constructo, o impulso se aplica aos Golpes do seu companheiro constructo.</p>"
+  },
+  "zqgOjMU9TGoGwJWc": {
+   "name": "Efeito: Renascimento em Pedra Viva",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Rebirth in Living Stone]</p>\n<p>Você recebe Pontos de Vida temporários. Você é imune a acertos críticos e a dano de precisão. Suas Rajadas Elementais de terra causam 1d10 de dano adicional do seu tipo normal.</p>"
+  },
+  "U9tJvfQDdpsf5Ipd": {
+   "name": "Efeito: Repleto de Sabor",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Packed with Flavor]</p>\n<p>Você recebe Pontos de Vida temporários.</p>"
+  },
+  "FHBYfq3w7ddLvzrK": {
+   "name": "Efeito: Resistência do Pomar",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Orchard's Endurance]</p>\n<p>Você recebe resistência a dano contundente e perfurante. Além disso, você rola duas vezes os testes simples para se recuperar de dano persistente e fica com o resultado mais alto; este é um efeito de fortuna.</p>"
+  },
+  "Rfhgj7nJ43xmevgO": {
+   "name": "Efeito: Resistência justa",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Righteous Resistance]</p>"
+  },
+  "GboCEoWR636VR9Z6": {
+   "name": "Efeito: Retaliação Geobukseon",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Geobukseon Retaliation]</p>\n<p>Você recebe +4 de bônus de circunstância na CA e resistência 2 a dano contundente, perfurante e cortante.</p>"
+  },
+  "kJndFOHNBH8SR5IM": {
+   "name": "Efeito: Revitalização Sanguínea",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Sanguine Revitalization]</p>\n<p>Você sofre uma penalidade de circunstância no seu salvamento de Fortitude.</p>"
+  },
+  "fSZH0aVKyPxatE6i": {
+   "name": "Efeito: Roubar a Cena",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Upstage]</p>\n<p>Você recebe um bônus de estado de +1 nas jogadas de ataque, nos testes de Percepção, nos salvamentos e nos testes de perícia até o final do seu próximo turno.</p>"
+  },
+  "GnEzDtPBQ1lDwmZI": {
+   "name": "Efeito: Salto de Lava",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Lava Leap]</p>\n<p>Você recebe um bônus de circunstância de +2 na CA.</p>"
+  },
+  "1XlJ9xLzL19GHoOL": {
+   "name": "Efeito: Sobrecarga",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Overdrive]</p>\n<p>Seus Golpes causam dano adicional igual ao seu modificador de Inteligência em um sucesso crítico, ou igual à metade do seu modificador de Inteligência em um sucesso. Em uma falha, seus Golpes causam 1 de dano de fogo adicional.</p>"
+  },
+  "EEujvJ9UzzK7fvqG": {
+   "name": "Efeito: Sobrecarga em Aliado (Sobrecarga Compartilhado)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Shared Overdrive]</p>\n<p>Na primeira vez que você usar Sobrecarga em Aliado durante um determinado Sobrecarga, o efeito dura pelo restante da duração do seu Sobrecarga, em vez de apenas até o final do próximo turno do alvo.</p>"
+  },
+  "a4C89wVlcwV6Uxx4": {
+   "name": "Efeito: Sobredrive em Aliado",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Overdrive Ally]</p>\n<p>Seus Golpes causam dano adicional igual à metade do seu modificador de Inteligência, ou igual ao seu modificador de Inteligência completo se você estava em overdrive crítico.</p>"
+  },
+  "qSKVcw6brzrvfhUM": {
+   "name": "Efeito: Superalimentar Olhos Protéticos",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Consolidated Overlay Panopticon]</p>\n<p>Você recebe visão no escuro e visão na penumbra, e recebe um bônus de estado de +1 nos testes de Percepção visuais.</p>"
+  },
+  "IpRfT9lL3YR6MH6w": {
+   "name": "Efeito: Terreno Predileto (Aumentar Deslocamento de Escalada)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Favored Terrain]{Terreno Predileto (Floresta, Montanha ou Subterrâneo)} se você tiver a característica de classe @UUID[Compendium.pf2e.classfeatures.Item.Unimpeded Journey], estiver em terreno florestal, montanhoso ou subterrâneo e já tiver um Deslocamento de escalada.</p>\n<p>Você recebe +10 pés de bônus de estado no seu Deslocamento de escalada.</p>"
+  },
+  "HKPmrxkZwHRND5Um": {
+   "name": "Efeito: Terreno Predileto (Aumentar Deslocamento de Natação)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Favored Terrain]{Terreno Predileto (Aquático)} se você tiver a característica de classe @UUID[Compendium.pf2e.classfeatures.Item.Unimpeded Journey], estiver em terreno aquático e já tiver um Deslocamento de natação.</p>\n<p>Você recebe +10 pés de bônus de estado no seu Deslocamento de natação.</p>"
+  },
+  "sDftJWPPSUeSZD3A": {
+   "name": "Efeito: Terreno Predileto (Ganhar Deslocamento de Escalada)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Favored Terrain]{Terreno Predileto (Floresta, Montanha ou Subterrâneo)} se você tiver a característica de classe @UUID[Compendium.pf2e.classfeatures.Item.Unimpeded Journey], estiver em terreno florestal, montanhoso ou subterrâneo e ainda não tiver um Deslocamento de escalada.</p>\n<p>Você recebe um Deslocamento de escalada igual ao seu Deslocamento.</p>"
+  },
+  "OhLcaJeQy4Nf5Mwo": {
+   "name": "Efeito: Terreno Predileto (Ganhar Deslocamento de Natação)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Favored Terrain]{Terreno Predileto (Aquático)} se você tiver a característica de classe @UUID[Compendium.pf2e.classfeatures.Item.Unimpeded Journey], estiver em terreno aquático e ainda não tiver um Deslocamento de natação.</p>\n<p>Você recebe um Deslocamento de natação igual ao seu Deslocamento.</p>"
+  },
+  "zcJii1XyOne9EvMr": {
+   "name": "Efeito: Tiro de Assistência",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Assisting Shot]</p>\n<p>Você recebe um bônus de circunstância na sua jogada de ataque.</p>"
+  },
+  "21pCT4n3Aixyvp4h": {
+   "name": "Efeito: Tiro Guiado",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Guiding Shot]</p>\n<p>Você recebe +1 de bônus de circunstância contra o alvo marcado, ou +2 de bônus de circunstância se o Golpe da origem foi um acerto crítico.</p>"
+  },
+  "61qS86bjxg8HCJBY": {
+   "name": "Efeito: Tocha Eterna",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Eternal Torch]</p>\n<p>Você cria uma chama semelhante a uma tocha. Se criar uma chama em uma arma, você ainda precisa usá-la como arma improvisada para atacar com a chama, assim como com uma tocha.</p>"
+  },
+  "IPznWmsoaoT2zhgU": {
+   "name": "Efeito: Treinamento de Montanhismo",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Mountaineering Training]</p>\n<p>Você recebe um Deslocamento de escalada de 20 pés.</p>"
+  },
+  "LCU3Lv6ojuTl4DSY": {
+   "name": "Efeito: Treinamento Naval",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Naval Training]</p>\n<p>Você recebe um Deslocamento de natação de 20 pés.</p>"
+  },
+  "k29Ao7wxjPVqxuez": {
+   "name": "Efeito: Venha me Pegar",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Come and Get Me]</p>\n<p>Você está @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard], e jogadas de dano contra você recebem +2 de bônus de circunstância.</p>"
+  },
+  "9O4q3bYlWkuC24vh": {
+   "name": "Efeito: Venha me Pegar (Bônus de Circunstância)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Come and Get Me]</p>\n<p>Efeito efêmero. Você recebe +2 de bônus de circunstância em jogadas de dano.</p>"
+  },
+  "ttIvoQUl1yG5K62o": {
+   "name": "Efeito: Vigília nas Suas Costas",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Watch Your Back]</p>\n<p>O alvo recebe um bônus de estado de +2 nos testes de Percepção contra você, mas sofre uma penalidade de estado de –2 nos salvamentos de Vontade contra efeitos de medo.</p>"
+  },
+  "jlZjUtrfcfIWumSe": {
+   "name": "Efeito: Vigor Renovado",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Renewed Vigor]</p>\n<p>Você recebe Pontos de Vida temporários iguais à metade do seu nível mais o seu modificador de Constituição. Se você fez uma ação de ataque neste turno, aumente a quantidade de Pontos de Vida temporários para o seu nível mais o seu modificador de Constituição.</p>"
+  },
+  "pkcr9w5x6bKzl3om": {
+   "name": "Postura: Água-viva",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Jellyfish Stance]</p>\n<p>Você pode fazer ataques de chicotada urticante que causam 1d6 de dano cortante. Esses ataques pertencem ao grupo pugilato e têm os traços acuidade, não-letal, alcance e desarmado.</p>\n<p>Você recebe um bônus de circunstância de +2 nos salvamentos de Reflexos e nos testes para Escapar e Espremer.</p>"
+  },
+  "1dxD3xsTzak6GNj5": {
+   "name": "Postura: Arqueiro Monástico",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Monastic Archer Stance]</p>\n<p>Os únicos Golpes que você pode fazer são aqueles com arcos longos, arcos curtos ou arcos com o traço monge.</p>\n<p>Você pode usar @UUID[Compendium.pf2e.actionspf2e.Item.Flurry of Blows]{Rajada de Golpes} com esses arcos. Você pode usar seus outros talentos de monge ou habilidades de monge que normalmente exigem ataques desarmados com esses arcos ao atacar dentro de metade do primeiro incremento de distância (normalmente 50 pés para um arco longo e 30 pés para um arco curto), desde que o talento ou a habilidade não exija um Golpe único e específico.</p>"
+  },
+  "aTtkicrvI11XaWOz": {
+   "name": "Postura: Áspide",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Asp Stance]</p>\n<p>Seus Golpes desarmados causam dano perfurante, e você recebe resistência a veneno igual à metade do seu nível.</p>"
+  },
+  "QrJ06Sc2GiloQ6hB": {
+   "name": "Postura: Assumir o Manto da Terra",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Assume Earth's Mantle]</p><ul><li>Você se torna Grande se era menor. Isso aumenta o seu alcance em 5 pés (ou em 10 pés se você começou Minúsculo).</li><li>Você recebe um Deslocamento de escalada igual ao seu Deslocamento em terra, mas só pode usá-lo para escalar superfícies de matéria terrosa.</li><li>Você recebe um bônus de circunstância de +1 nos seus salvamentos de Fortitude e um bônus de circunstância de +2 nas suas CDs de Fortitude ou de Reflexos contra tentativas de Empurrar você, Derrubar você ou jogar você Prostrado.</li><li>Se a sua Força estiver abaixo de +4, esta armadura eleva a sua Força para +4. Se a sua Força for +4 ou mais, esta armadura concede a você um bônus de item de +1 na sua Força.</li></ul>"
+  },
+  "hrEG2smy3tZyGxIn": {
+   "name": "Postura: Atiçar Chamas Interiores",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Kindle Inner Flames]</p>\n<p>Você emana brasas fracas e brilhantes, assim como seus aliados enquanto estiverem na sua aura cinética. Qualquer um que emane essas brasas recebe um bônus de estado de +1 nos salvamentos de Reflexos e nos testes de Acrobatismo e pode Dar um Passo como ação livre uma vez por rodada. Quando uma criatura afetada faz uma ação de movimento, seus Golpes causam @Damage[2[fire]] de dano de fogo extra até o final do seu turno.</p><hr /><p><strong>Nível (12º)</strong> O bônus de estado nos salvamentos de Reflexos e nos testes de Acrobatismo é +2, e os Golpes recebem a runa <em>@UUID[Compendium.pf2e.equipment-srd.Item.Flaming]{Flamejante}</em> em vez dos 2 de dano de fogo extra.</p>"
+  },
+  "ko8I8OCPddWA9U8v": {
+   "name": "Postura: Ave Aquatica",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Waterfowl Stance]</p>\n<p>Enquanto estiver na Postura da Ave Aquática, o dandpatta, a cimitarra, o talwar e o zulfikar recebem o traço monge para você. Quando você Atravessa Acrobaticamente o espaço de uma criatura ou Salta sobre uma criatura enquanto empunha uma dessas armas, você pode causar dano a essa criatura.</p>"
+  },
+  "5Z250imfYqYGU2AP": {
+   "name": "Postura: Bode Investidor",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Rushing Goat Stance]</p>\n<p>Os únicos Golpes que você pode fazer são ataques de chifrada. Esses golpes causam 1d8 de dano contundente, pertencem ao grupo pugilato e têm os traços enérgica, não-letal, empurrar e desarmado.</p>\n<p>Quando você faz um ataque de chifrada e a sua ação anterior foi Escalar, Andar ou Saltar, você recebe um bônus de circunstância no dano igual ao número de dados de dano da arma.</p>"
+  },
+  "PdFisHX9ZJmKEKCv": {
+   "name": "Postura: Campo magnético",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Magnetic Field]</p>\n<p>Escolha uma polaridade ao realizar esta ação. Você pode trocar a polaridade como ação livre no início de cada um dos seus turnos enquanto permanecer nesta postura.</p>\n<p><strong>Atrair</strong> Uma criatura que esteja usando armadura de metal, tenha o traço metal ou seja feita de metal trata os quadrados na sua aura cinética como terreno difícil ao se afastar de você. Você puxa para si objetos de metal sem dono de Volume leve ou menor que estejam na sua aura cinética. Eles se reúnem no seu espaço e se movem com você.</p>\n<p><strong>Repelir</strong> Uma criatura que esteja usando armadura de metal, tenha o traço metal ou seja feita de metal trata os quadrados na sua aura cinética como terreno difícil ao se aproximar de você. Você empurra para longe objetos de metal sem dono de Volume leve ou menor que estejam na sua aura cinética. Eles param de se mover quando estão fora da sua aura.</p>"
+  },
+  "cmCLIMgtd4TLA23p": {
+   "name": "Postura: Cavaleiro de Vapor",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Steam Knight]</p>\n<p>Você molda a sua aura cinética em uma armadura rodopiante de vapor que escalda seus inimigos e impulsiona você em jatos superaquecidos. Uma criatura pode sofrer dano do Cavaleiro de Vapor apenas uma vez por rodada. Sua armadura de vapor tem os seguintes efeitos.</p><ul><li>Você recebe um bônus de estado de +10 pés no seu Deslocamento.</li><li>Quando você @UUID[Compendium.pf2e.actionspf2e.Item.Leap]{Salta}, pode pular até o seu Deslocamento. Você não cai imediatamente ao final de um salto, desde que Salte novamente com a sua próxima ação. Se você Saltar sobre uma criatura e chegar a até 10 pés dela, essa criatura sofre @Damage[(floor((@actor.level -6)/5)+2)d6[fire]] de dano de fogo com um salvamento @Check[reflex|against:kineticist|basic] contra a sua CD de classe.</li><li>No início de cada um dos seus turnos, você pode emitir vapor como ação livre. Ele causa @Damage[(floor((@actor.level -6)/5)+2)d6[fire]] de dano de fogo a cada criatura na sua aura cinética, com um salvamento @Check[reflex|against:kineticist|basic] contra a sua CD de classe. Uma criatura que falhar também é empurrada 5 pés.</li></ul><hr /><p><strong>Nível (+5)</strong> O dano de fogo de um salto ou de uma rajada de vapor aumenta em 1d6.</p>"
+  },
+  "rp1YauUSULuqW8rs": {
+   "name": "Postura: Chama Atiçada",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feat-effects.Item.Stance: Stoked Flame Stance]</p>\n<p>Você pode fazer ataques de faísca cintilante que causam 1d8 de dano cortante. Eles pertencem ao grupo pugilato e têm os traços enérgica, não-letal, amplitude e desarmado. Se você tiver acesso ao efeito de especialização crítica das faíscas cintilantes, pode escolher um efeito alternativo em vez dele: se o seu Golpe crítico causou dano, o alvo sofre 1d6 de dano de fogo persistente.</p>\n<p>Você recebe um bônus de estado de +5 pés no seu Deslocamento. Se você tiver movimento incrível, aumente o benefício do movimento incrível para um bônus de estado de +15 pés, mais 5 pés a cada 4 níveis além do 3º.</p><hr /><p><strong>Especial</strong> Este talento recebe, à sua escolha, o traço divino ou ocultista, correspondendo à tradição das suas magias de ki, se possível.</p>"
+  },
+  "lge4vtZdfZOCWAch": {
+   "name": "Postura: Chuva Congelante de Inverno",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Winter Sleet]</p>\n<p>Uma chuva congelante e rodopiante, de gelar os ossos, cerca você, cruel como o mais profundo inverno. As superfícies na sua aura cinética ficam cobertas de gelo escorregadio. Uma criatura que se mova no gelo cai imediatamente, a menos que seja bem-sucedida em um teste de Acrobatismo ou em um salvamento de Reflexos contra a CD do seu impulso – 2. Uma criatura que Dá um Passo ou Rasteja não precisa fazer um teste ou salvamento. Você é imune a esse efeito.</p>\n<p>Se uma criatura no gelo sofrer um acerto crítico de um dos seus impulsos de água ou tiver uma falha crítica em um salvamento contra um deles, essa criatura fica @UUID[Compendium.pf2e.conditionitems.Item.Slowed]{Desacelerado 1} até o final do seu próximo turno.</p>"
+  },
+  "Im5JBInybWFbHEYS": {
+   "name": "Postura: Chuva de Brasas",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Rain of Embers Stance]</p>\n<p>Os únicos Golpes que você pode fazer são Golpes de garra de fogo. Eles causam 1d4 de dano de fogo; pertencem ao grupo pugilato; e têm os traços ágil, acuidade, fogo, não-letal e desarmado.</p>\n<p>Você recebe um bônus de estado de +1 na CA e resistência a fogo igual à metade do seu nível (mínimo 1).</p>"
+  },
+  "woKCbf1kXPrPjeZG": {
+   "name": "Postura: Coroado na Fúria da Tempestade",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Crowned in Tempest's Fury]</p><ul><li>Qualquer criatura que entre na sua aura cinética ou termine o turno nela sofre 2d12 de dano de eletricidade.</li><li>Se você não tiver um Deslocamento de voo, você recebe um Deslocamento de voo de 20 pés. Se você tiver o impulso Ascensão Ciclônica, você recebe em vez disso esse Deslocamento de voo e os benefícios extras.</li><li>Você recebe um bônus de estado de +10 pés em todos os seus Deslocamentos.</li><li>Suas Rajadas Elementais de ar causam 1d12 de dano de eletricidade adicional.</li></ul>"
+  },
+  "KiuBRoMFxL2Npt51": {
+   "rules": {
+    "0": {
+     "label": "Aparar em Duelo"
+    }
+   },
+   "name": "Postura: Dança de Duelo",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Dueling Dance (Swashbuckler)] ou @UUID[Compendium.pf2e.feats-srd.Item.Dueling Dance (Fighter)]</p>\n<p>Você tem constantemente os benefícios de Aparada de Duelo ou de Aparada Extravagante.</p>"
+  },
+  "PS17dsXkTdQmOv7w": {
+   "name": "Postura: Dança do Broquel",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Buckler Dance]</p>\n<p>Você mantém constantemente o seu broquel erguido, como se tivesse usado Erguer um Escudo.</p>"
+  },
+  "3eHMqVx30JGiJqtM": {
+   "name": "Postura: Defesa Dupla",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Twinned Defense (Fighter)] ou @UUID[Compendium.pf2e.feats-srd.Item.Twinned Defense (Swashbuckler)]</p>\n<p>Você tem constantemente os benefícios da ação @UUID[Compendium.pf2e.feats-srd.Item.Twin Parry]{Aparada Dupla}.</p>"
+  },
+  "LxSev4GNKv26DbZw": {
+   "name": "Postura: Desarme",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Disarming Stance].</p>\n<p>Você recebe um bônus de circunstância de +1 nos testes de Atletismo para Desarmar e um bônus de circunstância de +2 na sua CD de Reflexos ao se defender contra testes para Desarmar você.</p>"
+  },
+  "qUowHpn79Dpt1hVn": {
+   "name": "Postura: Dragão",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Dragon Stance]</p>\n<p>Você pode fazer ataques de cauda de dragão que causam 1d10 de dano contundente. Eles pertencem ao grupo pugilato e têm os traços oscilante, não-letal e desarmado.</p>\n<p>Você pode ignorar o primeiro quadrado de terreno difícil ao Andar.</p>"
+  },
+  "EWiuxy4H1mCVcmud": {
+   "name": "Postura: Elemento Intensificado",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Intensified Element Stance]</p>\n<p>Seus Golpes e magias que causam dano causam 1d6 de dano adicional contra certas criaturas, dependendo do tipo de medicina elemental gasta. Se quem manufaturou a medicina elemental gasta era lendário na perícia que usou, aumente esse dano para 2d6.</p><ul><li><p><strong>Terra</strong> dano de ácido contra criaturas de água</p></li><li><p><strong>Fogo</strong> dano de fogo contra criaturas de metal e constructos primariamente metálicos</p></li><li><p><strong>Metal</strong> dano de eletricidade contra criaturas de madeira ou planta e constructos feitos primariamente de madeira ou matéria vegetal</p></li><li><p><strong>Água</strong> dano sônico contra criaturas de fogo</p></li><li><p><strong>Madeira</strong> dano de frio contra criaturas de terra e constructos feitos primariamente de rocha ou terra</p></li></ul>"
+  },
+  "yBJPNp0mKjMkKe1w": {
+   "name": "Postura: Enchente",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Flood Stance]</p>\n<p>Os únicos Golpes que você pode fazer são ataques desarmados de rio transbordante. Eles causam 1d8 de dano contundente; pertencem ao grupo pugilato; têm os traços não-letal, derrubar, desarmado e água; e não sofrem a penalidade normal por serem usados debaixo d'água. Eles também recebem o traço enérgica enquanto você estiver debaixo d'água.</p>"
+  },
+  "Njb4eLx5VngDIDpo": {
+   "name": "Postura: Escudos Estilhaçantes",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Shattershields]</p>\n<p>Você e os aliados na sua aura cinética recebem um bônus de circunstância de +1 na CA.</p>"
+  },
+  "W8CKuADdbODpBh6O": {
+   "name": "Postura: Estocada",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Lunging Stance]</p>\n<p>Você pode usar Golpe Reativo contra uma criatura que esteja fora do seu alcance, mas dentro do alcance que você teria com uma Estocada. Se fizer isso, você aumenta em 5 pés o seu alcance com o Golpe.</p>"
+  },
+  "z6oLNlBs724PCcR6": {
+   "name": "Postura: Estratégista",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Strategist Stance]</p>\n<p>A aura de marechal concede a você e aos aliados um bônus de estado de +1 nos salvamentos de Reflexos.</p>"
+  },
+  "RXbfq6oqzVnW6xOV": {
+   "name": "Postura: Estrelas Cadentes",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Shooting Stars Stance]</p>\n<p>Você pode usar seus talentos de monge ou habilidades de monge que normalmente exigem ataques desarmados com shuriken em vez disso.</p>"
+  },
+  "sPIaly8bgNxgcNvT": {
+   "name": "Postura: Fantasmas na Tempestade",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Ghosts in the Storm]</p>\n<p>Você e seus aliados, enquanto estiverem na sua aura cinética, recebem um bônus de estado de +2 nos salvamentos de Reflexos e nos testes de Acrobatismo. Quando uma criatura afetada usa uma ação de movimento, nuvens dançam ao redor dela. Até o início do seu próximo turno, ela fica ocultada, e seus Golpes recebem a runa <em>chocante</em>.</p>"
+  },
+  "PMHwCrnh9W4sMu5b": {
+   "name": "Postura: Floresta Emaranhada",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Tangled Forest Stance]</p>\n<p>Você pode fazer ataques desarmados de galho chicoteante. Eles causam 1d8 de dano cortante; pertencem ao grupo pugilato; e têm os traços ágil, acuidade, não-letal e desarmado.</p>"
+  },
+  "GvqB4M8LrHpzYEvl": {
+   "name": "Postura: Fourberie de Fane",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Fane's Fourberie]</p>\n<p>Escolha se vai tratar as cartas de baralho em sua posse como adagas ou dardos; você pode empunhar uma carta de baralho em todos os sentidos como a arma escolhida até a postura terminar.</p>"
+  },
+  "nwkYZs6YwXYAJ4ps": {
+   "name": "Postura: Garça",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Crane Stance]</p>\n<p>Você recebe um bônus de circunstância de +1 na CA, mas os únicos Golpes que você pode fazer são ataques de asa de garça. Eles causam 1d6 de dano contundente; pertencem ao grupo pugilato; e têm os traços ágil, acuidade, não-letal e desarmado.</p>\n<p>Reduza em 5 a CD para Salto em Altura e Salto em Distância, e quando você Saltar, pode se mover 5 pés adicionais na horizontal ou 2 pés na vertical.</p>"
+  },
+  "RozqjLocahvQWERr": {
+   "name": "Postura: Gorila",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Gorilla Stance]</p>\n<p>Os únicos Golpes que você pode fazer são ataques desarmados de pancada de gorila. Eles causam 1d8 de dano contundente; pertencem ao grupo pugilato; e têm os traços oscilante, enérgica, agarrar, não-letal e desarmado.</p>\n<p>Você recebe um bônus de circunstância de +2 nos testes de Atletismo para Escalar, e se você obtiver um sucesso em um teste de Atletismo para Escalar, em vez disso obtém um sucesso crítico.</p>"
+  },
+  "6EDoy3OSFZ4L3Vs7": {
+   "name": "Postura: Guarda Exemplar",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Paragon's Guard].</p>\n<p>Você mantém constantemente o seu escudo erguido, como se tivesse usado a ação @UUID[Compendium.pf2e.actionspf2e.Item.Raise a Shield]{Erguer um Escudo}, desde que cumpra os requerimentos dessa ação.</p>"
+  },
+  "buCKRBDZi27shB3X": {
+   "name": "Postura: Guardioes de Vidro do Mar",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Sea Glass Guardians]</p>\n<p>Você e seus aliados dentro da sua aura cinética recebem um bônus de estado de +1 na CA e nos salvamentos.</p>\n<p>Se qualquer criatura afetada sofrer um acerto crítico ou tiver uma falha crítica em um salvamento contra um ataque, efeito de um inimigo ou perigo e permanecer acima de 0 PV, os guardiões se estendem para curar essa criatura. A criatura recupera 4d8+8 PV, e o impulso termina. Se a criatura estiver na água, os dados de cura são d10 em vez de d8.</p><hr /><p><strong>Nível (+3)</strong> A cura aumenta em 1d8+4.</p>\n<p>@Damage[((floor((max(12,@actor.level)-12)/3)+4)d8+(floor((max(12,@actor.level)-12)/3)*4+8))[healing]]{PV por nível}</p>"
+  },
+  "JefXqvhzUeBArkAP": {
+   "name": "Postura: Lamina Rodopiante",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Whirling Blade Stance]</p>\n<p>Todas as armas de monge corpo a corpo que você empunhar e que tenham o traço acuidade recebem o traço arremesso 10 pés (a menos que já tenham o traço arremesso com um alcance maior).</p>\n<p>Depois de fazer um Golpe de arremesso com uma arma dessas, você pode usar a precisão do seu arremesso para fazer golpes adicionais com ela, mesmo à distância. Comece do espaço do alvo do Golpe anterior para determinar o incremento de distância e se o novo alvo tem cobertura. No final do seu turno, a arma arremessada voa diretamente de volta até você em linha reta. Se uma barreira sólida bloquear o seu caminho, ela cai no chão após atingir a barreira.</p>"
+  },
+  "b2kWJuCPj1rDMdwz": {
+   "name": "Postura: Lobo",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Wolf Stance]</p>\n<p>Você pode fazer ataques desarmados de mandíbula de lobo. Eles causam 1d8 de dano perfurante; pertencem ao grupo pugilato; e têm os traços ágil, apunhaladora, acuidade, não-letal e desarmado.</p>\n<p>Se você estiver flanqueando um alvo enquanto estiver na Postura do Lobo, seus ataques desarmados de mandíbula de lobo também recebem o traço derrubar.</p>"
+  },
+  "h45sUZFs5jhuQdCE": {
+   "name": "Postura: Manipulacao da Vitalidade",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Vitality-Manipulating Stance]</p>\n<p>Você recebe um Golpe desarmado à distância de rajada de vitalidade que causa 1d4 de dano de vazio, tem distância de 30 pés e possui os traços desarmado e versátil vitalidade.</p>\n<p>Além disso, quando você usa Punho Atordoante, em vez de fazer um salvamento contra ficar atordoado, você pode escolher fazer com que o alvo faça um salvamento de Fortitude contra a sua CD de classe, com os seguintes resultados. Você deve escolher fazer isso antes de o alvo rolar o salvamento.</p><hr /><p><strong>Sucesso Crítico</strong> O alvo não é afetado.</p>\n<p><strong>Sucesso</strong> Os músculos do alvo ficam temporariamente mais fracos. Por 1 rodada, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.Enfeebled]{Enfraquecido 2}, e sempre que tentar realizar uma ação com o traço manuseio, a ação é interrompida, a menos que ele seja bem-sucedido em um teste simples com CD igual a 5 + seu valor de enfraquecido.</p>\n<p><strong>Falha</strong> Como no sucesso, mas a duração é de 1 minuto.</p>\n<p><strong>Falha Crítica</strong> Como no sucesso, mas a duração é de 1 minuto, o teste simples tem CD 11, e o alvo sofre uma penalidade de estado de –10 pés em todos os Deslocamentos pela duração.</p>"
+  },
+  "XFc3dVzTe7KnpjuP": {
+   "name": "Postura: Manto de Ar",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Air Shroud]</p>\n<p>Ataques com armas à distância sofrem uma penalidade de circunstância de -1 nas suas jogadas de ataque se suas trajetórias passarem pela sua aura cinética. O ar na sua aura cinética é terreno difícil para criaturas voadoras que não sejam você.</p>"
+  },
+  "qX62wJzDYtNxDbFv": {
+   "name": "Postura: Marechal Pavoroso",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Dread Marshal Stance].</p>\n<p>A aura de marechal concede a você e aos aliados um bônus de estado nas jogadas de dano igual ao número de dados de dano de arma do ataque desarmado ou da arma que você estiver empunhando que tenha mais dados de dano de arma. Quando você ou um aliado na aura causar um acerto crítico em um inimigo com um Golpe, esse inimigo fica @UUID[Compendium.pf2e.conditionitems.Item.Frightened]{Assustado 1}.</p>"
+  },
+  "6IsZQpwRJQWIzdGx": {
+   "name": "Postura: Mascarada das Estações",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Masquerade of Seasons Stance]</p>\n<p>Escolha um dos seguintes traços: água, fogo, vazio ou frio. Você recebe resistência a dano causado por efeitos com o traço escolhido.</p>"
+  },
+  "gYpy9XBPScIlY93p": {
+   "name": "Postura: Montanha",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Mountain Stance]</p>\n<p>Os únicos Golpes que você pode fazer são ataques desarmados de pedra em queda. Eles causam 1d8 de dano contundente; pertencem ao grupo pugilato; e têm os traços enérgica, não-letal e desarmado.</p>\n<p>Você recebe um bônus de item de +4 na CA e um bônus de circunstância de +2 em quaisquer defesas contra ser Empurrado ou Derrubado. No entanto, você tem um limite de modificador de Destreza na CA de +0, o que significa que você não soma a sua Destreza à CA, e todos os seus Deslocamentos são reduzidos em 5 pés. O bônus de item na CA da Postura da Montanha é cumulativo com runas de potência de armadura nas suas roupas de explorador, em armadura arcana e em braceletes de armadura.</p>"
+  },
+  "zzC2qZwEKf4Ja3xD": {
+   "name": "Postura: Muralha Intransponível",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Impassable Wall Stance]</p>\n<p>Quando você causa um acerto crítico com um Golpe Reativo acionado por uma ação de movimento, você interrompe essa ação de movimento.</p>"
+  },
+  "CgxYa0lrLUjS2ZhI": {
+   "name": "Postura: Naja",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Cobra Stance]</p>\n<p>Os únicos Golpes que você pode fazer são ataques desarmados de presa de naja. Eles causam 1d4 de dano perfurante; pertencem ao grupo pugilato; e têm os traços ágil, mortal d10, acuidade, desarmado e venenoso.</p>\n<p>Você recebe um bônus de circunstância de +1 nos salvamentos de Fortitude e na sua CD de Fortitude, e recebe resistência a veneno igual à metade do seu nível.</p>"
+  },
+  "2EMak2C8x6pFwoUi": {
+   "name": "Postura: Nimbus Termico",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Thermal Nimbus]</p>\n<p>Escolha frio ou fogo. Você e os aliados na sua aura cinética recebem resistência igual ao seu nível a dano desse tipo.</p>"
+  },
+  "vjvcccAwdkOLA1Fc": {
+   "name": "Postura: Pavão",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Peafowl Stance]</p>\n<p>Os únicos Golpes que você pode fazer são Golpes corpo a corpo com a espada exigida. Uma vez por rodada, depois de acertar com um Golpe de espada de monge, você pode Dar um Passo como ação livre como sua próxima ação.</p>"
+  },
+  "7Eh8gHNcRNs9iIR8": {
+   "name": "Postura: Petala Retorcida",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Twisting Petal Stance]</p>\n<p>Você pode fazer golpes de flor de vendaval que causam 1d6 de dano cortante. Esses golpes pertencem ao grupo pugilato e têm os traços ágil, acuidade, não-letal, empurrar e desarmado.</p>\n<p>Você recebe um bônus de circunstância de +1 nos testes de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.Shove]{Empurrar} e um bônus de circunstância de +2 na sua CD de Fortitude para evitar ser Empurrado. Você também recebe um bônus de circunstância de +1 nos testes de Dissimulação para @UUID[Compendium.pf2e.actionspf2e.Item.Feint]{Fintar} e um bônus de circunstância de +2 na sua CD de Percepção para resistir a uma tentativa de Fintar de um oponente.</p>"
+  },
+  "8hmw9L2ORKz6Z6Bc": {
+   "name": "Postura: Pólen Flutuante",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Drifting Pollen]</p>\n<p>Uma criatura que esteja na sua aura cinética quando você entrar na postura, ou que depois entre na aura ou termine o turno nela, faz um salvamento de Fortitude contra a sua CD de classe. Em uma falha, ela fica enjoada 1 (enjoada 2 em uma falha crítica) e ofuscada até deixar de estar enjoada. Uma criatura faz esse salvamento no máximo uma vez por rodada e não faz um novo salvamento se já estiver afetada.</p>"
+  },
+  "mark4VEQoynfYNBF": {
+   "name": "Postura: Pose Graciosa",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Graceful Poise]</p>\n<p>Quando você faz o seu segundo Golpe de Corte Duplo com uma arma ágil, Corte Duplo conta como um único ataque ao calcular a sua penalidade por ataques múltiplos.</p>"
+  },
+  "9HPxAKpP3WJmICBx": {
+   "name": "Postura: Postura à Queima-Roupa",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Point Blank Stance]</p>\n<p>Ao usar uma arma à distância que não tenha o traço saraivada, você recebe um bônus de circunstância de +2 nas jogadas de dano dos ataques contra alvos dentro do primeiro incremento de distância da arma.</p>"
+  },
+  "kyrvZfZfzKK1vx9b": {
+   "name": "Postura: Postura Astuta de Devrin",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Devrin's Cunning Stance]</p>\n<p>Sua aura concede a você e a seus aliados um bônus de estado de +1 nos testes de perícia. Quando você ou um aliado na aura Golpear um inimigo desprevenido, esse inimigo não pode usar reações até o início do seu próximo turno.</p>"
+  },
+  "BCyGDKcplkJiSAKJ": {
+   "name": "Postura: Postura Cambaleante",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Stumbling Stance]</p>\n<p>Você recebe um bônus de circunstância de +1 nos testes de Dissimulação para @UUID[Compendium.pf2e.actionspf2e.Item.Feint]{Fintar}.</p>\n<p>Os únicos Golpes que você pode fazer são ataques desarmados de balanço cambaleante. Eles causam 1d8 de dano contundente; pertencem ao grupo pugilato; e têm os traços ágil, apunhaladora, acuidade, não-letal e desarmado. Se um inimigo acertar você com um Golpe corpo a corpo enquanto estiver nesta postura, ele fica desprevenido contra o próximo Golpe de balanço cambaleante que você fizer contra ele antes do final do seu próximo turno.</p>"
+  },
+  "qBR3kqGCeKp3T2Be": {
+   "name": "Postura: Postura Disruptiva",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Disruptive Stance]</p>\n<p>Você pode usar Golpe Reativo quando uma criatura ao seu alcance usar uma ação de concentração, além das ações de manuseio e de movimento.</p>\n<p>Além disso, você interrompe uma ação de concentração ou de manuseio que acionou o efeito se o seu Golpe acertar (não apenas se for um acerto crítico).</p>"
+  },
+  "Unfl4QQURWaX2zfd": {
+   "name": "Postura: Postura do Ricochete",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Ricochet Stance (Fighter)] ou @UUID[Compendium.pf2e.feats-srd.Item.Ricochet Stance (Rogue)]</p>\n<p>Enquanto estiver nesta postura, quaisquer armas de arremesso que você usar como parte de um Golpe à distância para causar dano contundente ou cortante retornam imediatamente à sua mão, permitindo que você as use para Golpes adicionais.</p>\n<p>Você precisa estar dentro do incremento de distância listado da arma e ter uma mão livre para pegar a arma. Se você fizer um Golpe à distância com uma arma de arremesso fora do seu incremento de distância listado, ela em vez disso voa de volta na sua direção por um número de pés igual ao seu incremento de distância listado e então cai no chão.</p>"
+  },
+  "er5tvDNvpbcnlbHQ": {
+   "name": "Postura: Postura Inspiradora de Marshal",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Inspiring Marshal Stance].</p>\n<p>A aura de marechal concede a você e aos aliados um bônus de estado de +1 nas jogadas de ataque e nos salvamentos contra efeitos mentais.</p>"
+  },
+  "fo8kb5GW0OF3HPKK": {
+   "name": "Postura: Postura Kaiju",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Kaiju Stance]</p>\n<p>Você se torna Grande e fica desajeitado 1. Os únicos Golpes que você pode fazer são ataques de terra estilhaçante. Esses golpes causam 1d8 de dano contundente, pertencem ao grupo pugilato e têm os traços oscilante, mira fatal d12, alcance e desarmado. Em um sucesso crítico com um ataque de terra estilhaçante, todas as criaturas, exceto você, que estejam a até 10 pés do alvo, incluindo o próprio alvo, sofrem 1 ponto de dano de respingo contundente por dado de dano da arma.</p>\n<p>Você ignora terreno difícil.</p>"
+  },
+  "QDQwHxNowRwzUx9R": {
+   "name": "Postura: Postura Ondulacao Refletiva",
+   "description": "<p>Você pode fazer ataques de onda fluida que causam 1d6 de dano contundente. Eles pertencem ao grupo pugilato e têm os traços ágil, desarmar, acuidade, não-letal, derrubar, desarmado e água.</p>\n<p>Enquanto estiver na Postura da Ondulação Refletiva, você recebe um bônus de circunstância de +1 nos testes de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.Disarm]{Desarmar}, @UUID[Compendium.pf2e.actionspf2e.Item.Swim]{Nadar} ou @UUID[Compendium.pf2e.actionspf2e.Item.Trip]{Derrubar}, e recebe um bônus de circunstância de +2 na sua CD de Reflexos para evitar ser Desarmado e Derrubado.</p>"
+  },
+  "YNoBbHUu7enOSKyv": {
+   "name": "Postura: Resistência do Pomar",
+   "description": "<p>Você e seus aliados na sua aura cinética recebem resistência 5 a dano contundente e perfurante. Além disso, você e seus aliados afetados rolam duas vezes os testes simples para se recuperar de dano persistente e ficam com o resultado mais alto; este é um efeito de fortuna.</p><hr /><p><strong>Nível (+4)</strong> A resistência aumenta em 2.</p>"
+  },
+  "tPKXLtDJ3bzJcXlv": {
+   "name": "Postura: Sangue de Ferro",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Ironblood Stance]</p>\n<p>Você pode fazer ataques desarmados de varredura de ferro. Eles causam 1d8 de dano contundente; pertencem ao grupo pugilato; e têm os traços não-letal, aparar, amplitude e desarmado.</p>\n<p>Enquanto estiver na Postura do Sangue de Ferro, você recebe resistência 2 a todo dano. A resistência aumenta para 3 no 12º nível, para 4 no 16º nível e para 5 no 20º nível.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.Effect: Parry]</p>"
+  },
+  "GGebXpRPyONZB3eS": {
+   "name": "Postura: Semprefirme",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Everstand Stance]</p>\n<p>Você empunha o escudo com as duas mãos. Ao empunhar um escudo dessa forma, aumente em um passo o dado de dano de arma do umbo ou dos espinhos do escudo, e aumente em 2 a Dureza do escudo ao usar a reação Bloqueio com Escudo.</p>"
+  },
+  "ebCWQB5nfK19GpY5": {
+   "name": "Postura: Sintonia Geológica",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Geologic Attunement]</p>\n<p>Você recebe sentido sísmico (impreciso) na sua aura cinética.</p>\n<p>No 13º nível, ele se torna sentido sísmico preciso.</p>"
+  },
+  "kDTiRg9vVOYNnTyr": {
+   "name": "Postura: Soco de Pólvora",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Powder Punch Stance]</p>\n<p>No seu primeiro Golpe corpo a corpo a cada rodada com um ataque desarmado, @UUID[Compendium.pf2e.equipment-srd.Item.Knuckle Duster] ou @UUID[Compendium.pf2e.equipment-srd.Item.Black Powder Knuckle Dusters], você causa 1 de dano de fogo adicional. Se você obtiver um sucesso crítico em uma tentativa de @UUID[Compendium.pf2e.actionspf2e.Item.Shove]{Empurrar} enquanto estiver nesta postura, o alvo é empurrado 5 pés adicionais.</p>"
+  },
+  "pf9yvKNg6jZLrE30": {
+   "name": "Postura: Tigre",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Tiger Stance]</p>\n<p>Você pode fazer ataques de garra de tigre. Eles causam 1d8 de dano cortante; pertencem ao grupo pugilato; e têm os traços ágil, acuidade, não-letal e desarmado.</p>\n<p>Em um sucesso crítico com suas garras de tigre, se você causar dano, o alvo sofre 1d4 de dano de sangramento persistente.</p>\n<p>Enquanto o seu Deslocamento for de pelo menos 20 pés na Postura do Tigre, você pode Dar um Passo de 10 pés.</p>"
+  },
+  "NWOmJ6WJFheaGhho": {
+   "name": "Postura: Tiro Móvel",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Mobile Shot Stance]</p>\n<p>Seus Golpes à distância não acionam Ataques de Oportunidade nem outras reações que sejam acionadas por um ataque à distância.</p>\n<p>Se você tiver @UUID[Compendium.pf2e.actionspf2e.Item.Reactive Strike]{Golpe Reativo}, pode usá-lo com uma arma à distância carregada que esteja empunhando. A criatura que acionou o efeito precisa estar a até 5 pés de você para que você faça isso.</p>"
+  },
+  "l4QUaedYofnfXig0": {
+   "name": "Postura: Tiros Múltiplos",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Multishot Stance].</p>\n<p>Enquanto estiver nesta postura, a sua penalidade para Tiro Duplo é reduzida para -1, ou -2 se você adicionar a ação extra para fazer três Golpes. Se você sair da sua posição, esta postura termina.</p>"
+  },
+  "JW93FDTAOUNuCgIu": {
+   "name": "Postura: Trama de Espinhos",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Ravel of Thorns]</p>\n<p>Uma criatura que comece o turno nos espinhos sofre uma penalidade de circunstância de –10 pés nos seus Deslocamentos até sair da área. Os espinhos são terreno perigoso. Uma criatura sofre @Damage[(floor((@actor.level -4)/4)+2)[piercing]] de dano perfurante cada vez que se move para um desses quadrados. Se algum quadrado onde os espinhos crescem for água ou solo, dobre o dano do terreno perigoso para todos os espinhos. Se você se mover, os espinhos desaparecem; novos espinhos crescem no final do seu turno.</p><hr /><p><strong>Nível (+4)</strong> O dano aumenta em 1.</p>"
+  },
+  "gcR66Xgi12ICOVt7": {
+   "name": "Postura: Vento do deserto",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Desert Wind]</p>\n<p>Quando você usa um impulso de ar que cause dano e afete pelo menos uma criatura na sua aura cinética, esse impulso causa dano cortante adicional. Esse dano é dobrado se o impulso tiver um único alvo.</p>"
+  }
+ }
+}

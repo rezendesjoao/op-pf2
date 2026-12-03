@@ -24,7 +24,7 @@ O Pathfinder espera que o personagem tenha armas +1, armaduras +2 e runas de dan
 | potência de perícia | 3, 6, 9, 13, 15, 17, 20 | experiência de viagem |
 | ápice de atributo | 17 | o auge do corpo |
 
-Sem itens de bônus, o tesouro passa a ser o que a obra valoriza: Akuma no Mi, espadas com nome, dials, armas de kairoseki, mapas e berries.
+Sem itens de bônus, o tesouro passa a ser o que a obra valoriza: Akuma no Mi, espadas com nome, dials, armas de kairoseki, mapas e Belly.
 
 ## Quanto Haki cada um tem
 

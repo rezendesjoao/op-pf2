@@ -10,6 +10,7 @@
 
 import { MODULO } from "./constantes.mjs";
 import { COMPENDIOS_OFICIAIS_OCULTOS, ID_SECAO_HAKI, ID_SECAO_PODER } from "./configuracao.mjs";
+import { PERICIAS_FORA_DO_CENARIO } from "./ficha.mjs";
 
 /** Classes do cenário, pelo traço oficial de cada uma. */
 const CLASSES_PERMITIDAS = new Set([
@@ -64,7 +65,17 @@ const DEDICACOES_PERMITIDAS = [
   "Swashbuckler Dedication",
 ];
 
-const CATEGORIAS_FORA_DO_CENARIO = ["category:ancestry", "category:pfsboon", "category:deityboon", "category:curse", "category:calling"];
+/** Como as perícias fora do cenário aparecem nos pré-requisitos, em inglês e na tradução da comunidade. */
+const PERICIAS_DE_MAGIA = /\b(arcana|occultism|religion|arcanismo|ocultismo|religião)(?![\wÀ-ÿ])/i;
+
+const CATEGORIAS_FORA_DO_CENARIO = [
+  "category:ancestry",
+  "category:ancestryfeature",
+  "category:pfsboon",
+  "category:deityboon",
+  "category:curse",
+  "category:calling",
+];
 
 /* -------------------------------------------- */
 /*  1. Seletor de ancestralidade, classe etc.   */
@@ -100,13 +111,23 @@ async function talentosDeArquetipoPermitidos() {
     .filter((entrada) => entrada.type === "feat" && entrada.system?.traits?.value?.includes("archetype"))
     .map((entrada) => ({
       uuid: entrada.uuid,
-      nome: entrada.name.toLowerCase(),
+      // Com o Babele ligado, o nome e os pré-requisitos vêm traduzidos; o original fica em originalName.
+      nome: (entrada.originalName ?? entrada.flags?.babele?.originalName ?? entrada.name).toLowerCase(),
+      traduzido: entrada.name.toLowerCase(),
       requisitos: (entrada.system.prerequisites?.value ?? []).map((r) => String(r?.value ?? "").toLowerCase()),
     }));
 
+  // A lista do módulo está em inglês. Os pré-requisitos podem citar o nome em inglês ou o traduzido.
   const nomesLiberados = new Set(DEDICACOES_PERMITIDAS.map((nome) => nome.toLowerCase()));
-  const novos = [...nomesLiberados];
-  for (const candidato of candidatos) if (nomesLiberados.has(candidato.nome)) permitidos.add(candidato.uuid);
+  const novos = [];
+  const liberar = (candidato) => {
+    permitidos.add(candidato.uuid);
+    for (const nome of new Set([candidato.nome, candidato.traduzido])) {
+      nomesLiberados.add(nome);
+      novos.push(nome);
+    }
+  };
+  for (const candidato of candidatos) if (nomesLiberados.has(candidato.nome)) liberar(candidato);
 
   while (novos.length > 0) {
     const nome = novos.pop();
@@ -114,11 +135,7 @@ async function talentosDeArquetipoPermitidos() {
     for (const candidato of candidatos) {
       if (permitidos.has(candidato.uuid)) continue;
       if (!candidato.requisitos.some((requisito) => requisito.includes(nome))) continue;
-      permitidos.add(candidato.uuid);
-      if (!nomesLiberados.has(candidato.nome)) {
-        nomesLiberados.add(candidato.nome);
-        novos.push(candidato.nome);
-      }
+      liberar(candidato);
     }
   }
 
@@ -126,15 +143,38 @@ async function talentosDeArquetipoPermitidos() {
   return permitidos;
 }
 
-function talentoPermitido(entrada, arquetipos, tracosDeClasse) {
+let cacheDePericias = null;
+
+/** UUIDs dos talentos oficiais que pedem Arcana, Occultism ou Religion: o cenário não tem essas perícias. */
+async function talentosDePericiaDeMagia() {
+  if (cacheDePericias) return cacheDePericias;
+  const fora = new Set();
+  if (PERICIAS_FORA_DO_CENARIO.some((pericia) => pericia in CONFIG.PF2E.skills)) return fora; // ficha oficial
+  const pack = game.packs.get("pf2e.feats-srd");
+  if (!pack) return fora;
+  const indice = await pack.getIndex({ fields: ["system.prerequisites.value"] });
+  for (const entrada of indice) {
+    const requisitos = (entrada.system?.prerequisites?.value ?? []).map((r) => String(r?.value ?? ""));
+    if (requisitos.some((requisito) => PERICIAS_DE_MAGIA.test(requisito))) fora.add(entrada.uuid);
+  }
+  cacheDePericias = fora;
+  return fora;
+}
+
+function talentoPermitido(entrada, arquetipos, tracosDeClasse, semPericia) {
   if (!entrada.uuid.startsWith("Compendium.pf2e.")) return true; // do módulo, do mundo ou de outro módulo
   const opcoes = entrada.options;
   if (CATEGORIAS_FORA_DO_CENARIO.some((categoria) => opcoes.has(categoria))) return false;
   if (opcoes.has("trait:mythic")) return false;
+  if (semPericia.has(entrada.uuid)) return false;
   if (opcoes.has("trait:archetype")) return arquetipos.has(entrada.uuid);
-  if (opcoes.has("category:class")) {
+  if (opcoes.has("category:class") || opcoes.has("category:classfeature")) {
     const classes = tracosDeClasse.filter((traco) => opcoes.has(`trait:${traco}`));
-    return classes.length === 0 || classes.some((classe) => CLASSES_PERMITIDAS.has(classe));
+    if (classes.length > 0) return classes.some((classe) => CLASSES_PERMITIDAS.has(classe));
+    if (!opcoes.has("category:classfeature")) return true;
+    // Característica sem traço de classe (os portais do Kineticist, os ícones do Exemplar): vale a etiqueta,
+    // que começa com o nome da classe.
+    return [...CLASSES_PERMITIDAS].some((classe) => [...opcoes].some((opcao) => opcao.startsWith(`tag:${classe}-`)));
   }
   return true;
 }
@@ -148,7 +188,8 @@ export function filtrarNavegadorDeTalentos() {
     try {
       const arquetipos = await talentosDeArquetipoPermitidos();
       const tracosDeClasse = Object.keys(CONFIG.PF2E.classTraits);
-      this.indexData = this.indexData.filter((entrada) => talentoPermitido(entrada, arquetipos, tracosDeClasse));
+      const semPericia = await talentosDePericiaDeMagia();
+      this.indexData = this.indexData.filter((entrada) => talentoPermitido(entrada, arquetipos, tracosDeClasse, semPericia));
     } catch (erro) {
       console.error(`${MODULO} | não foi possível filtrar o navegador de talentos`, erro);
     }

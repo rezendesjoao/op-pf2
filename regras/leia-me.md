@@ -68,8 +68,7 @@ Distâncias em pés, como no site de referência: **5 pés = 1 quadrado = 1,5 m*
 
 ## Pendências que as ancestralidades deixaram em aberto
 
-- **Idiomas.** Em One Piece quase todo mundo fala a mesma língua. Os blocos mantêm a regra oficial de idiomas adicionais, mas a lista do cenário ainda não existe.
 - **Armas culturais.** Faltam os talentos de familiaridade com armas (Mosqueteiros de Inuarashi, Guardiões de Nekomamushi, gigantes de Elbaf) porque a lista de armas do cenário ainda não foi definida.
 - **Outras ancestralidades.** Homens-Peixe, Tritões, Gigantes, Anões Tontatta, Povo do Céu, e mais heranças humanas (Pescoço de Cobra, Três Olhos).
 - **Navio e combate naval.** A proposta de Funções prevê uma ação para cada posto no combate entre navios. O subsistema ainda não foi esboçado.
-- **Tesouro.** Sem itens mágicos de bônus, falta a lista do que se acha e se compra: Meito, dials, kairoseki, e o preço das coisas em berries.
+- **Tesouro.** Sem itens mágicos de bônus, falta a lista do que se acha e se compra: Meito, dials, kairoseki, e o preço das coisas em Belly.

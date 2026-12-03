@@ -38,7 +38,6 @@ const ancestralidades = [
     img: "systems/pf2e/icons/ancestries/human.webp",
     pv: 8,
     melhorias: ["livre", "livre"],
-    idiomasAdicionais: 1,
     tracos: ["human", "humanoid"],
     descricao: paragrafos(
       "<em>Do East Blue ao Novo Mundo, não existe mar sem humanos.</em> São o povo mais numeroso do mundo e o que mais se espalhou por ele: fundaram a maior parte dos reinos, enchem as fileiras da Marinha e também a maioria dos navios piratas. Não respiram debaixo d'água como os homens-peixe, não soltam faíscas como os minks e não vivem trezentos anos como os gigantes. O que um humano tem é vontade: um sonho absurdo, a teimosia de não largá-lo e uma tripulação para carregá-lo junto.",
@@ -551,7 +550,7 @@ const talentosHumanos = [
     img: "icons/skills/melee/unarmed-punch-fist-blue.webp",
     descricao: paragrafos(
       "Você aprendeu a lutar com o braço inteiro. Seu alcance com os braços passa a ser de 10 pés para:",
-      "<ul><li>Golpes com o punho e com outros ataques desarmados feitos com as mãos ou os braços (o soco longo já tem esse alcance e não ganha mais);</li><li>as ações de Atletismo Desarmar, Empurrar, Reposicionar e Derrubar, quando feitas com uma mão livre;</li><li>magias e habilidades com distância de toque.</li></ul>",
+      "<ul><li>Golpes com o punho e com outros ataques desarmados feitos com as mãos ou os braços (o soco longo já tem esse alcance e não ganha mais);</li><li>as ações de Atletismo Desarmar, Empurrar, Reposicionar e Derrubar, quando feitas com uma mão livre;</li><li>técnicas e habilidades com distância de toque.</li></ul>",
       "O alcance de armas empunhadas não muda.",
     ),
     regras: [
@@ -825,7 +824,7 @@ const talentosMink = [
     tracos: ["electricity", "mink"],
     img: "icons/magic/lightning/bolt-strike-creature-pink.webp",
     descricao: paragrafos(
-      "Sua descarga deixa os músculos do alvo dormentes. Quando um Golpe seu gasta a carga de Eletro, o alvo faz um salvamento de @Check[fortitude|against:class-spell]{Fortitude} contra a maior entre a sua CD de classe e a sua CD de magia.",
+      "Sua descarga deixa os músculos do alvo dormentes. Quando um Golpe seu gasta a carga de Eletro, o alvo faz um salvamento de @Check[fortitude|against:class-spell]{Fortitude} contra a sua CD de classe (ou a sua CD de técnica, se for maior).",
       "<strong>Sucesso</strong> Sem efeito.",
       `<strong>Falha</strong> O alvo fica ${C.desajeitado(1)} até o início do seu próximo turno.`,
       `<strong>Falha crítica</strong> Como a falha, e o alvo também fica ${C.atordoado(1)}.`,
@@ -878,7 +877,7 @@ const talentosMink = [
     frequencia: { max: 1, per: "PT1H" },
     img: "icons/magic/lightning/bolt-strike-explosion-blue.webp",
     descricao: paragrafos(
-      "Você salta e, no ar, solta toda a carga do corpo de uma vez. Você pode Saltar. Em seguida, cada criatura em uma @Template[emanation|distance:10]{emanação de 10 pés} ao seu redor, menos você, sofre @Damage[(5+max(0,floor((@actor.level-9)/2)))d6[electricity]|options:area-damage]{5d6 de dano de eletricidade}, com um salvamento básico de @Check[reflex|against:class-spell|basic|options:area-effect]{Reflexos} contra a maior entre a sua CD de classe e a sua CD de magia. A descarga não escolhe lado: aliados na área também são atingidos.",
+      "Você salta e, no ar, solta toda a carga do corpo de uma vez. Você pode Saltar. Em seguida, cada criatura em uma @Template[emanation|distance:10]{emanação de 10 pés} ao seu redor, menos você, sofre @Damage[(5+max(0,floor((@actor.level-9)/2)))d6[electricity]|options:area-damage]{5d6 de dano de eletricidade}, com um salvamento básico de @Check[reflex|against:class-spell|basic|options:area-effect]{Reflexos} contra a sua CD de classe (ou a sua CD de técnica, se for maior). A descarga não escolhe lado: aliados na área também são atingidos.",
       "O dano aumenta em 1d6 no 11º nível e a cada 2 níveis depois dele.",
     ),
   }),

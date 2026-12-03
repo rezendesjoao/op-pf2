@@ -1,11 +1,11 @@
 {
   "id": "op-pf2",
   "title": "One Piece PF2e",
-  "description": "Homebrew de One Piece para Pathfinder 2e, em portuguÃªs: as ancestralidades Humano e Mink, as 13 classes do cenÃ¡rio, as FunÃ§Ãµes da tripulaÃ§Ã£o, Akuma no Mi, Haki e as regras do cenÃ¡rio. Restringe as opÃ§Ãµes de criaÃ§Ã£o de personagem ao que existe no homebrew.",
-  "version": "0.1.0",
+  "description": "Homebrew de One Piece para Pathfinder 2e, em português: as ancestralidades Humano e Mink, as 13 classes do cenário, as Funções da tripulação, Akuma no Mi, Haki e as regras do cenário. Restringe as opções de criação de personagem ao que existe no homebrew.",
+  "version": "0.2.0",
   "url": "https://github.com/rezendesjoao/op-pf2",
   "manifest": "https://github.com/rezendesjoao/op-pf2/releases/latest/download/module.json",
-  "download": "https://github.com/rezendesjoao/op-pf2/releases/download/v0.1.0/module.zip",
+  "download": "https://github.com/rezendesjoao/op-pf2/releases/download/v0.2.0/module.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371"
@@ -20,18 +20,49 @@
           "verified": "8.7.2"
         }
       }
+    ],
+    "recommends": [
+      {
+        "id": "pathfinder-2e-pt-br",
+        "type": "module",
+        "reason": "Tradução do sistema e dos compêndios oficiais para português."
+      },
+      {
+        "id": "babele",
+        "type": "module",
+        "reason": "Necessário para a tradução dos compêndios oficiais."
+      },
+      {
+        "id": "pt-BR",
+        "type": "module",
+        "reason": "Tradução da interface do Foundry para português."
+      }
     ]
   },
-  "esmodules": ["scripts/main.mjs"],
-  "styles": ["estilos/op-pf2.css"],
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "estilos/op-pf2.css"
+  ],
+  "languages": [
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    }
+  ],
   "packs": [
     {
       "name": "ancestralidades",
-      "label": "Ancestralidades e HeranÃ§as",
+      "label": "Ancestralidades e Heranças",
       "path": "packs/ancestralidades",
       "type": "Item",
       "system": "pf2e",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "talentos-ancestralidade",
@@ -39,7 +70,10 @@
       "path": "packs/talentos-ancestralidade",
       "type": "Item",
       "system": "pf2e",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "classes",
@@ -47,15 +81,21 @@
       "path": "packs/classes",
       "type": "Item",
       "system": "pf2e",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "funcoes",
-      "label": "FunÃ§Ãµes na TripulaÃ§Ã£o",
+      "label": "Funções na Tripulação",
       "path": "packs/funcoes",
       "type": "Item",
       "system": "pf2e",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "akuma-no-mi",
@@ -63,7 +103,10 @@
       "path": "packs/akuma-no-mi",
       "type": "Item",
       "system": "pf2e",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "haki",
@@ -71,15 +114,22 @@
       "path": "packs/haki",
       "type": "Item",
       "system": "pf2e",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "dadivas",
-      "label": "DÃ¡divas do Mestre",
+      "label": "Dádivas do Mestre",
       "path": "packs/dadivas",
       "type": "Item",
       "system": "pf2e",
-      "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "efeitos",
@@ -87,22 +137,32 @@
       "path": "packs/efeitos",
       "type": "Item",
       "system": "pf2e",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "regras",
-      "label": "Regras do CenÃ¡rio",
+      "label": "Regras do Cenário",
       "path": "packs/regras",
       "type": "JournalEntry",
       "system": "pf2e",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "macros",
       "label": "Macros do Mestre",
       "path": "packs/macros",
       "type": "Macro",
-      "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "packFolders": [
@@ -134,7 +194,7 @@
           },
           "haki": {
             "label": "Haki",
-            "description": "Uma criatura com este traÃ§o tem o Haki desperto: os Golpes dela contam como Golpes com Matoi, atravessam a intangibilidade de um Logia e ignoram as imunidades de corpo de uma Akuma no Mi."
+            "description": "Uma criatura com este traço tem o Haki desperto: os Golpes dela contam como Golpes com Matoi, atravessam a intangibilidade de um Logia e ignoram as imunidades de corpo de uma Akuma no Mi."
           }
         },
         "featTraits": {
@@ -144,35 +204,35 @@
           },
           "poder": {
             "label": "Poder",
-            "description": "A entrada de um dos trÃªs caminhos do Poder: Akuma no Mi, Haki, ou TÃ©cnica e CiÃªncia. Ocupa o espaÃ§o de Poder de 1Âº nÃ­vel."
+            "description": "A entrada de um dos três caminhos do Poder: Akuma no Mi, Haki, ou Técnica e Ciência. Ocupa o espaço de Poder de 1º nível."
           },
           "akuma": {
             "label": "Akuma",
-            "description": "Vem de uma Akuma no Mi. NÃ£o Ã© magia e nÃ£o pertence a nenhuma tradiÃ§Ã£o. NÃ£o funciona enquanto o usuÃ¡rio estÃ¡ sem forÃ§as, no mar ou em contato com kairoseki."
+            "description": "Vem de uma Akuma no Mi. Não é magia e não pertence a nenhuma tradição. Não funciona enquanto o usuário está sem forças, no mar ou em contato com kairoseki."
           },
           "logia": {
             "label": "Logia",
-            "description": "Uma Akuma no Mi de elemento. O usuÃ¡rio Ã© intangÃ­vel: imune a todo dano fÃ­sico de quem nÃ£o tem Haki, e imune ao prÃ³prio elemento."
+            "description": "Uma Akuma no Mi de elemento. O usuário é intangível: imune a todo dano físico de quem não tem Haki, e imune ao próprio elemento."
           },
           "paramecia": {
             "label": "Paramecia",
-            "description": "Uma Akuma no Mi que muda o corpo do usuÃ¡rio, produz uma substÃ¢ncia ou uma forÃ§a, ou muda uma regra do mundo."
+            "description": "Uma Akuma no Mi que muda o corpo do usuário, produz uma substância ou uma força, ou muda uma regra do mundo."
           },
           "zoan": {
             "label": "Zoan",
-            "description": "Uma Akuma no Mi de transformaÃ§Ã£o, com forma animal e forma hÃ­brida."
+            "description": "Uma Akuma no Mi de transformação, com forma animal e forma híbrida."
           },
           "esforco": {
-            "label": "EsforÃ§o",
-            "description": "Um golpe grande. VocÃª sÃ³ usa uma tÃ©cnica de esforÃ§o por rodada, e depois dela precisa gastar uma aÃ§Ã£o para Concentrar antes de usar outra tÃ©cnica de Akuma no Mi. O Golpe da Fruta continua disponÃ­vel."
+            "label": "Esforço",
+            "description": "Um golpe grande. Você só usa uma técnica de esforço por rodada, e depois dela precisa gastar uma ação para Concentrar antes de usar outra técnica de Akuma no Mi. O Golpe da Fruta continua disponível."
           },
           "haki": {
             "label": "Haki",
-            "description": "Um talento de Haki. As tÃ©cnicas com custo gastam pontos da Reserva de Haki, que usa as regras de pontos de foco."
+            "description": "Um talento de Haki. As técnicas com custo gastam pontos da Reserva de Haki, que usa as regras de pontos de foco."
           },
           "haki-avancado": {
-            "label": "Haki avanÃ§ado",
-            "description": "Um talento de Haki que sÃ³ quem segue o caminho do Haki pode aprender."
+            "label": "Haki avançado",
+            "description": "Um talento de Haki que só quem segue o caminho do Haki pode aprender."
           },
           "garra": {
             "label": "Garra",
@@ -180,21 +240,21 @@
           },
           "mera-mera": {
             "label": "Mera Mera",
-            "description": "Uma tÃ©cnica da Mera Mera no Mi."
+            "description": "Uma técnica da Mera Mera no Mi."
           },
           "gura-gura": {
             "label": "Gura Gura",
-            "description": "Uma tÃ©cnica da Gura Gura no Mi."
+            "description": "Uma técnica da Gura Gura no Mi."
           },
           "uo-uo-seiryu": {
             "label": "Uo Uo: Seiryu",
-            "description": "Uma tÃ©cnica da Uo Uo no Mi, Modelo Seiryu."
+            "description": "Uma técnica da Uo Uo no Mi, Modelo Seiryu."
           }
         },
         "weaponTraits": {
           "kairoseki": {
             "label": "Kairoseki",
-            "description": "Feita de kairoseki, a pedra do mar. Um Golpe com esta arma ignora a intangibilidade de um Logia e ativa a fraqueza a kairoseki de todo usuÃ¡rio de Akuma no Mi."
+            "description": "Feita de kairoseki, a pedra do mar. Um Golpe com esta arma ignora a intangibilidade de um Logia e ativa a fraqueza a kairoseki de todo usuário de Akuma no Mi."
           }
         },
         "damageTypes": {

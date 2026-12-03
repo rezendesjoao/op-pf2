@@ -1,0 +1,12 @@
+{
+ "entries": {
+  "fRlvmul3LbLo2xvR": {
+   "name": "Efeito: Aparar",
+   "description": "<p>Você recebe um bônus de circunstância na CA.</p>"
+  },
+  "2YgXoHvJfrDHucMr": {
+   "name": "Efeito: Erguer um Escudo",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Raise a Shield]</p>\n<p>Quando você Ergueu um Escudo, você recebe o bônus de circunstância na CA listado para ele.</p>"
+  }
+ }
+}

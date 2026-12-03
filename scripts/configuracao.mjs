@@ -81,6 +81,34 @@ export function registrarConfiguracoes() {
     requiresReload: true,
   });
 
+  game.settings.register(MODULO, "adaptarFicha", {
+    name: "Adaptar a ficha ao cenário",
+    hint: "Tira da ficha o que o cenário não usa (divindade, idiomas, gênero e pronomes, aba da Sociedade Pathfinder), troca os termos de magia por técnicas e Reserva de Haki, e mostra o dinheiro em Belly.",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: true,
+    requiresReload: true,
+  });
+
+  game.settings.register(MODULO, "bellyPorPecaDeOuro", {
+    name: "Belly por peça de ouro",
+    hint: "Quanto vale, em Belly, 1 peça de ouro dos preços oficiais. Com 10.000, uma espada de 1 peça de ouro custa ฿ 10.000 e o dinheiro inicial de 15 peças de ouro vira ฿ 150.000. O menor valor que a ficha guarda é 1 peça de cobre, isto é, um centésimo desta taxa.",
+    scope: "world",
+    config: true,
+    type: Number,
+    default: 10000,
+    requiresReload: true,
+  });
+
+  // Por navegador: se este jogador já respondeu à oferta de trocar a interface para português.
+  game.settings.register(MODULO, "idiomaOferecido", {
+    scope: "client",
+    config: false,
+    type: Boolean,
+    default: false,
+  });
+
   game.settings.register(MODULO, "versaoDaConfiguracao", {
     scope: "world",
     config: false,
@@ -126,6 +154,34 @@ export async function desfazerConfiguracao() {
 
   await game.settings.set(MODULO, "versaoDaConfiguracao", `recusada-${VERSAO_DA_CONFIGURACAO}`);
   ui.notifications.info("One Piece PF2e: configuração desfeita. As variantes e os compêndios voltaram ao padrão do PF2e.");
+}
+
+/**
+ * O idioma da interface é escolha de cada navegador, e o Foundry começa em inglês. Com as traduções ligadas
+ * no mundo, o módulo oferece uma vez a troca para português, para ninguém jogar com a ficha pela metade.
+ */
+export async function oferecerPortugues() {
+  if (game.i18n.lang === "pt-BR" || game.settings.get(MODULO, "idiomaOferecido")) return;
+  const idiomas = game.settings.settings.get("core.language")?.choices ?? {};
+  if (!("pt-BR" in idiomas) && !game.modules.get("pt-BR")?.active && !game.modules.get("pathfinder-2e-pt-br")?.active) return;
+
+  const aceitou = await foundry.applications.api.DialogV2.confirm({
+    window: { title: "One Piece PF2e: interface em português" },
+    content: `
+      <div class="op-pf2-aviso">
+        <p>Este mundo tem a ficha, os talentos e as regras em português, mas o seu Foundry está em outro idioma.</p>
+        <p>Trocar o idioma deste navegador para <strong>Português (Brasil)</strong>? A página recarrega em seguida.</p>
+        <p>Dá para mudar depois em Configurações → Idioma.</p>
+      </div>`,
+    yes: { label: "Usar português" },
+    no: { label: "Deixar como está" },
+    rejectClose: false,
+  });
+  if (aceitou === null || aceitou === undefined) return; // fechou sem responder: pergunta de novo na próxima vez
+  await game.settings.set(MODULO, "idiomaOferecido", true);
+  if (aceitou !== true) return;
+  await game.settings.set("core", "language", "pt-BR");
+  window.location.reload();
 }
 
 /** Na primeira vez que o Mestre abre o mundo com o módulo ligado, pergunta se aplica a configuração. */

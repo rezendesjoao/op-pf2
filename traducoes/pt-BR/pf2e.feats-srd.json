@@ -1,0 +1,1789 @@
+{
+ "entries": {
+  "Ws9JlysHcFoz6WAQ": {
+   "name": "Acuidade Forense",
+   "description": "<p>Você entende os princípios da medicina forense, o que o torna melhor em examinar um corpo para determinar a causa da morte ou do ferimento.</p>\n<p>Você pode realizar um exame forense em um corpo, conforme descrito em @UUID[Compendium.pf2e.actionspf2e.Item.Recall Knowledge]{Recordar Conhecimento} na perícia Medicina, na metade do tempo normal que levaria (até um mínimo de 5 minutos).</p>\n<p>Se você obtiver sucesso no seu teste, pode fazer imediatamente um teste para Recordar Conhecimento para dar seguimento a algo que encontrou, com +2 de bônus de circunstância.</p>\n<p>Esse teste costuma estar relacionado à causa do ferimento ou da morte, como um teste de Manufatura para identificar um veneno ou uma arma que foi usada ou um teste adicional de Medicina para identificar uma doença específica. Se preferir, você pode, em vez disso, tentar Recordar Conhecimento sobre o tipo de criatura cujo corpo estava examinando, usando a perícia apropriada e recebendo o mesmo bônus de circunstância.</p>\n<p>O bônus de circunstância aumenta para +3 se você tiver proficiência de mestre em Medicina e +4 se tiver proficiência lendária.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Medicina"
+    }
+   ]
+  },
+  "d2opppdcH19LrAgy": {
+   "name": "Acuidade Tática",
+   "description": "<p>Mesmo que você não saiba muito sobre as criaturas que a compõem, você sempre consegue reconhecer as capacidades de uma tropa por meio de características como a formação em que ela se move ou até pistas mais sutis que outros poderiam deixar passar. Você sempre pode usar Saber de Guerra quando [[/act recall-knowledge skill=warfare-lore]] para identificar uma tropa. Isso funciona como usar um Saber aplicável para identificar uma criatura. Se você for lendário em Saber de Guerra, reduza em 5 qualquer ajuste na CD do teste de Recordar Conhecimento causado pela raridade da tropa.</p>\n<p>Se você lidera uma tropa, quando usa com sucesso Saber de Guerra para identificar uma tropa, essa tropa sofre uma penalidade de circunstância de -1 em salvamentos contra as habilidades ofensivas da sua tropa até o final do seu próximo turno.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em Saber de Guerra"
+    }
+   ]
+  },
+  "SheifYobjKqyK3Fv": {
+   "name": "Adulterar",
+   "description": "<p>Você adultera a arma ou a armadura de um inimigo, usando uma mão livre. Escolha uma arma segurada por um inimigo ao seu alcance ou uma armadura vestida por um inimigo ao seu alcance. Tente um @Check[crafting|against:reflex] contra a CD de Reflexos do inimigo.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> Sua adulteração é incrivelmente eficaz. Se você adulterou uma arma, o inimigo sofre uma penalidade de circunstância de -2 em jogadas de ataque e jogadas de dano com essa arma. Se você adulterou uma armadura, a armadura atrapalha o movimento do inimigo, deixando-o @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard] e impondo uma penalidade de –10 pés em seus Deslocamentos. O efeito dura até que o inimigo Interaja para removê-lo, independentemente de qual você usou. @UUID[Compendium.pf2e.feat-effects.Item.Effect: Armor Tampered With (Critical Success)] @UUID[Compendium.pf2e.feat-effects.Item.Effect: Weapon Tampered With (Critical Success)]</p>\n<p><strong>Sucesso</strong> Sua adulteração é temporariamente eficaz. Como no sucesso crítico, mas o efeito termina no início do seu próximo turno, mesmo que o inimigo não Interaja para encerrá-lo. @UUID[Compendium.pf2e.feat-effects.Item.Effect: Armor Tampered With (Success)] @UUID[Compendium.pf2e.feat-effects.Item.Effect: Weapon Tampered With (Success)]</p>\n<p><strong>Falha Crítica</strong> Sua adulteração sai pela culatra de forma dramática, criando uma pequena explosão a partir de suas próprias ferramentas ou equipamento. Você sofre @Damage[(@actor.level)[fire]]{dano de fogo igual ao seu nível}.</p>"
+  },
+  "x9xA8P2Vlz98He7C": {
+   "name": "Afixação Rápida",
+   "description": "<p>Você leva apenas 1 minuto para @UUID[Compendium.pf2e.actionspf2e.Item.Affix a Talisman]{Afixar um Talismã}. Se você for lendário em Manufatura, pode Afixar um Talismã como uma atividade de 3 ações.</p>",
+   "prerequisites": [
+    {
+     "value": "mestre em Manufatura"
+    }
+   ]
+  },
+  "cISZPoI675He4aNh": {
+   "name": "Agarrão de Serra",
+   "description": "<p><strong>Requerimentos</strong> Você está empunhando duas armas, pelo menos uma das quais é um sabre serrilhado.</p><hr /><p>Seu treinamento com sabres serrilhados permite imobilizar um inimigo usando suas lâminas gêmeas. Faça um Golpe com cada arma contra a mesma criatura. Se você causar dano de ataque furtivo, você pode tentar imediatamente [[/act grapple]] a criatura, mesmo sem ter uma mão livre. Se você causou dano com ambos os Golpes, sua penalidade por ataques múltiplos não é aplicada à tentativa de Agarrar.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em sabres serrilhados"
+    }
+   ]
+  },
+  "mpuWLBCw1dUKivRO": {
+   "name": "Agarrão Degolador",
+   "description": "<p><strong>Acionamento</strong> Uma criatura tenta @UUID[Compendium.pf2e.actionspf2e.Item.Escape]{Escapar} do seu Agarrão de Serra.</p><hr /><p>Você pode punir uma criatura que tenta escapar das suas lâminas. Faça um Golpe corpo a corpo contra a criatura que acionou a reação. Se acertar, a criatura sofre uma penalidade de circunstância de -4 em sua tentativa de Escapar e 1d6 de dano de sangramento.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Effect: Cutthroat Grapple]</p>",
+   "prerequisites": [
+    {
+     "value": "Agarrão de Serra"
+    }
+   ]
+  },
+  "w7dOgJvqAqyqSeSQ": {
+   "name": "Aliados diabólicos",
+   "description": "<p>Você pode invocar diabos para auxiliar seus esforços em impedir atos criminosos. Você ganha @UUID[Compendium.pf2e.spells-srd.Item.Summon Fiend] como uma magia inata de 6º círculo de uma tradição à sua escolha, a qual você pode conjurar uma vez por dia. Quando você conjura essa magia, só pode convocar criaturas que tenham o traço diabo. No 14º nível e a cada 2 níveis depois disso, a magia é potencializada em um círculo (até o máximo de 10º círculo quando você alcançar o 20º nível).</p>",
+   "prerequisites": [
+    {
+     "value": "Ordem do Portal"
+    }
+   ]
+  },
+  "TsgW87kYudNr6Bfp": {
+   "name": "Alquimia do Desejo",
+   "description": "<p>Você aprendeu os segredos mais ocultos de Artokus Kirran, o que lhe concede a capacidade de criar alquimia infundida com o poder dos desejos.</p>\n<p>Uma vez por dia, quando você usa @UUID[Compendium.pf2e.classfeatures.Item.Advanced Alchemy] durante suas preparações diárias, você pode gastar um lote de reagentes infundidos para criar um frasco do desejo contendo uma única magia arcana comum à sua escolha de 8º nível ou inferior.</p>\n<p>A magia deve ter um tempo de conjuração de no máximo 3 ações, nenhum Custo e deve poder ter você como alvo. Somente você pode Ativar o frasco do desejo, o que leva o mesmo número de ações @UUID[Compendium.pf2e.actionspf2e.Item.Interact] que o tempo de conjuração da magia e concede a você os efeitos da magia.</p>"
+  },
+  "Tr2SnOE2WqFIIWIK": {
+   "name": "Ampliar Companheiro",
+   "description": "<p>Você torna seu companheiro enorme. Você recebe a magia de guardião @UUID[Compendium.pf2e.spells-srd.Item.Enlarge Companion]{Ampliar Companheiro}. Aumente em 1 o número de Pontos de Foco da sua reserva de foco.</p>",
+   "prerequisites": [
+    {
+     "value": "um companheiro animal"
+    },
+    {
+     "value": "magias de guardião"
+    }
+   ]
+  },
+  "Mvay7CiSN8snJ7DK": {
+   "name": "Amplitude Perpétua",
+   "description": "<p>Você ampliou seu suprimento de itens quase infinitos. Escolha um campo de pesquisa. Acrescente um item da lista de opções disponíveis para esse campo de infusões perpétuas, ou dois itens se escolher seu próprio campo.</p>\n<p>Se você tem @UUID[Compendium.pf2e.classfeatures.Item.Perpetual Potency (Toxicologist)]{Potência Perpétua} ou @UUID[Compendium.pf2e.classfeatures.Item.Perpetual Perfection (Toxicologist)]{Perfeição Perpétua}, você ganha um item adicional (ou itens, se escolheu seu próprio campo) apropriado ao campo que escolheu, por exemplo, uma versão de nível mais alto da bomba que escolheu ou um novo veneno.</p>",
+   "prerequisites": [
+    {
+     "value": "infusões perpétuas"
+    }
+   ]
+  },
+  "Z4fZuktYgozKUxVV": {
+   "name": "Aproveitar a Vantagem",
+   "description": "<p><strong>Requerimentos</strong> Sua última ação neste turno foi tentar um @UUID[Compendium.pf2e.feats-srd.Item.Dirty Trick] contra um inimigo.</p><hr /><p>Você aproveita qualquer vantagem momentânea que puder ao lutar sujo. Você faz um Golpe à distância ou Interage para Recarregar; fazer isso não provoca nenhuma reação do inimigo exigido. Se você obteve sucesso ou sucesso crítico em seu Truque Sujo, fazer ataques à distância e Interagir para Recarregar não provocam reações desse inimigo enquanto ele permanecer @UUID[Compendium.pf2e.conditionitems.Item.Clumsy]{Desajeitado} por causa do seu Truque Sujo.</p>",
+   "prerequisites": [
+    {
+     "value": "Truque Sujo"
+    }
+   ]
+  },
+  "rwTbN2A2ZO7CdKoC": {
+   "name": "Armadilhas Impossíveis",
+   "description": "<p>Você pode criar arapucas intermináveis de duração mais curta, protegendo seu covil ou usando-as contra inimigos.</p>\n<p>Uma vez por minuto, você pode @UUID[Compendium.pf2e.actionspf2e.Item.Craft]{Manufaturar} uma das arapucas que preparou para implantação rápida sem gastar a arapuca preparada. Depois de implantada, essa arapuca dura 10 minutos antes de perder a eficácia.</p>",
+   "prerequisites": [
+    {
+     "value": "Arapucas Abundantes"
+    }
+   ]
+  },
+  "VQz5VypVRLCloapa": {
+   "name": "Armas Ancestrais",
+   "description": "<p>Você mescla técnicas monásticas com os estilos de luta ancestrais do seu povo. Escolha uma ancestralidade para a qual você tenha acesso a todas as armas com esse traço. Para você, armas corpo a corpo com esse traço de ancestralidade e com o traço ágil ou acuidade ganham o traço monge.</p>",
+   "prerequisites": [
+    {
+     "value": "Arsenal Monástico"
+    },
+    {
+     "value": "um talento que conceda acesso a todas as armas com um traço de ancestralidade (como elfo ou orc)"
+    }
+   ]
+  },
+  "lQrUHfzXwCFR04Vr": {
+   "name": "Arrancada da Superfície",
+   "description": "<p>Você faz uma arrancada dedicada para entrar na água ou emergir em terra. Se você começa em terra ao usar esta habilidade, você Anda e, depois, Nada duas vezes se estiver na água. Se você começa na água ao usar esta habilidade, você Nada e, depois, Anda duas vezes se estiver em terra.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Saqueador Marinho"
+    }
+   ]
+  },
+  "po0WNUVwtaEBK8LH": {
+   "name": "Arredores Sinistros",
+   "description": "<p>O mundo natural pode ser assustador para quem não está acostumado a ele, e você o torna ainda mais assustador. Se você está @UUID[Compendium.pf2e.conditionitems.Item.Hidden]{Escondido} de uma criatura, você pode tentar [[/act demoralize]] sem perder sua condição de escondido, imitando os sons de feras estranhas ou fazendo a folhagem farfalhar de modo ameaçador. Quando você faz isso, você não sofre penalidade no seu teste se o alvo não entender o seu idioma.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Intimidação"
+    },
+    {
+     "value": "treinado em Furtividade"
+    }
+   ]
+  },
+  "9yko78REsaw7i2gr": {
+   "name": "Arremesso Suplex",
+   "description": "<p><strong>Requerimentos</strong> Você tem uma criatura @UUID[Compendium.pf2e.conditionitems.Item.Grabbed] ou @UUID[Compendium.pf2e.conditionitems.Item.Restrained].</p>\n<hr />\n<p>Flexionando o corpo inteiro, você ergue seu oponente sobre a cabeça e o arremessa no chão. Faça um Golpe desarmado corpo a corpo contra a criatura que você agarrou ou restringiu; em um sucesso, o alvo cai @UUID[Compendium.pf2e.conditionitems.Item.Prone] e, em um sucesso crítico, o alvo cai prostrado e sofre @Damage[2d6[bludgeoning]] de dano contundente adicional. Independentemente de o Golpe ter sucesso, você solta imediatamente o alvo.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Lutador de Luta Livre"
+    }
+   ]
+  },
+  "EOmTf95t03y4IGdp": {
+   "name": "Arrogância Dracônica",
+   "description": "<p>Poucos podem desviá-lo de seus objetivos enquanto a fúria do combate o preenche. Enquanto estiver em fúria, você ganha um bônus de estado de +2 em salvamentos contra efeitos de emoção.</p>",
+   "prerequisites": [
+    {
+     "value": "instinto dracônico"
+    }
+   ]
+  },
+  "UhIQ1lgwwtoeHFmf": {
+   "name": "Assim no Tabuleiro, Assim no Campo de Batalha",
+   "description": "<p>Você é um mestre dos jogos de estratégia, capaz de traduzir estratégias e mecânicas desses jogos para as batalhas reais que eles foram criados para simular. Você pode usar sua graduação de proficiência em Saber de Jogos para qualquer coisa que exija proficiência em Saber de Guerra (como pré-requisitos) e usar seu modificador de Saber de Jogos no lugar do seu modificador de Saber de Guerra em testes. Você pode usar Saber de Jogos para [[/act make-an-impression]] com profissionais militares, como mercenários e comandantes. Sua reputação como estrategista abre oportunidades quando você está em um acampamento militar, perto de um campo de batalha ou em outro lugar com numerosos soldados não hostis, permitindo que você @UUID[Compendium.pf2e.actionspf2e.Item.Earn Income]{Ganhe Proventos} com Saber de Jogos com um nível de tarefa de pelo menos o seu nível -1.</p>\n<p>Se você lidera uma tropa e teve tempo de criar um vínculo de escaramuça com ela, você também passou tempo revendo os detalhes da estratégia e até jogou contra muitos membros da sua tropa. Uma vez por dia, você pode rolar Saber de Jogos para a iniciativa ao liderar essa tropa.</p>",
+   "prerequisites": [
+    {
+     "value": "mestre em Saber de Jogos"
+    }
+   ]
+  },
+  "Lc4dJZivRwU3QEmT": {
+   "name": "Assistência com Armadura",
+   "description": "<p>Depois do seu serviço auxiliando combatentes de armadura, você está habituado a ajudar a si mesmo e aos outros a vestir equipamento pesado.</p>\n<p>Você pode fazer um teste de Atletismo ou de Saber de Guerra com uma CD determinada pelo Mestre (mas geralmente 15 para armadura comum, CD 20 para armadura incomum e CD 25 para armadura rara) para reduzir à metade o tempo que você leva para vestir uma armadura.</p>\n<p>Você pode reduzir à metade o tempo de um aliado para vestir uma armadura trabalhando com ele para vesti-la e obtendo sucesso em um teste de Atletismo ou de Saber de Guerra contra a mesma CD.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Atletismo ou Saber de Guerra"
+    }
+   ]
+  },
+  "tmGsnUkPv8SIhBgn": {
+   "name": "Atleta Extravagante",
+   "description": "<p>Sua bravata permite realizar feitos incríveis: escalar, nadar e saltar muito além da sua capacidade normal. Enquanto tiver @UUID[Compendium.pf2e.classfeatures.Item.Panache]{Bravata}, você recebe os seguintes benefícios.</p><ul><li>Você recebe Deslocamentos de escalada e de natação iguais à metade do seu Deslocamento terrestre.</li><li>As CDs dos seus @UUID[Compendium.pf2e.actionspf2e.Item.High Jump]{Saltos em Altura} e @UUID[Compendium.pf2e.actionspf2e.Item.Long Jump]{Saltos em Distância} diminuem em 10. Isso não se acumula com outras habilidades que reduzam essas CDs.</li><li>A distância que você pode se mover com um @UUID[Compendium.pf2e.actionspf2e.Item.Leap]{Saltar} vertical aumenta para 5 pés. Sua distância para um Saltar horizontal aumenta para 15 pés se seu Deslocamento for de pelo menos 15 pés, ou para 20 pés se seu Deslocamento for de pelo menos 30 pés.</li></ul>",
+   "prerequisites": [
+    {
+     "value": "especialista em Atletismo"
+    }
+   ]
+  },
+  "ts2A1XeuPRzaCZgA": {
+   "name": "Atropelamento",
+   "description": "<p><strong>Requerimentos</strong> Você está pilotando um veículo.</p><hr /><p>Em suas mãos, qualquer veículo é uma arma. Quando você usa @UUID[Compendium.pf2e.actionspf2e.Item.Run Over], pode usar sua CD de classe no lugar da CD de colisão do veículo. Seu veículo pode Atropelar qualquer número de criaturas de até um tamanho menor que o do veículo ou investir contra qualquer criatura ou objeto alvo em seu caminho de até o tamanho do seu veículo.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Piloto de Manobras"
+    }
+   ]
+  },
+  "6yJxUx0W2hwHckNi": {
+   "name": "Automação Total",
+   "description": "<p>Você se torna tão entrelaçado com suas inovações que pode usá-las sem pensar duas vezes. Você está permanentemente @UUID[Compendium.pf2e.conditionitems.Item.Quickened]{Acelerado}. A forma como você pode usar a ação extra depende da sua inovação.</p>\n<ul>\n<li><strong>Armadura</strong> Sua armadura responde aos estímulos mais sutis para mover você na direção certa enquanto você a estiver vestindo. Você pode usar a ação extra para Andar, Dar um Passo ou usar uma forma de movimento fornecida por sua inovação (como Voar ou Nadar).</li>\n<li><strong>Constructo</strong> Sua capacidade de comandar seu constructo se torna instintiva. Você pode usar a ação extra para Comandar sua inovação de constructo (ou para fornecer 1 das ações se você escolher gastar 2 ações para Comandar seu constructo).</li>\n<li><strong>Arma</strong> Sua arma se torna mais fácil de empunhar com eficiência mortal, quase como se fosse uma extensão do seu corpo. Ela voa sem esforço em direção a qualquer alvo que você escolher enquanto você a estiver segurando. Você pode usar a ação extra para Golpear com sua inovação.</li>\n</ul>",
+   "prerequisites": [
+    {
+     "value": "inovação de armadura, constructo ou arma"
+    }
+   ]
+  },
+  "voYr7ygVcWmlg1f4": {
+   "name": "Avaliação do Artesão",
+   "description": "<p>Seu conhecimento da construção dos itens permite discernir também seus efeitos mágicos. Você pode usar Manufatura em vez de uma perícia associada a uma tradição mágica para @UUID[Compendium.pf2e.actionspf2e.Item.Identify Magic]{Identificar Magia} em itens mágicos, mas não em nenhum outro tipo de magia.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Manufatura"
+    }
+   ]
+  },
+  "hrmQgRygMTHlMyKL": {
+   "name": "Balançar o Barco",
+   "description": "<p><strong>Acionamento</strong> Uma criatura ao seu alcance faz você cair ou o derruba @UUID[Compendium.pf2e.conditionitems.Item.Prone].</p><hr /><p>Você sabe como é fácil uma pessoa que cai fazer outra perder o equilíbrio ao mesmo tempo, e como usar isso a seu favor. Ao cair, você agarra um inimigo com as mãos ou as pernas e o puxa para baixo com você.</p>\n<p>Tente um @Check[athletics|defense:reflex] contra a CD de Reflexos da criatura que ativou o acionamento. Em um sucesso, a criatura cai com você (embora ainda possa tentar [[/act grab-an-edge]]) ou também é derrubada @UUID[Compendium.pf2e.conditionitems.Item.Prone].</p>"
+  },
+  "5TPKikTyN7lrCvzY": {
+   "name": "Baluarte poderoso",
+   "description": "<p>Graças à sua conexão incrível com sua armadura, você pode usá-la para ignorar uma incrível variedade de perigos. Seu bônus do traço de armadura baluarte aumenta de +3 para +4 e se aplica a todos os salvamentos de Reflexos, não apenas aos salvamentos de Reflexos que causam dano.</p>",
+   "prerequisites": [
+    {
+     "value": "Guardião ou Dedicação de Sentinela"
+    }
+   ]
+  },
+  "gVXefUaMzg7S1vpm": {
+   "name": "Bater Juízo",
+   "description": "<p>Você ataca com cuidado para botar um pouco de juízo em uma criatura cujas ações não são dela mesma. Faça um Golpe contra um aliado @UUID[Compendium.pf2e.conditionitems.Item.Confused]{Confuso}. O Golpe é não-letal e não sofre a penalidade de -2 por usar uma arma sem o traço não-letal; se você acertar e causar dano, seu aliado obtém sucesso automaticamente no teste simples para remover a condição confuso ao sofrer dano.</p>"
+  },
+  "t3BjX2tF2WbHM6Fg": {
+   "name": "Bomba de Bálsamo",
+   "description": "<p>Você pode incorporar elixires de cura em suas bombas alquímicas como submunições. Como parte de @UUID[Compendium.pf2e.actionspf2e.Item.Quick Alchemy] para criar a bomba, você gasta um segundo frasco versátil para criar um elixir alquímico comum com o traço cura que você poderia criar com Alquimia Rápida. Se você for bem-sucedido em um Golpe com a bomba, um aliado voluntário a até 5 pés do alvo ganha os benefícios de ativar o elixir e fica temporariamente imune ao dano de respingo da bomba para esse Golpe.</p>",
+   "prerequisites": [
+    {
+     "value": "campo de pesquisa Cirurgião"
+    }
+   ]
+  },
+  "rO62pAX3UXXkg5Wl": {
+   "name": "Bomba Persistente",
+   "description": "<p>Você pode misturar combustíveis de queima lenta em suas bombas alquímicas que causam dano persistente, fazendo seus efeitos perdurarem. Quando você Golpeia com a bomba, ela não causa dano em um acerto direto (embora ainda cause dano de respingo e aplique outros efeitos, como salvamentos); você também pode Golpear um espaço vazio com a bomba, obtendo sucesso automaticamente em sua jogada de ataque. Em uma falha, sucesso ou sucesso crítico, o conteúdo da bomba se espalha no espaço do alvo, criando uma chama alquímica persistente. A primeira vez que uma criatura entra na chama em seu turno ou começa seu turno na chama, ela sofre dano de mesma quantidade e tipo que o dano persistente da bomba. A chama dura 1 minuto ou até que uma criatura adjacente use uma ação Interagir para sufocá-la.</p>",
+   "prerequisites": [
+    {
+     "value": "campo de pesquisa Bombardeiro"
+    }
+   ]
+  },
+  "jvQoupE76OeUpjZp": {
+   "name": "Bote do Batedor",
+   "description": "<p><strong>Requerimentos</strong> Você está @UUID[Compendium.pf2e.conditionitems.Item.Hidden] de todos os seus oponentes ou @UUID[Compendium.pf2e.conditionitems.Item.Undetected] por eles, e não está a 10 pés de nenhum inimigo.</p>\n<hr />\n<p>Você salta das sombras para atacar seus inimigos. Ande até seu Deslocamento e, depois, Golpeie duas vezes. Se você estava escondido ou despercebido pelo alvo desses Golpes, seu inimigo fica @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard] contra ambos os ataques.</p>\n<p>Sua penalidade por ataques múltiplos se aplica normalmente a ambos os ataques.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Batedor"
+    }
+   ]
+  },
+  "2MHzEh1KUQEbhjUf": {
+   "name": "Bravata Vivaz",
+   "description": "<p><strong>Requerimentos</strong> Você ganhou @UUID[Compendium.pf2e.classfeatures.Item.Panache]{Bravata} neste turno.</p><hr /><p>Seu ego se inflama, concedendo um alívio temporário da sua dor. Você recebe Pontos de Vida temporários iguais ao seu nível mais seu modificador de Carisma, que duram até o início do seu próximo turno.</p>",
+   "selfEffect": "Effect: Vivacious Bravado"
+  },
+  "ZkGCcfXemzySER6I": {
+   "name": "Brincalhão Feérico",
+   "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<p><strong>Requerimentos</strong> Sua última ação foi um @UUID[Compendium.pf2e.feats-srd.Item.Dirty Trick]{Truque Sujo} bem-sucedido.</p><hr /><p>Você aprendeu um pouco sobre trapaça com criaturas feéricas e ganha o favor delas quando pregar uma peça em alguém. Você fica @UUID[Compendium.pf2e.conditionitems.Item.Quickened]{Acelerado} no seu próximo turno. Você pode usar a ação extra apenas para [[/act create-a-diversion]], [[/act feint]] ou [[/act tumble-through]].</p>",
+   "prerequisites": [
+    {
+     "value": "mestre em Ladroagem"
+    },
+    {
+     "value": "Truque Sujo"
+    }
+   ]
+  },
+  "NgUB5toKxBd8RJmm": {
+   "name": "Bypass Estratégico",
+   "description": "<p>Seus planos levam em conta as resistências de seus inimigos, permitindo que você desfira um golpe revelador. Quando você acerta com um Golpe no qual substituiu sua jogada de ataque devido a @UUID[Compendium.pf2e.actionspf2e.Item.Devise a Stratagem]{Conceber um Estratagema}, você ignora uma quantidade de resistência igual ao seu modificador de Inteligência para cada resistência que se aplique contra seu ataque.</p>"
+  },
+  "rqUJULinzDCUgimM": {
+   "name": "Camuflagem do Atirador",
+   "description": "<p>Você se especializa em se misturar a um tipo específico de ambiente, capaz de desaparecer depois de fazer seu disparo. Escolha terreno natural ou urbano. No terreno escolhido, você pode @UUID[Compendium.pf2e.actionspf2e.Item.Hide]{Esconder-se} e @UUID[Compendium.pf2e.actionspf2e.Item.Sneak]{Esgueirar-se} mesmo sem cobertura ou sem estar @UUID[Compendium.pf2e.conditionitems.Item.Concealed]{Ocultado}.</p>",
+   "prerequisites": [
+    {
+     "value": "mestre em Furtividade"
+    }
+   ]
+  },
+  "KYF9e4oeSjHKgbwM": {
+   "name": "Carga Coordenada",
+   "description": "<p>Você avança heroicamente para o meio da refrega, inspirando seus aliados a segui-lo. Você Anda até seu Deslocamento e faz um Golpe corpo a corpo. Se seu Golpe acertar e causar dano a um inimigo, cada aliado a até 60 pés que viu você acertar pode usar uma reação para Andar, mas cada um deve terminar seu Andar mais perto da criatura que você acertou do que onde começou.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Marechal"
+    }
+   ]
+  },
+  "KCwXj3y7Nm4e3NbI": {
+   "name": "Carga de Demolição",
+   "description": "<p>Você pode preparar suas bombas em objetos inanimados para causar destruição na área ao redor.</p>\n<p>Como uma atividade que leva 1 minuto, você prende de uma a quatro bombas a um objeto inanimado ao seu alcance, como um baú, porta, parede ou coluna.</p>\n<p>Isso cria um perigo em um quadrado ocupado pelo objeto inanimado ou adjacente a ele, e a CD de Furtividade para detectá-lo e a CD de Ladroagem para desabilitá-lo são iguais à sua CD de classe.</p>\n<p>O perigo tem a seguinte reação, que você também pode acionar como uma ação única, desde que esteja a até 30 pés do perigo. O perigo mantém sua potência até ser acionado, até que o objeto inanimado saia de seu espaço ou até que você faça suas próximas preparações diárias, o que ocorrer primeiro.</p>\n<hr />\n<p><strong>@UUID[Compendium.pf2e.actionspf2e.Item.Fire in the Hole]</strong> <span class=\"action-glyph\">R</span></p>\n<p><strong>Acionamento</strong> Uma criatura se move para o espaço do perigo</p>\n<hr />\n<p><strong>Efeito</strong> O perigo explode, causando ao objeto inanimado o dano das bombas e o dano de respingo. Combine esse dano para fins de resistências e fraquezas, e esse dano ignora uma quantidade da Dureza do objeto igual ao seu nível. Quaisquer criaturas adjacentes ao perigo sofrem o dano de respingo das bombas, igualmente combinado para fins de resistências e fraquezas. Como lembrete, já que você não arremessou as bombas, Respingo Calculado e efeitos similares não se aplicam.</p>"
+  },
+  "lN5cdcnNlGBtFa32": {
+   "name": "Caso Mortal",
+   "description": "<p>Você trata um assassinato bem planejado com a diligência que dedicaria a qualquer investigação. Você pode Seguir uma Pista e abrir uma investigação sobre um alvo que deseja assassinar. Essa investigação não conta para o número de investigações ativas que você pode ter ao mesmo tempo, mas você só pode ter uma investigação de assassinato.</p>\n<p>Seu bônus de Estratagema de Perícia aumenta em 1 ao investigar detalhes sobre seu alvo de assassinato.</p>",
+   "prerequisites": [
+    {
+     "value": "membro dos assassinos Red Mantis"
+    }
+   ]
+  },
+  "dxUbA1dUEcVHnU5s": {
+   "name": "Celeridade Mecânica",
+   "description": "<p><strong>Acionamento</strong> Seu turno começa.</p><hr /><p>Você pode usar dispositivos mecânicos instáveis em sua inovação para fazer sua invenção agir mais rapidamente. Você fica @UUID[Compendium.pf2e.conditionitems.Item.Quickened]{Acelerado} neste turno. A forma como você pode usar a ação extra depende da sua inovação.</p><ul><li><strong>Armadura</strong> Você pode usar a ação extra para Dar um Passo, Andar ou usar outra ação de movimento concedida por sua inovação (como Nadar, se você tiver o talento Armadura de Mergulho).</li><li><strong>Constructo</strong> Você pode usar a ação extra para Comandar sua inovação de constructo (ou para fornecer 1 das ações se você gastar 2 ações para Comandar seu constructo).</li><li><strong>Arma</strong> Você pode usar a ação extra para Golpear com sua inovação ou Recarregar sua inovação.</li></ul>",
+   "prerequisites": [
+    {
+     "value": "inovação de armadura, constructo ou arma"
+    }
+   ]
+  },
+  "bkZgWFSFV4cAf5Ot": {
+   "name": "Cirurgia Arriscada",
+   "description": "<p>Sua cirurgia pode trazer um paciente de volta da beira da morte, mas pode empurrá-lo para o abismo. Quando você [[/act treat-wounds]], você pode causar 1d8 de dano cortante ao seu paciente logo antes de aplicar os efeitos de @UUID[Compendium.pf2e.actionspf2e.Item.Treat Wounds]{Tratar Ferimentos}.</p>\n<p>Se fizer isso, você recebe +2 de bônus de circunstância no seu teste de Medicina para Tratar Ferimentos e, se tirar um sucesso, você obtém um sucesso crítico em vez disso.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Medicina"
+    }
+   ]
+  },
+  "c2hPWQ4zdc4CnrnZ": {
+   "name": "Comando Experiente",
+   "description": "<p>Os aliados seguem suas ordens intuitivamente. Escolha um aliado a até 30 pés e então faça um teste de Diplomacia ou Intimidação contra uma CD difícil para o nível desse aliado. Isso conta como uma ação preparatória para Auxiliar esse aliado. Independentemente do seu resultado, o aliado fica temporariamente imune a novos usos seus de Comando Experiente por 1 minuto.</p><hr /><p><strong>Sucesso Crítico</strong> Você recebe imediatamente uma reação adicional que só pode ser usada para Auxiliar o aliado escolhido, e recebe +1 de bônus de circunstância em seu teste de perícia ou jogada de ataque para Auxiliar.</p>\n<p><strong>Sucesso</strong> Como no sucesso crítico, mas você não recebe o bônus de circunstância.</p>\n<p><strong>Falha</strong> Você não recebe uma reação adicional.</p><hr /><p><strong>Especial</strong> Uma vez por hora, você pode Assumir a Liderança de uma tropa como uma ação livre (em vez de 2 ações). Fora de combate, você pode estabelecer a liderança de uma tropa e conceder um vínculo de escaramuça na metade do tempo normal (5 minutos e 4 horas, respectivamente).</p>",
+   "prerequisites": [
+    {
+     "value": "mestre em Diplomacia ou Intimidação"
+    }
+   ]
+  },
+  "RqccUKf8DCPnsYXJ": {
+   "name": "Compra Implausível (Investigador)",
+   "description": "<p>Parece impossível, mas você analisou todos os ângulos e consegue continuar tirando exatamente o item de que precisa, mesmo em locais remotos.</p>\n<p>Você pode usar @UUID[Compendium.pf2e.feats-srd.Item.Prescient Planner] mesmo que já o tenha usado depois de comprar mercadorias, e pode usá-lo como uma ação única em vez de uma atividade de 2 ações, durante a qual você @UUID[Compendium.pf2e.actionspf2e.Item.Interact]{Interage} para sacar o item.</p>\n<p>Além disso, cinco vezes por dia, você pode usar Planejador Presciente para tirar um item consumível comum de até 6 níveis abaixo do seu nível.</p>",
+   "prerequisites": [
+    {
+     "value": "Compra Preditiva"
+    }
+   ]
+  },
+  "QSuwyX84U26OLzZI": {
+   "name": "Compra Preditiva (Investigador)",
+   "description": "<p>Você tem exatamente o que a situação exige. Você ganha os talentos @UUID[Compendium.pf2e.feats-srd.Item.Prescient Planner] e @UUID[Compendium.pf2e.feats-srd.Item.Prescient Consumable].</p>\n<p>Ao usar Planejador Presciente, você pode tirar o item como uma atividade de 2 ações para remover sua mochila (ou um recipiente semelhante) e sacar o item, em vez de levar 1 minuto.</p>"
+  },
+  "LDUWw2TeEEH0KA6M": {
+   "name": "Conexões Criminais",
+   "description": "<p>Você tem negócios com uma variedade de personagens desagradáveis, que pode usar para trocar favores ou conhecer pessoas poderosas. Quando você está em uma área onde tem conexões (tipicamente um povoado onde passou tempo de recesso construindo conexões, ou possivelmente outra área da mesma nação), você pode fazer um teste de Sociedade para marcar um encontro com um criminoso importante, como o líder de uma guilda de ladrões, ou pedir um favor em troca de um favor posterior à escolha do seu contato. O Mestre decide a CD com base na dificuldade do favor e na proeminência da figura.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em Sociedade"
+    },
+    {
+     "value": "Manha das Ruas"
+    }
+   ]
+  },
+  "ThoOsKjn5xCuZUqM": {
+   "name": "Contatos Rápidos",
+   "description": "<p>Você sabe aonde ir, com quem falar e como fazer novas conexões, rapidamente. Ao entrar em um novo povoado, gastar 1 dia de recesso permite construir conexões suficientes para usar os talentos @UUID[Compendium.pf2e.feats-srd.Item.Leverage Connections]{Conexões} ou @UUID[Compendium.pf2e.feats-srd.Item.Criminal Connections]{Conexões Criminais}. Se você for lendário em Sociedade, pode formar as conexões necessárias em até 1 hora após entrar em um novo povoado.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em Sociedade"
+    },
+    {
+     "value": "Conexões ou Conexões Criminais"
+    }
+   ]
+  },
+  "zfnZki2CxmZXdNBO": {
+   "name": "Contragolpe Elétrico",
+   "description": "<p><strong>Acionamento</strong> Você sofreria dano.</p>\n<p><strong>Requerimentos</strong> Você está na @UUID[Compendium.pf2e.spells-srd.Item.Wild Winds Stance].</p><hr /><p>Você ganha resistência a eletricidade igual ao seu nível até o início do seu próximo turno. Se o dano que ativou o acionamento era de eletricidade, essa resistência se aplica a ele. Se o dano que ativou o acionamento veio de um ataque corpo a corpo, o atacante sofre @Damage[3d6[electricity]] de dano.</p><hr /><p><strong>Especial</strong> Este talento tem o traço correspondente à tradição das magias de ki que você conjura, divino ou ocultista.</p>",
+   "prerequisites": [
+    {
+     "value": "Iniciado nos Ventos Selvagens"
+    }
+   ],
+   "selfEffect": "Efeito: Contragolpe Elétrico"
+  },
+  "1JVxC0kyfqILiIkf": {
+   "name": "Contramedidas Forenses",
+   "description": "<p>Seu conhecimento de raciocínio dedutivo permite que você atrapalhe outros investigadores. Ao longo de um minuto, você pode adulterar um único local (como uma sala pequena) para obscurecer provas ou acrescentar provas enganosas. Se você acrescentar provas enganosas, você escolhe quais detalhes incorretos elas sugerem. Uma criatura pode enxergar através dessas contramedidas com um teste bem-sucedido de @UUID[Compendium.pf2e.actionspf2e.Item.Recall Knowledge] contra sua CD de Dissimulação, e somente se procurar ativamente por adulteração.</p>",
+   "prerequisites": [
+    {
+     "value": "metodologia Empirismo"
+    }
+   ]
+  },
+  "jG9YwAAvNbCShumf": {
+   "name": "Contramovimentos Inesgotáveis",
+   "description": "<p>Você pode reagir sempre que um inimigo deixa uma brecha em suas defesas. No início do turno de cada inimigo, você recebe uma reação extra que só pode usar durante esse turno para realizar uma @UUID[Compendium.pf2e.classfeatures.Item.Opportune Riposte]{Riposta Oportuna}, ou um @UUID[Compendium.pf2e.classfeatures.Item.Reactive Strike]{Golpe Reativo} se você tiver essa reação.</p>"
+  },
+  "MTO0spetPKyIa4sT": {
+   "name": "Corrida sobre a Água",
+   "description": "<p>A experiência e o treinamento lhe ensinaram que a água tem tensão superficial suficiente para um velocista mestre atravessar a superfície.</p>\n<p>Quando você Anda em linha reta, se você se mover pelo menos metade do seu Deslocamento sobre o solo, pode mover qualquer quantidade da distância restante sobre um corpo d'água plano. Se você não terminar seu Andar em solo firme, você cai na água.</p>\n<p>Se você for lendário em Atletismo, desde que comece em solo firme, qualquer parte do seu Andar pode cruzar a superfície da água, mesmo que você não esteja se movendo em linha reta, embora ainda caia na água se não terminar seu movimento em solo firme.</p>",
+   "prerequisites": [
+    {
+     "value": "mestre em Atletismo"
+    }
+   ]
+  },
+  "HWEtnPFdlQ6iumAd": {
+   "name": "Corsário do Mar Interior",
+   "description": "<p>Você ganha a vida como pirata, além de um pouco extra oferecendo seus serviços a Andoran, Cheliax ou Mbe'ke. Você precisa reconhecer quais navios são alvos legítimos e com quais precisa ser cordial. Você pode usar [[/act recall-knowledge skill=sailing-lore]] para @UUID[Compendium.pf2e.actionspf2e.Item.Recall Knowledge] sobre criaturas nativas do Alto-Mar e sobre bandeiras, navios e marinheiros da região. Se um navio estiver usando uma bandeira falsa ou outro disfarce para ocultar suas verdadeiras lealdades, o Mestre fará um teste secreto de Saber de Navegação para você reconhecê-lo, em geral contra uma CD padrão para o nível do capitão do navio.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Pirata"
+    },
+    {
+     "value": "especialista em Saber de Navegação"
+    }
+   ]
+  },
+  "cTQMtd2IVlvgJwAn": {
+   "name": "Cortar e Surrupiar",
+   "description": "<p><strong>Acesso</strong> Ajude os Washboard Dogs ou os Diobel Sweepers a destruir seu rival.</p>\n<p><strong>Requerimentos</strong> Você está empunhando uma arma corpo a corpo que causa dano cortante e tem uma mão livre.</p>\n<hr />\n<p>Você faz um Golpe corpo a corpo com a arma exigida. Se você acertar, causar dano e o resultado da sua jogada de ataque superar a CD de Percepção do alvo, você @UUID[Compendium.pf2e.actionspf2e.Item.Steal]{Furta} um objeto pequeno do alvo (como se tivesse obtido sucesso nessa tarefa usando a perícia Ladroagem). Dependendo do objeto, o alvo pode perceber que foi roubado, e os observadores podem perceber que você roubou o objeto se a jogada de ataque não superar suas CDs de Percepção.</p>"
+  },
+  "WDid62NmmC6NiTE6": {
+   "name": "Cortina de Fumaca",
+   "description": "<p><strong>Requerimentos</strong> Você está empunhando uma arma de fogo carregada e está vestindo ou segurando uma dose de pólvora negra.</p>\n<hr />\n<p>Você carrega uma dose extra de pólvora em seu tiro, fazendo-o expelir uma nuvem de fumaça. Você faz um Golpe com sua arma de fogo e cria uma nuvem de fumaça em uma @Template[emanation|distance:20] centrada na sua posição. As criaturas ficam @UUID[Compendium.pf2e.conditionitems.Item.Concealed] enquanto estiverem dentro da fumaça, e as criaturas fora da área ficam ocultadas para as criaturas dentro da fumaça. A fumaça se dissipa no início do seu próximo turno. Se seu Golpe for uma falha crítica, sua arma de fogo falha o disparo.</p>"
+  },
+  "QShgLWlfKYJO750P": {
+   "name": "Costurar Carne",
+   "description": "<p>Você pode usar @UUID[Compendium.pf2e.actionspf2e.Item.Treat Wounds]{Tratar Ferimentos} para restaurar Pontos de Vida de criaturas mortas-vivas, não apenas de criaturas vivas. As técnicas que você usa para isso variam, mas todas exigem suturas, bandagens e outras ferramentas incluídas nas ferramentas de curandeiro. Algumas condições que podem aumentar a CD de tratar os ferimentos de mortos-vivos diferem das das criaturas vivas. Por exemplo, o Mestre pode aumentar a CD se o morto-vivo tratado estiver em uma igreja de Pharasma ou se os ferimentos tiverem sido causados por energia de vitalidade poderosa.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Medicina"
+    }
+   ]
+  },
+  "SAOtGk9k8veaX3Ww": {
+   "name": "Crueldade Extravagante",
+   "description": "<p>Você adora chutar seus inimigos quando eles estão caídos, e fica fabuloso quando faz isso.</p>\n<p>Quando você faz um Golpe com arma corpo a corpo contra um inimigo que tenha pelo menos duas das seguintes condições, você recebe um bônus de circunstância na sua jogada de dano igual ao número dessas condições que o inimigo tem.</p>\n<p>As condições qualificadoras são @UUID[Compendium.pf2e.conditionitems.Item.Clumsy]{Desajeitado}, @UUID[Compendium.pf2e.conditionitems.Item.Drained]{Drenado}, @UUID[Compendium.pf2e.conditionitems.Item.Enfeebled]{Enfraquecido}, @UUID[Compendium.pf2e.conditionitems.Item.Frightened]{Assustado}, @UUID[Compendium.pf2e.conditionitems.Item.Sickened]{Enjoado} e @UUID[Compendium.pf2e.conditionitems.Item.Stupefied]{Estupefato}.</p>\n<p>Se você acertar um inimigo assim, você recebe +1 de bônus de circunstância em testes de perícia para @UUID[Compendium.pf2e.actionspf2e.Item.Tumble Through]{Atravessar Acrobaticamente} e para realizar as ações do seu estilo que concedem bravata até o final do seu turno.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Effect: Flamboyant Cruelty]</p>"
+  },
+  "1WfvvjjObPKeZyid": {
+   "name": "Cuidado Holístico",
+   "description": "<p>Você oferece cuidado emocional e espiritual. Acrescente @UUID[Compendium.pf2e.conditionitems.Item.Frightened], @UUID[Compendium.pf2e.conditionitems.Item.Stupefied] e @UUID[Compendium.pf2e.conditionitems.Item.Stunned] à lista de condições que você pode reduzir com @UUID[Compendium.pf2e.feats-srd.Item.Treat Condition]. Se a condição atordoado tiver uma duração em vez de um valor, você não pode usar Tratar Condição para reduzi-la.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Diplomacia"
+    },
+    {
+     "value": "Tratar Condição"
+    }
+   ]
+  },
+  "FhxkU6OftQeecpQW": {
+   "name": "Curar Companheiro",
+   "description": "<p>Você tem uma devoção profunda ao seu companheiro animal que permite curar magicamente os ferimentos dele. Você recebe a magia de guardião @UUID[Compendium.pf2e.spells-srd.Item.Heal Companion]{Curar Companheiro} e uma reserva de foco de 1 Ponto de Foco.</p>",
+   "prerequisites": [
+    {
+     "value": "um companheiro animal"
+    }
+   ]
+  },
+  "ZKNQfZkJAKTrrbnp": {
+   "name": "Cuspir a Bebida",
+   "description": "<p><strong>Frequência</strong> uma vez por rodada</p>\n<p><strong>Requerimentos</strong> Você está segurando um item do qual pode beber (como uma poção ou um odre).</p><hr /><p>Você cospe algo que bebe como uma encenação cômica e exagerada. Você Interage para beber do item. Se o item for uma poção, elixir ou item semelhante, você pode Ativá-lo, desde que isso leve 1 ação. Então, você cospe um fino borrifo do líquido no rosto de uma criatura adjacente, fazendo um teste de @Check[performance|against:fortitude] contra a CD de Fortitude dessa criatura. Independentemente do resultado, essa criatura fica temporariamente imune a Cuspir a Bebida por 1 hora.</p><hr /><p><strong>Sucesso Crítico</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.Dazzled]{Ofuscado} por 1 minuto.</p>\n<p><strong>Sucesso</strong> O alvo fica ofuscado por 1 rodada.</p>\n<p><strong>Falha</strong> O alvo não é afetado.</p>\n<p><strong>Falha Crítica</strong> Você se engasga um pouco, ficando @UUID[Compendium.pf2e.conditionitems.Item.Sickened]{Enjoado 1}.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em Atuação"
+    }
+   ]
+  },
+  "9VGmE7X4aK2W8YWj": {
+   "name": "Dança de Duelo (Esgrimista)",
+   "description": "<p><strong>Requerimentos</strong> Você está empunhando apenas uma única arma corpo a corpo de uma mão e tem a outra mão ou as outras mãos livres.</p>\n<hr />\n<p>Usando sua mão livre como pivô e equilíbrio, você ataca e defende com sua arma.</p>\n<hr />\n<p>Enquanto estiver nesta postura, você tem constantemente os benefícios de @UUID[Compendium.pf2e.feats-srd.Item.Extravagant Parry]{Aparada Extravagante}.</p>",
+   "prerequisites": [
+    {
+     "value": "Aparada Extravagante"
+    }
+   ],
+   "selfEffect": "Postura: Dança de Duelo"
+  },
+  "bSC18SbdaNXfBHu9": {
+   "name": "Dança do Trovão",
+   "description": "<p><strong>Frequência</strong> uma vez por minuto</p>\n<p><strong>Requerimentos</strong> Você está empunhando uma arma de fogo ou besta carregada e não está @UUID[Compendium.pf2e.conditionitems.Item.Fatigued].</p><hr /><p>Seus passos ecoam com a réplica trovejante da pólvora negra explodindo enquanto você executa uma dança da morte. Faça qualquer uma das seguintes ações que escolher, em qualquer ordem: Dar um Passo, Golpear um alvo dentro do primeiro incremento de distância de sua arma de fogo e Interagir para recarregar. Se você tentou um Golpe e ele foi bem-sucedido, pode repetir essas três ações novamente, em qualquer ordem. Se você tentou um Golpe no segundo conjunto e foi bem-sucedido, pode repetir as ações uma última vez.</p>\n<p>Depois de usar Dança do Trovão, você fica fatigado por 1 minuto.</p>"
+  },
+  "30iI5riJ2E2UHyhL": {
+   "name": "Debilitações Impiedosas",
+   "description": "<p>Você debilita seus inimigos com eficiência impiedosa e aterrorizante. Adicione as seguintes debilitações à lista da qual você pode escolher quando usa Golpe Debilitante.</p><ul><li><p><strong>Debilitação</strong> O alvo recebe fraqueza 5 a dano de sangramento e de veneno.</p></li><li><p><strong>Debilitação</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.Frightened]{Assustado 1}.</p>\n</li></ul>"
+  },
+  "kUv9eiP8Zhck70WZ": {
+   "name": "Debilitações Sobrenaturais",
+   "description": "<p>Você sabe aplicar debilitações que são particularmente problemáticas para conjuradores. Adicione as seguintes debilitações à lista da qual você pode escolher quando usa @UUID[Compendium.pf2e.actionspf2e.Item.Debilitating Strike]{Golpe Debilitante}.</p>\n<ul>\n<li><strong>Debilitação</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.Stupefied]{Estupefato 1}.</li>\n<li><strong>Debilitação</strong> O alvo não pode Dar um Passo.</li>\n</ul>",
+   "prerequisites": [
+    {
+     "value": "esquema de trapaceiro sobrenatural"
+    },
+    {
+     "value": "Golpe Debilitante"
+    }
+   ]
+  },
+  "UHejQS4uCNGRI45t": {
+   "name": "Dedicação aos cinco",
+   "description": "<p>Sua dedicação à Garra Divina beira a de um clérigo. Você ganha o talento de clérigo @UUID[Compendium.pf2e.feats-srd.Item.Domain Initiate], mas deve escolher dever, poder, perfeição ou proteção como seu domínio. Sempre que você conjura a magia de foco obtida deste talento, você ganha Pontos de Vida temporários iguais ao dobro do círculo da magia, que duram 1 rodada. Além disso, você pode usar qualquer símbolo religioso de Abadar, Asmodeus, Iomedae, Irori ou Uirch como seu foco divino.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Effect: Dedication of the Five]</p>",
+   "prerequisites": [
+    {
+     "value": "Ordem da Garra Divina"
+    }
+   ]
+  },
+  "L1rCuwsCKWd9zlS3": {
+   "name": "Dedução Avançada",
+   "description": "<p>Você ganha um talento de investigador. Para fins de cumprir seus pré-requisitos, seu nível de investigador é igual à metade do seu nível de personagem.</p>\n<hr />\n<p><strong>Especial</strong> Você pode escolher este talento mais de uma vez. Cada vez que o escolher, você ganha outro talento de investigador.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedução Básica"
+    }
+   ]
+  },
+  "X0NFLIn1bqj6bnd0": {
+   "name": "Dedução Básica",
+   "description": "<p>Você ganha um talento de investigador de 1º ou 2º nível à sua escolha.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Investigador"
+    }
+   ]
+  },
+  "BpiRf2vQzyiw3EsS": {
+   "name": "Deduzir Hábitos",
+   "description": "<p>Quando você usa @UUID[Compendium.pf2e.feats-srd.Item.Plot the Future], pode, em vez disso, contemplar uma pessoa que você teve a chance de observar a até 30 pés por pelo menos 1 minuto. Você deduz os lugares onde ela estará habitualmente na próxima semana e a que horas do dia estará lá. Para cada local, você deduz a probabilidade de que ela esteja em dois destes estados: sozinha, desarmada ou desavisada. Você também ganha um conselho para cada local que sugere um curso de ação que você ou seus aliados poderiam tomar e que poderia tornar mais ou menos provável que ela esteja nos estados escolhidos. O Mestre determina os locais que a pessoa visitará e quando, bem como a probabilidade de ela estar sozinha, desarmada ou desavisada.</p>",
+   "prerequisites": [
+    {
+     "value": "Traçar o Futuro"
+    }
+   ]
+  },
+  "Jk9XEMfMXoPT0ua2": {
+   "name": "Defesa do Cético",
+   "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<p><strong>Acionamento</strong> Você é alvo de uma magia ou efeito mental, ou está na área dele.</p><hr /><p>Você não acredita em nenhuma bobagem mental, e certamente não tem medo dela. Você zomba e refuta verbalmente o efeito que acionou a reação, fazendo um teste de neutralização usando seu modificador de Intimidação com um graduação de neutralização igual à metade do seu nível, arredondado para cima. Se obtiver sucesso, você ignora o efeito que acionou a reação, embora quaisquer outras criaturas que também fossem alvo ou estivessem na área ainda sejam afetadas.</p>\n<p>Se a fonte do efeito que você anulou com sucesso tiver um modificador de Inteligência de -3 ou superior, essa criatura fica @UUID[Compendium.pf2e.conditionitems.Item.Stupefied]{Estupefata} por 1 rodada. Este é um efeito auditivo e linguístico.</p>",
+   "prerequisites": [
+    {
+     "value": "mestre em Intimidação"
+    }
+   ]
+  },
+  "kTRGAST9J9ZxJZ4A": {
+   "name": "Defesa Geminada (Espadachim)",
+   "description": "<p><strong>Requerimentos</strong> Você está empunhando duas armas corpo a corpo, uma em cada mão</p>\n<hr />\n<p>Você está sempre pronto para usar a arma da mão inábil para interferir nos ataques contra você. Enquanto estiver nesta postura, você tem constantemente os benefícios da ação @UUID[Compendium.pf2e.feats-srd.Item.Twin Parry]{Aparada Dupla}.</p>",
+   "prerequisites": [
+    {
+     "value": "Aparada Dupla"
+    }
+   ],
+   "selfEffect": "Postura: Defesa Geminada"
+  },
+  "aWk0JaqVaUf2Cz9a": {
+   "name": "Derrubada com Disparo Duplo",
+   "description": "<p><strong>Requerimentos</strong> Você está empunhando uma besta carregada ou arma de fogo carregada em cada mão.</p><hr /><p>Você dispara contra um inimigo mirando uma parte de sua anatomia que perturbará seu equilíbrio. Faça dois Golpes contra o mesmo alvo, um com cada uma das armas exigidas. Se ambos os Golpes forem bem-sucedidos, o alvo também é derrubado @UUID[Compendium.pf2e.conditionitems.Item.Prone].</p>"
+  },
+  "ffdXSxl4lVFrOvyQ": {
+   "name": "Derrubada de Emboscada",
+   "description": "<p><strong>Acesso</strong> Fique ao lado dos Washboard Dogs no conflito entre gangues.</p>\n<p><strong>Requerimentos</strong> Você está empunhando uma arma corpo a corpo que causa dano contundente e está @UUID[Compendium.pf2e.conditionitems.Item.Hidden]{Escondido} de um inimigo ou @UUID[Compendium.pf2e.conditionitems.Item.Undetected]{Indetectado} por ele.</p>\n<hr />\n<p>Você surge do esconderijo e desfere um golpe capaz de derrubar um inimigo no chão. Você Anda até metade do seu Deslocamento, mas deve terminar seu movimento ao lado de um inimigo de quem você está escondido ou por quem está indetectado. Em seguida, você faz um Golpe nesse inimigo com a arma exigida; se acertar, o alvo é derrubado @UUID[Compendium.pf2e.conditionitems.Item.Prone]{Prostrado}.</p>",
+   "prerequisites": [
+    {
+     "value": "Ladino Rufião"
+    }
+   ]
+  },
+  "fzERYW7BJQoxlvoD": {
+   "name": "Desafio do Matador de Cadáveres",
+   "description": "<p><strong>Acionamento</strong> Você destrói um inimigo morto-vivo.</p>\n<hr />\n<p>Você desafia Tar-Baphon a cada morto-vivo que destrói, usando sua vitória para reunir seus aliados. Aliados que podem ver você recebem +1 de bônus de estado em jogadas de ataque e de dano contra mortos-vivos por 1 rodada, ou +2 de bônus de estado em jogadas de ataque e de dano contra mortos-vivos por 2 rodadas se o inimigo morto-vivo destruído era uma criatura do seu nível ou superior.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Effect: Corpse-Killer's Defiance (Lower Level)]</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Effect: Corpse-Killer's Defiance]</p>"
+  },
+  "u2fgdFIdQDplKOS3": {
+   "name": "Desfile do Pavão",
+   "description": "<p><strong>Requerimentos</strong> Você está na @UUID[Compendium.pf2e.feats-srd.Item.Peafowl Stance].</p>\n<hr />\n<p>Você se move lentamente pelo campo de batalha com uma graça perigosa. Dê um Passo duas vezes e, depois, Golpeie. O Golpe deve ser feito com a espada exigida pela Postura do Pavão.</p>",
+   "prerequisites": [
+    {
+     "value": "Postura do Pavão"
+    }
+   ]
+  },
+  "Stydu9VtrhQZFZxt": {
+   "name": "Despistar",
+   "description": "<p><strong>Acionamento</strong> Um aliado está prestes a usar uma ação que exige uma jogada de ataque, tendo como alvo uma criatura dentro do primeiro incremento de distância da sua arma.</p>\n<p><strong>Requerimentos</strong> Você está empunhando uma arma de fogo ou besta carregada.</p>\n<hr />\n<p>Com um floreio habilidoso de sua arma, você força um inimigo a reconhecê-lo como uma ameaça. Faça uma jogada de ataque para @UUID[Compendium.pf2e.actionspf2e.Item.Aid]{Auxiliar} o ataque que ativou o acionamento. Se você causou dano a esse inimigo com a mesma arma desde o início do seu último turno, você ganha um bônus de circunstância de +1 nessa jogada.</p>"
+  },
+  "vgsMKjAbRDNxT5TK": {
+   "name": "Disparada Determinada",
+   "description": "<p>Nada pode manter você longe de seu inimigo. Ande duas vezes. Durante esse movimento, você ignora terreno difícil, terreno difícil maior e quaisquer efeitos que imporiam uma penalidade ao Deslocamento.</p>\n<p>Você pode tentar um teste de [[/act balance skill=athletics]]{Atletismo} em vez de um teste de Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.Balance] ao se mover por superfícies estreitas ou terreno irregular, usando a mesma CD. Isso não impede que você seja ferido por terreno perigoso.</p>\n<p>Você pode aumentar o número de ações que esta atividade leva para 3 a fim de Andar três vezes.</p>"
+  },
+  "FlsAYAGEiZg1gg7D": {
+   "name": "Disrupção espiritual",
+   "description": "<p>Você canaliza um poder disruptivo que corta a conexão espiritual de um inimigo com sua magia. Faça um Golpe corpo a corpo. Isso conta como dois ataques ao calcular sua penalidade por ataques múltiplos. Se o ataque acertar, o alvo sofre @Damage[1d6[persistent,spirit]] de dano. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.Stupefied]{Estupefato 1} até parar de sofrer o dano de espírito persistente.</p>",
+   "prerequisites": [
+    {
+     "value": "Ordem da Pira"
+    }
+   ]
+  },
+  "XyQpqznuO5LGFvhz": {
+   "name": "Distração Coordenada",
+   "description": "<p><strong>Acesso</strong> Ajude os Washboard Dogs ou os Diobel Sweepers a destruir seu rival.</p>\n<hr />\n<p>Com um assobio agudo ou um aceno das mãos, você distrai um oponente do fato de que um de seus aliados está prestes a atacá-lo. Escolha um alvo e um aliado, ambos a até 30 pés. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard]{Desprevenido} contra o primeiro Golpe que o aliado fizer no próximo turno dele; se seu aliado não fizer um Golpe contra esse alvo, o efeito é perdido. Dependendo de como você descrever sua distração, esta ação recebe o traço auditivo ou o traço visual.</p>"
+  },
+  "00OnDt8UEMwfoYWH": {
+   "name": "Domador de Fantasmas",
+   "description": "<p>Espíritos ao seu redor se aglutinam em seus punhos, permitindo que você agarre e machuque outros fantasmas e espíritos. Até o início do seu próximo turno, seus punhos ganham os efeitos da runa de propriedade toque fantasmagórico, e você pode fazer testes de perícia baseados em Força contra criaturas incorpóreas.</p>",
+   "prerequisites": [
+    {
+     "value": "instinto espiritual"
+    }
+   ],
+   "selfEffect": "Efeito: Domador de Fantasmas"
+  },
+  "qibU5SZPFHMNnpAP": {
+   "name": "Dupla Fala",
+   "description": "<p>Você é habilidoso em dizer uma coisa querendo dizer outra. Você disfarça seu verdadeiro significado atrás de outras palavras e frases, contando com ênfase sutil e experiência compartilhada para transmitir um significado que somente seus aliados entendem.</p>\n<p>Quaisquer aliados que tenham viajado ao seu lado por pelo menos 1 semana inteira discernem automaticamente o seu significado. Outros observadores devem obter sucesso em um teste de Percepção contra a sua CD de Dissimulação para perceber que você está passando uma mensagem secreta, e devem obter sucesso crítico para entender a própria mensagem.</p>",
+   "prerequisites": [
+    {
+     "value": "mestre em Dissimulação"
+    }
+   ]
+  },
+  "LvmYfUGX3uDCpIHY": {
+   "name": "Eletrificar Armadura",
+   "description": "<p><strong>Requerimentos</strong> Você está vestindo sua inovação de armadura.</p><hr /><p>Você eletrifica sua armadura para punir inimigos que ousam atacá-lo. Por 1 rodada, qualquer criatura que toque em você, ou que acerte você com um ataque desarmado corpo a corpo ou com um ataque de arma corpo a corpo sem alcance, sofre @Damage[1d4[electricity]|overrideTraits] de dano. O efeito termina se você deixar de vestir sua inovação de armadura.</p>\n<p>Se você tem a característica de classe inovação revolucionária, o dano aumenta para 2d4.</p>\n<p><strong>Função Instável</strong> Você cria uma reação em cadeia instável, enviando incontáveis faíscas dançando por sua armadura. Acrescente o traço instável a Eletrificar Armadura. Os efeitos duram 1 minuto em vez de 1 rodada, e os dados de dano aumentam de d4 para d12.</p>",
+   "prerequisites": [
+    {
+     "value": "inovação de armadura"
+    }
+   ]
+  },
+  "kVSZQvsz1cYjOwxL": {
+   "name": "Engenheiro de cerco mestre",
+   "description": "<p>O que você não sabe sobre artilharia não vale a pena saber, e sua maestria permite que você realize um número impossível de ações como parte da tripulação de uma arma de cerco. Você está permanentemente @UUID[Compendium.pf2e.conditionitems.Item.Quickened]. Você só pode usar a ação extra para Mirar ou Lançar uma arma de cerco.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Artilheiro"
+    }
+   ]
+  },
+  "GLHh9MWlcINLC6Q0": {
+   "name": "Engenho de Destruição",
+   "description": "<p>Seu constructo desencadeia uma ampla faixa de devastação separando seus membros, implantando armamentos ocultos ou usando uma técnica semelhante para causar estragos. Você Comanda sua inovação. Em vez de suas ações normais, ela Anda uma vez e, em seguida, faz um Golpe contra cada inimigo a até 30 pés dela, com um bônus de circunstância de +2 em suas jogadas de ataque. A penalidade por ataques múltiplos não aumenta até que o constructo faça todos os ataques.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Effect: Engine of Destruction]</p>",
+   "prerequisites": [
+    {
+     "value": "inovação de constructo"
+    }
+   ]
+  },
+  "zKL1lRcIbFblp2M2": {
+   "name": "Envenenador potente",
+   "description": "<p>Ao concentrar os componentes tóxicos de seus venenos, você os torna mais difíceis de resistir para as vítimas. Quando você manufatura um item alquímico com o traço veneno por qualquer meio, a CD aumenta em até 4, até o máximo da sua CD de classe.</p>",
+   "prerequisites": [
+    {
+     "value": "Alquimia Poderosa"
+    }
+   ]
+  },
+  "ppKEt8flkNJM7n0r": {
+   "name": "Envenenamento Personalizado",
+   "description": "<p>Você desenvolveu técnicas para descobrir as fraquezas de um alvo a venenos usando seu conhecimento forense. Quando você estuda um local em que uma criatura passa muito tempo, como um quarto ou escritório, você descobre condições médicas, reações ou sensibilidades que a tornam suscetível a venenos. Depois disso, sempre que você manufaturar um veneno alquímico, pode adaptá-lo a uma criatura que tenha estudado dessa maneira, impondo a essa criatura uma penalidade de circunstância de –2 em salvamentos de Fortitude contra o veneno e concedendo a outras criaturas um bônus de circunstância de +2 em salvamentos de Fortitude contra ele.</p>",
+   "prerequisites": [
+    {
+     "value": "metodologia de ciências alquímicas"
+    }
+   ]
+  },
+  "A3j9m1aKDb9nErrM": {
+   "name": "Equipador Aventureiro",
+   "description": "<p>Você improvisa, cria e conserta equipamento enquanto aventura. Você pode gastar parte das suas preparações diárias ajustando o equipamento do seu grupo. Isso permite que você tente Reparar até cinco itens durante esse tempo.</p>\n<p>Você ganha acesso a uma nova atividade de exploração: Improvisar em Movimento. Desde que você tenha duas mãos livres e acesso às ferramentas necessárias, você pode progredir em Manufatura enquanto viaja. A critério do Mestre, você pode não conseguir Improvisar em Movimento em projetos que exijam infraestrutura extensa, como uma forja de ferreiro. Fora isso, o tempo gasto explorando pode contar para um dia de progresso de manufatura, desde que 8 horas de tempo sejam usadas dessa forma.</p>\n<p>Se você lidera uma tropa, você mantém o equipamento dela além do equipamento dos seus companheiros. Uma vez por dia, quando você Comanda a tropa em um encontro de escaramuça, você pode aumentar em 1 a CD das ações ofensivas dela até o início do seu próximo turno.</p>",
+   "prerequisites": [
+    {
+     "value": "mestre em Manufatura, Reparo Rápido"
+    }
+   ]
+  },
+  "R7BO8br4BjCmpjit": {
+   "name": "Erudicao de Assentamento",
+   "description": "<p>Seus estudos abrem novos horizontes. Escolha um assentamento específico. Você ganha o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.Additional Lore] na perícia Saber desse assentamento e aprende um único idioma comum ou incomum à sua escolha que seja predominante nesse assentamento.</p><hr /><p><strong>Especial</strong> Você pode escolher este talento várias vezes. Ao escolhê-lo novamente, escolha um assentamento diferente.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Arqueólogo"
+    }
+   ]
+  },
+  "flRXjabqedf6GjuU": {
+   "name": "Esconderijo Extradimensional",
+   "description": "<p>Quando você realiza prestidigitação, você dobra o espaço de modo que os objetos realmente desapareçam. Você cria um pequeno espaço extradimensional em algum lugar dentro de suas roupas que pode guardar até 5 de Volume em objetos. O espaço funciona como uma bolsa de carga, mas pode guardar apenas até 5 de Volume, não tem Volume próprio e pode ser acessado com Interagir usando apenas uma mão.</p>\n<p>Além disso, quando você Empalma um Objeto, você pode colocá-lo diretamente nesse espaço extradimensional, desde que o espaço tenha espaço livre suficiente para guardar o objeto.</p>\n<p>@UUID[Compendium.pf2e.equipment-srd.Item.Extradimensional Stash]</p>",
+   "prerequisites": [
+    {
+     "value": "lendário em Ladroagem"
+    }
+   ]
+  },
+  "dWbISC0di0r4oPCi": {
+   "name": "Espada e Pistola",
+   "description": "<p>Você se sente à vontade empunhando uma arma de fogo ou besta em uma mão e uma arma corpo a corpo na outra, combinando ataques corpo a corpo com disparos da arma de fogo. Quando você faz um Golpe à distância bem-sucedido contra um inimigo ao seu alcance com sua arma de fogo de uma mão ou besta de uma mão, esse inimigo fica @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard] contra seu próximo ataque corpo a corpo com uma arma corpo a corpo de uma mão.</p>\n<p>Quando você faz um Golpe corpo a corpo bem-sucedido contra um inimigo com sua arma corpo a corpo de uma mão, o próximo Golpe à distância que você fizer contra esse inimigo com uma arma de fogo de uma mão ou besta de uma mão não provoca reações que seriam acionadas por um ataque à distância, mas não por um ataque corpo a corpo, como Golpe Reativo. Qualquer um desses benefícios é perdido se não for usado até o fim do seu próximo turno.</p>"
+  },
+  "0haS0qXR9xTYKoTG": {
+   "name": "Especialista em Arapuca",
+   "description": "<p>Você é especialista em criar armadilhas rápidas para obstruir seus inimigos no campo de batalha. Se sua graduação de proficiência em Manufatura for especialista, você recebe as fórmulas de três arapucas comuns ou incomuns. Se for mestre, recebe 6. Se for lendário, recebe 9.</p>\n<p>A cada dia, durante suas preparações diárias, você pode preparar quatro arapucas do seu livro de fórmulas para implantação rápida; se elas normalmente levam 1 minuto para @UUID[Compendium.pf2e.actionspf2e.Item.Craft]{Manufaturar}, você pode Manufaturá-las com 3 ações de Interagir. O número de arapucas aumenta para seis se você tiver proficiência de mestre em Manufatura e para oito se tiver proficiência lendária em Manufatura. As arapucas preparadas dessa forma não custam nenhum recurso para Manufaturar.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em Manufatura"
+    },
+    {
+     "value": "Manufatura de Arapuca"
+    }
+   ]
+  },
+  "fLlCodqKXyXbZR7C": {
+   "name": "Espiral da Onda",
+   "description": "<p><strong>Frequência</strong> uma vez por minuto</p>\n<p><strong>Requerimentos</strong> Você está na Postura Ondulacao Refletiva.</p><hr /><p>Você se abaixa e gira, desencadeando um amplo redemoinho de água. Faça um teste de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.Trip] cada criatura em pé no chão em uma @Template[type:emanation|distance:10]. Todos esses ataques contam para a sua penalidade por ataques múltiplos, mas a penalidade não aumenta até que você faça todos os ataques.</p>",
+   "prerequisites": [
+    {
+     "value": "Postura Ondulacao Refletiva"
+    }
+   ]
+  },
+  "SHhiLn0OSILEXNOj": {
+   "name": "Estilo Avançado",
+   "description": "<p>Você ganha um talento de espadachim. Para fins de cumprir seus pré-requisitos, seu nível de espadachim é igual à metade do seu nível de personagem.</p>\n<hr />\n<p><strong>Especial</strong> Você pode escolher este talento mais de uma vez. Cada vez que o escolher, você ganha outro talento de espadachim.</p>",
+   "prerequisites": [
+    {
+     "value": "Estilo Básico"
+    }
+   ]
+  },
+  "sE7x3QAel4VGdkgn": {
+   "name": "Estilo Básico",
+   "description": "<p>Você ganha um talento de espadachim de 1º ou 2º nível à sua escolha.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Espadachim"
+    }
+   ]
+  },
+  "XLoRtMn48f2KKvsu": {
+   "name": "Estourar Fechadura",
+   "description": "<p><strong>Requerimentos</strong> Você está empunhando uma arma de fogo carregada.</p>\n<hr />\n<p>Às vezes, tomar o caminho mais curto entre dois pontos envolve remover um obstáculo ou dois. Você atira com sua arma de fogo em uma fechadura a até 10 pés. Faça uma jogada de ataque contra a CD necessária para @UUID[Compendium.pf2e.actionspf2e.Item.Pick a Lock]{Abrir a Fechadura}</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> Você abre a fechadura, ou obtém dois sucessos para abrir uma fechadura complexa.</p>\n<p><strong>Sucesso</strong> Você abre a fechadura, ou obtém um sucesso para abrir uma fechadura complexa.</p>\n<p><strong>Falha</strong> Você não consegue abrir a fechadura, e seu tiro a torna mais difícil de abrir. Tentativas futuras de Abrir a Fechadura ou Estourar a Fechadura sofrem uma penalidade de circunstância de -2.</p>\n<p><strong>Falha Crítica</strong> Você não consegue abrir a fechadura, e seu tiro a torna muito mais difícil de abrir. Tentativas futuras de Abrir a Fechadura ou Estourar a Fechadura sofrem uma penalidade de circunstância de -4.</p>"
+  },
+  "7XcQ8Ygz5cubGxdC": {
+   "name": "Estratagema do Investigador",
+   "description": "<p>Você encena batalhas em sua mente, o que permite Golpear no momento certo. Você ganha a ação @UUID[Compendium.pf2e.actionspf2e.Item.Devise a Stratagem]{Conceber um Estratagema}; no entanto, quando você substitui o resultado dela pela sua jogada de ataque, não pode usar seu modificador de Inteligência no lugar do seu modificador de Força ou Destreza.</p>\n<p>Você também não pode usar seu modificador de Inteligência em outras jogadas de habilidades que ampliam Conceber um Estratagema, como o talento @UUID[Compendium.pf2e.feats-srd.Item.Athletic Strategist].</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Investigador"
+    }
+   ]
+  },
+  "CAk1NNG4aO0VuHnZ": {
+   "name": "Estratégia Contínua",
+   "description": "<p>Você está constantemente estudando pequenos aspectos dos movimentos de todos, mesmo que não tenha um estratagema preparado de antemão.</p>\n<p>Em qualquer Golpe para o qual você não @UUID[Compendium.pf2e.actionspf2e.Item.Devise a Stratagem]{Concebeu um Estratagema}, você ainda causa dano de precisão igual ao seu número de dados de dano de golpe estratégico, desde que a arma ou o ataque desarmado que você usou seja um que teria permitido usar seu modificador de Inteligência caso você tivesse Concebido um Estratagema.</p>",
+   "prerequisites": [
+    {
+     "value": "golpe estratégico"
+    }
+   ]
+  },
+  "GsAWfDt2Cq3FkYBL": {
+   "name": "Evasão Sanguínea",
+   "description": "<p><strong>Acionamento</strong> Você é reduzido a 0 Pontos de Vida e ainda não está ferido.</p><hr /><p>Você evita a morte transformando-se em uma nuvem de névoa vermelha. Você permanece com 1 Ponto de Vida e se transforma em um estado vaporoso com os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.Vapor Form]{Forma Vaporosa}, exceto que seu Deslocamento de voo é igual ao seu Deslocamento terrestre e você pode ocupar o mesmo espaço que outra criatura. Criaturas no mesmo espaço que você nesta forma ficam @UUID[Compendium.pf2e.conditionitems.Item.Concealed]{Ocultadas}.</p>\n<p>Você pode Dispensar esta forma, voltando à sua forma normal com 1 Ponto de Vida e ficando @UUID[Compendium.pf2e.conditionitems.Item.Wounded]{Ferido 1}. Se você não Dispensar esta forma em 1 minuto, você volta à sua forma normal com 0 Pontos de Vida e fica morrendo 1.</p>"
+  },
+  "VD446AflrQ3kO1al": {
+   "name": "Evasividade",
+   "description": "<p>Sua graduação de proficiência em salvamentos de Reflexos aumenta para mestre.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Ladino ou Dedicação de Espadachim"
+    },
+    {
+     "value": "especialista em salvamentos de Reflexos"
+    }
+   ]
+  },
+  "i3hALsjbjk9FdbGN": {
+   "name": "Evisceração viciosa",
+   "description": "<p>Você desfere um golpe brutal que mutila seu inimigo. Faça um Golpe corpo a corpo. Se o Golpe acertar e causar dano, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.Drained]{Drenado 1}, ou @UUID[Compendium.pf2e.conditionitems.Item.Drained]{Drenado 2} em um sucesso crítico.</p>"
+  },
+  "89pgMAnwGYbrJlWt": {
+   "name": "Exigência Ardente",
+   "description": "<p>Você cria um sigilo levemente brilhante (emitindo luz normal em um raio de 5 pés) no corpo do alvo e, em seguida, ordena que o alvo se aproxime de você, fuja (como se tivesse a condição @UUID[Compendium.pf2e.conditionitems.Item.Fleeing]{Fugindo}), solte o que está segurando, caia @UUID[Compendium.pf2e.conditionitems.Item.Prone]{Prostrado} ou fique parado no lugar. O alvo então tenta um salvamento @Check[fortitude|against:class] contra sua CD de classe.</p><hr /><p><strong>Sucesso Crítico</strong> O sigilo desaparece imediatamente, e a criatura não é afetada.</p>\n<p><strong>Sucesso</strong> O sigilo age como um ímã para seus ataques flamejantes, impondo à criatura uma penalidade de –1 em seus salvamentos e CA contra seus impulsos de fogo. O sigilo dura até o fim do seu próximo turno ou até que a criatura gaste pelo menos 1 ação obedecendo ao seu comando, o que ocorrer primeiro.</p>\n<p><strong>Falha</strong> No início do próximo turno da criatura, se ela não usar sua primeira ação para obedecer ao comando, o sigilo se inflama ao desaparecer, causando @Damage[((@actor.level/2)+2)d6[fire]] de dano e @Damage[(floor((@actor.level -12)/2)+2)d6[persistent,fire]] de dano à criatura.</p>\n<p><strong>Falha Crítica</strong> A criatura deve gastar a primeira ação do seu próximo turno para obedecer ao seu comando; ela não pode Adiar. O sigilo desaparece ao fim do turno dela; ele se inflama se a criatura não usou todas as suas ações restantes para continuar obedecendo ao seu comando, causando @Damage[((@actor.level/2)+2)d6[fire]] de dano e @Damage[(floor((@actor.level -12)/2)+2)d6[persistent,fire]] de dano à criatura.</p><hr /><p><strong>Nível (+2)</strong> O dano aumenta em 1d6, e o dano persistente aumenta em 1d6.</p>"
+  },
+  "nluD4gFLWePrBK5f": {
+   "name": "Explosão",
+   "description": "<p>Sua inovação pode explodir sob comando. Você ganha a ação @UUID[Compendium.pf2e.actionspf2e.Item.Explode].</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Inventor"
+    }
+   ]
+  },
+  "ZdL8pPPV0QCkBML1": {
+   "name": "Façada Sutil",
+   "description": "<p><strong>Acesso</strong> Ajude os Washboard Dogs ou os Diobel Sweepers a destruir seu rival.</p>\n<p><strong>Requerimentos</strong> Você tem uma arma corpo a corpo de Volume leve @UUID[Compendium.pf2e.conditionitems.Item.Concealed]{Ocultada} em seu corpo por meio da perícia Furtividade, e o alvo não sabe dela.</p>\n<hr />\n<p>Você saca uma arma oculta, ataca com ela e a esconde de novo em um único movimento fluido. Interaja para sacar a arma, faça um Golpe com ela e então Oculte-a com um teste de Furtividade. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard]{Desprevenido} para este ataque.</p>"
+  },
+  "lkl5QaDb1mlSD7SC": {
+   "name": "Fidelidade Visual",
+   "description": "<p>Você encontrou uma maneira de usar uma combinação improvisada de dispositivos para aprimorar suas capacidades visuais em todas as situações. Você ganha visão no escuro e visão na penumbra, e pode ver criaturas e objetos @UUID[Compendium.pf2e.conditionitems.Item.Invisible]{Invisíveis} como formas translúcidas, embora essas formas sejam indistintas o bastante para estarem @UUID[Compendium.pf2e.conditionitems.Item.Concealed]{Ocultadas} para você.</p>\n<p>Se um efeito fosse lhe impor a condição @UUID[Compendium.pf2e.conditionitems.Item.Blinded]{Cegado}, o efeito deve tentar um teste de neutralização contra sua CD de classe, com seu graduação de neutralização igual à metade do seu nível, arredondado para cima. Em um teste de neutralização falho, você não fica cego: seus diversos dispositivos conseguem compensar.</p>"
+  },
+  "7KT4huf0iPaBGD7R": {
+   "name": "Finalização Combinada",
+   "description": "<p>Você combina uma série de ataques com um golpe final poderoso. Os Golpes das suas finalizações têm uma penalidade por ataques múltiplos menor: -4 (ou -3 com uma arma ágil) se for o segundo ataque do seu turno, ou -8 (ou -6 com uma arma ágil) se for o terceiro ataque ou posterior do seu turno, em vez de -5 e -10, respectivamente.</p>"
+  },
+  "VXA50vhIRCBt4vvP": {
+   "name": "Finalização Desequilibrante",
+   "description": "<p>Você ataca com um assalto vistoso que deixa seu alvo desequilibrado. Faça um Golpe corpo a corpo. Se você acertar e causar dano, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard]{Desprevenido} até o final do seu próximo turno.</p>"
+  },
+  "nvPxCUOCMaYdhLp1": {
+   "name": "Finalização Desesperada",
+   "description": "<p><strong>Acionamento</strong> Você completa a última ação do seu turno, e seu turno ainda não terminou.</p>\n<hr />\n<p>Você joga tudo o que tem em uma última e imprudente investida. Use uma única ação que você conheça com o traço pressão. Você abre mão da capacidade de usar reações até o início do seu próximo turno. Essa pressão usa sua penalidade por ataques múltiplos, como de costume.</p>"
+  },
+  "DLkMoVb8qb4qxnx3": {
+   "name": "Finalização Direcionada",
+   "description": "<p>Seu ataque fere e atrapalha seu inimigo. Escolha uma parte específica do seu inimigo na lista abaixo e faça um Golpe.</p>\n<p>Se você acertar e causar dano ao alvo, aplique o efeito correspondente à parte escolhida. Esse empecilho dura até o final do seu próximo turno. Com um acerto crítico, você também aplica um efeito menor que dura 1 minuto.</p><ul><li><strong>Braço (ou outro membro usado para atacar, como um tentáculo)</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.Enfeebled]{Enfraquecido 2}. Com um acerto crítico, ele também fica @UUID[Compendium.pf2e.conditionitems.Item.Enfeebled]{Enfraquecido 1} por 1 minuto.</li><li><strong>Cabeça</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.Stupefied]{Estupefato 2}. Com um acerto crítico, ele também fica @UUID[Compendium.pf2e.conditionitems.Item.Stupefied]{Estupefato 1} por 1 minuto.</li><li><strong>Pernas</strong> O alvo sofre uma penalidade de estado de -10 pés em seus Deslocamentos. Com um acerto crítico, ele também sofre uma penalidade de estado de -5 pés em seus Deslocamentos por 1 minuto.</li></ul><p>@UUID[Compendium.pf2e.feat-effects.Item.Effect: Targeting Finisher]</p>"
+  },
+  "PP1gfRCc1YwnQGxp": {
+   "name": "Finalização Dupla",
+   "description": "<p><strong>Requerimentos</strong> Você empunha duas armas corpo a corpo, uma em cada mão.</p>\n<hr />\n<p>Você divide seus ataques. Faça dois @UUID[Compendium.pf2e.actionspf2e.Item.Strike]{Golpes} corpo a corpo, um com cada arma exigida, cada um contra um inimigo diferente. Se o segundo Golpe for feito com uma arma não ágil, ele sofre uma penalidade de -2.</p>\n<p>Aumente sua penalidade por ataques múltiplos somente depois de tentar ambos os Golpes.</p>"
+  },
+  "Px1QZY0NdO9WAQQS": {
+   "name": "Finalização Móvel",
+   "description": "<p>Você ataca em movimento. Ande e então faça um Golpe.</p>\n<p>Você pode usar Finalização Móvel enquanto Escava, Escala, Voa ou Nada, em vez de Andar, se tiver o tipo de movimento correspondente.</p>"
+  },
+  "BuaTJxALqxM5EZav": {
+   "name": "Finalizador Perfeito",
+   "description": "<p>Você concentra sua bravata em um assalto impecável. Faça um Golpe, rolando a jogada de ataque duas vezes e usando o melhor resultado.</p>"
+  },
+  "qeLpqH2cMSmIrILV": {
+   "name": "Finalizador Preciso",
+   "description": "<p>Mesmo quando seu inimigo evita sua @UUID[Compendium.pf2e.actionspf2e.Item.Confident Finisher]{Finalização confiante}, você ainda pode atingir um ponto vital. Com uma falha em Finalização confiante, você aplica seu dano de golpe preciso total em vez de metade.</p>",
+   "prerequisites": [
+    {
+     "value": "Finalização confiante"
+    }
+   ]
+  },
+  "kYA6LkDw4AzKI156": {
+   "name": "Finta Cambaleante",
+   "description": "<p><strong>Requerimentos</strong> Você está na @UUID[Compendium.pf2e.feats-srd.Item.Stumbling Stance].</p>\n<hr />\n<p>Você ataca de forma confusa com o que parece ser um movimento fraco, mas que na verdade permite desencadear uma perigosa rajada de golpes sobre seu oponente desprevenido.</p>\n<p>Quando você usa @UUID[Compendium.pf2e.actionspf2e.Item.Flurry of Blows]{Rajada de Golpes}, você pode fazer um teste para @UUID[Compendium.pf2e.actionspf2e.Item.Feint]{Fintar} como uma ação livre logo antes do primeiro Golpe.</p>\n<p>Com um sucesso, em vez de deixar o alvo @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard]{Desprevenido} contra seu próximo ataque, ele fica desprevenido contra ambos os ataques da Rajada de Golpes.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em Dissimulação"
+    },
+    {
+     "value": "Postura Cambaleante"
+    }
+   ]
+  },
+  "iJrHJKNGxV4z4Qi7": {
+   "name": "Fogo de Artokus",
+   "description": "<p><strong>Frequência</strong> uma vez por rodada</p>\n<p><strong>Acionamento</strong> Você usa @UUID[Compendium.pf2e.feats-srd.Item.Advanced Alchemy] para manufaturar um @UUID[Compendium.pf2e.equipment-srd.Item.Alchemist's Fire (Lesser)]{Fogo Alquímico}, e o nível dessa bomba é pelo menos 2 níveis inferior ao seu nível de @UUID[Compendium.pf2e.classfeatures.Item.Advanced Alchemy].</p>\n<hr />\n<p>Artokus desenvolveu uma mistura de materiais voláteis que queima mais quente e por mais tempo que o fogo alquímico comum. Você inclui essa mistura aditiva ao manufaturar seu fogo alquímico.</p>\n<p>O fogo alquímico causa @Damage[1d4[persistent,fire]] de dano, além do que o fogo alquímico normalmente causaria (por exemplo, um fogo alquímico moderado causa 1d4+2 de dano de fogo persistente).</p>\n<p>Uma criatura que sofre dano de fogo persistente do fogo alquímico precisa de dois testes simples bem-sucedidos para encerrar o dano persistente, ou de um teste se a criatura teve uma recuperação assistida que reduz o teste simples para CD 10.</p>\n<p>O fogo alquímico aprimorado queima até debaixo d'água, e quaisquer tentativas de encerrar o dano persistente usando água não têm efeito.</p>"
+  },
+  "80CEAB05TP5ki9iW": {
+   "name": "Fourberie de Fane",
+   "description": "<p>Stella Fane aperfeiçoou uma técnica para usar cartas de baralho como armas, que é uma parte prestidigitação e uma parte magia.</p>\n<p>Quando você entra nesta postura, escolha se vai tratar as cartas de baralho em sua posse como adagas ou dardos; você pode empunhar uma carta de baralho em todos os aspectos como a arma escolhida até a postura terminar. Enquanto a maior parte do baralho permanecer em sua posse, quaisquer cartas perdidas ou arremessadas podem ser encontradas após 1 minuto. Caso contrário, as cartas restantes provavelmente estão perdidas ou destruídas.</p>\n<p>Um personagem que tenha este talento pode encantar um único baralho de cartas como uma arma mágica, gravando runas fundamentais e de propriedade diretamente no baralho.</p>",
+   "selfEffect": "Postura: Fourberie de Fane"
+  },
+  "9SdFlVQW4vM8ggh8": {
+   "name": "Fuga de Fane",
+   "description": "<p><strong>Requerimentos</strong> Você tem um baralho de cartas em sua posse.</p>\n<hr />\n<p>Uma boa fuga exige uma boa distração. Você Interage para sacar um baralho de cartas e o lança em uma explosão esvoaçante, ficando brevemente @UUID[Compendium.pf2e.conditionitems.Item.Hidden]{Escondido} de todas as outras criaturas que usam a visão como sentido preciso, e então Esgueira. Você tem cobertura suficiente para Esgueirar até o final do seu turno. Isso deixa todas as cartas do baralho espalhadas pelo cômodo; reuni-las em um baralho novamente leva vários minutos.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em Furtividade"
+    }
+   ]
+  },
+  "lB9MVGCJr7aJQuIH": {
+   "name": "Furtividade Blindada",
+   "description": "<p>Você aprendeu técnicas para ajustar e modificar sua armadura e seus movimentos para reduzir o ruído que você faz.</p>\n<p>Quando você veste uma armadura não barulhenta com a qual é treinado, sua penalidade em testes de Furtividade é reduzida em 1 (até uma penalidade mínima de 0). Se você for mestre em Furtividade, reduza a penalidade em 2 e, se for lendário, reduza a penalidade em 3.</p>\n<p>Se sua armadura tiver o traço barulhenta, em vez de reduzir a penalidade em testes de Furtividade, você ignora os efeitos do traço barulhenta, o que permite remover a penalidade com um valor de Força suficiente, como de costume.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em Furtividade"
+    }
+   ]
+  },
+  "Wb3FHiDuY6Nuc0N0": {
+   "name": "Gerente de Contratados",
+   "description": "<p>Você é capaz de encontrar e contratar mão de obra melhor que a maioria. Ao contratar um empregado para um serviço, esse empregado recebe +2 de bônus de circunstância em todos os testes de perícia. Esse bônus de circunstância se aplica a empregados treinados e destreinados e não tem efeito sobre o custo do serviço ou da mão de obra fornecida.</p>",
+   "prerequisites": [
+    {
+     "value": "Carisma +2"
+    }
+   ],
+   "rules": {
+    "0": {
+     "label": "Gerente de Contratados (do seu contratado)"
+    }
+   }
+  },
+  "A2EBy2L4acrehiAA": {
+   "name": "Giro de Pistola",
+   "description": "<p><strong>Requerimentos</strong> Você está empunhando uma arma à distância de uma mão carregada.</p>\n<hr />\n<p>Seus gestos rápidos e seu talento para a performance distraem seu oponente, deixando-o vulnerável aos seus ataques seguintes. Você @UUID[Compendium.pf2e.actionspf2e.Item.Feint]{Finta} um oponente dentro do primeiro incremento de distância da arma exigida, em vez de um oponente ao alcance corpo a corpo. Se for bem-sucedido, o inimigo fica @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard] contra seus ataques corpo a corpo e à distância, em vez de apenas contra seus ataques corpo a corpo. Em uma falha crítica, você fica desprevenido contra os ataques corpo a corpo e à distância do alvo, em vez de apenas contra seus ataques corpo a corpo.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Dissimulação"
+    }
+   ]
+  },
+  "9MiK0Lyro5dQgHij": {
+   "name": "Giro Ondulante",
+   "description": "<p><strong>Acionamento</strong> Você é atingido por um ataque corpo a corpo físico de um atacante que você pode ver e que está ao seu alcance.</p>\n<p><strong>Requerimentos</strong> Você está na Postura Ondulação Refletiva.</p><hr /><p>Depois que o ataque que acionou a reação termina, Dê um Passo. Você deve terminar esse Passo dentro do alcance do atacante. Então, você pode fazer um teste de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.Disarm]{Desarmar} ou @UUID[Compendium.pf2e.actionspf2e.Item.Trip]{Derrubar} o atacante.</p>",
+   "prerequisites": [
+    {
+     "value": "Postura Ondulação Refletiva"
+    }
+   ]
+  },
+  "yAgFDUU8HfVK4KTy": {
+   "name": "Golpe Arrastante",
+   "description": "<p>Você mira sua arma para fisgar a armadura, a roupa ou a carne de um inimigo e puxá-lo para mais perto.</p>\n<p>Faça um Golpe corpo a corpo. Se você acertar um alvo do seu tamanho ou menor, essa criatura fica @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard]{Desprevenida} até o fim do seu turno atual, e você pode movê-la 5 pés em sua direção. Quando você move a criatura, pode se mover a mesma distância na mesma direção que ela, mesmo que esteja adjacente ao alvo. Esse movimento não provoca reações.</p>\n<p>Este Golpe tem o seguinte efeito de falha.</p>\n<p><strong>Falha</strong> O alvo fica desprevenido até o fim do seu turno atual.</p>"
+  },
+  "uL6q4wtwvuP8I4po": {
+   "name": "Golpe Arremessador",
+   "description": "<p>Você tira um momento para se centrar e, então, desencadeia um golpe poderoso que faz seu alvo sair rolando.</p>\n<p>Faça um Golpe desarmado. Se acertar, o alvo deve ser bem-sucedido em um salvamento de Fortitude contra sua CD de classe ou será empurrado até 10 pés diretamente para longe de você (ou 20 pés, em uma falha crítica) e cairá @UUID[Compendium.pf2e.conditionitems.Item.Prone].</p>\n<p>Se outra criatura ou objeto físico impedir esse movimento, tanto seu alvo quanto a criatura ou o objeto que bloqueia sofrem @Damage[1d6[bludgeoning]] de dano por 5 pés de movimento que foi impedido.</p>"
+  },
+  "SlwgsFXscR49tRio": {
+   "name": "Golpe de Adriça",
+   "description": "<p><strong>Requerimentos</strong> Uma corda está ao seu alcance, ou você tem uma corda ou arma de agarre na mão.</p><hr /><p>Você aprendeu a lutar com confiança enquanto se balança em uma corda. Você agarra uma corda próxima, arremessa uma corda que está em sua mão ou dispara uma arma de agarre contra uma superfície sólida, e então se balança até o dobro do seu Deslocamento. Você pode fazer um Golpe usando uma arma de uma mão ou um ataque desarmado em qualquer ponto durante esse movimento. Se você tiver uma falha crítica nesse Golpe, seu movimento termina no ponto em que você tentou o Golpe.</p><hr /><p><strong>Especial</strong> Se você tiver @UUID[Compendium.pf2e.feats-srd.Item.Pirate Dedication] e tiver embarcado ou desembarcado de um barco ou veículo semelhante durante esse movimento, o Golpe causa um dado adicional de dano de arma.</p>"
+  },
+  "74PGpEAVNS5xUDA3": {
+   "name": "Golpe de Clinche",
+   "description": "<p><strong>Acionamento</strong> Uma criatura que você tinha @UUID[Compendium.pf2e.conditionitems.Item.Grabbed] ou @UUID[Compendium.pf2e.conditionitems.Item.Restrained] Escapa com sucesso.</p>\n<hr />\n<p>Seus oponentes não conseguem escapar de seu aperto sem receber mais punição. Faça um Golpe desarmado corpo a corpo contra a criatura que ativou o acionamento.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Lutador de Luta Livre"
+    }
+   ]
+  },
+  "6fojN9yBJByTZ1Q9": {
+   "name": "Golpe Didático",
+   "description": "<p>Quando você encontra uma fraqueza gritante, pode preparar seus aliados para aniquilar seu inimigo.</p>\n<p>Quando você usa @UUID[Compendium.pf2e.feats-srd.Item.Shared Stratagem], pode designar até 10 aliados em vez de apenas um. O inimigo fica @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard] contra o primeiro ataque de cada aliado designado antes do seu próximo turno, e o primeiro ataque de cada aliado causa 2d6 de dano de precisão extra ao alvo se acertar.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Effect: Didactic Strike]</p>",
+   "prerequisites": [
+    {
+     "value": "Estratagema Compartilhado"
+    }
+   ]
+  },
+  "E4xubBMtj81kX5Bk": {
+   "name": "Golpe Estilhaçante (Monge)",
+   "description": "<p>A força de seu golpe ponderado estilhaça objetos e defesas por igual. Faça um Golpe desarmado. Ele ignora as resistências do alvo. Se o alvo tiver Dureza, o Golpe trata a Dureza como se fosse metade do seu valor.</p>"
+  },
+  "9kY9B5WgtEleOicn": {
+   "name": "Golpe Retumbante",
+   "description": "<p><strong>Requerimentos</strong> Você está empunhando uma arma corpo a corpo que causa dano contundente.</p><hr /><p>Você golpeia o inimigo na cabeça com tanta força que os ouvidos dele zumbem. Faça um Golpe corpo a corpo. Se o Golpe acertar e causar dano, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.Deafened] até o início do seu próximo turno (ou por 1 minuto em um acerto crítico).</p>"
+  },
+  "TLCeFMDRXFB46sa8": {
+   "name": "Golpes Mortais",
+   "description": "<p>Você aprimorou seu corpo para atacar com foco letal. Seus ataques desarmados ganham o traço mortal d10, ou você aumenta o traço mortal deles para d10 se o ataque desarmado já for mortal com um dado de tamanho menor.</p>"
+  },
+  "k7KULu12b31htz5A": {
+   "name": "Gosto Amargo da Traição",
+   "description": "<p>Passe tempo suficiente em Hell Harbor e você adquire a paranoia incentivada por Arronax Endymion. Talvez você tenha servido sob o comando dele no Tyrannous, escapado de seus carrascos ou tido um amigo que não teve tanta sorte; seja qual for o motivo, você tem um pouco da cautela dele. A menos que seja um alvo voluntário, você ganha um bônus de circunstância de +2 na CA e nos salvamentos contra criaturas que considere aliadas e criaturas que estejam indetectadas por você. Se uma criatura que você achava ser aliada se revelar como inimiga, você recebe o mesmo bônus contra ela até o fim do seu próximo turno.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Pirata"
+    }
+   ]
+  },
+  "Vk7BzAb3D9r226sI": {
+   "name": "Guia Lendário",
+   "description": "<p>Você conhece tão bem a natureza selvagem que pode ajudar seu grupo a viajar por ela com facilidade.</p>\n<p>Quando você está abrindo o caminho do seu grupo por terreno selvagem, seu grupo recebe +10 pés de bônus de circunstância em seu Deslocamento para fins de calcular o deslocamento de viagem do grupo, o deslocamento de viagem do seu grupo não diminui em terreno difícil, e terreno difícil maior reduz à metade o deslocamento de viagem do seu grupo em vez de reduzi-lo a um terço.</p>\n<p>Isso não aumenta o Deslocamento do seu grupo durante um encontro nem permite que seu grupo ignore terreno difícil durante um encontro.</p>",
+   "prerequisites": [
+    {
+     "value": "lendário em Sobrevivência"
+    }
+   ]
+  },
+  "g3zmkEVJJIjE32fY": {
+   "name": "Identificacao Academica",
+   "description": "<p>Você tem o conhecimento necessário para compreender textos antigos e artefatos culturais.</p>\n<p>Você pode usar Sociedade ao [[/act decipher-writing skill=society]]{Decifrar Escrita}, não importa o tipo de escrita que esteja examinando.</p>\n<p>Você também pode usar Sociedade para [[/act identify-magic skill=society]] ao examinar um item mágico ou local com significado cultural.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Arqueólogo"
+    },
+    {
+     "value": "mestre em Sociedade"
+    }
+   ]
+  },
+  "BBj6jrdyff7QOgjH": {
+   "name": "Ímpeto de Adrenalina",
+   "description": "<p>No calor da batalha, você é capaz de façanhas de força impressionantes.</p>\n<p>Enquanto estiver @UUID[Compendium.pf2e.actionspf2e.Item.Rage]{Em Fúria}, aumente em 2 seus limites de Volume sobrecarregado e máximo; você também ganha um bônus de estado de +1 em testes de Atletismo para levantar objetos pesados, @UUID[Compendium.pf2e.actionspf2e.Item.Escape] e @UUID[Compendium.pf2e.actionspf2e.Item.Force Open].</p>"
+  },
+  "XbMfMJq2sCQHdo1w": {
+   "name": "Improvisar Estratégia",
+   "description": "<p>Você é um coringa no campo de batalha, inventando táticas imprevisíveis e surpreendendo inimigos. Você emprega uma dessas estratégias, adicionando o traço auditivo ou o traço visual, à sua escolha. Faça um teste de @Check[warfare-lore|against:perception] contra a CD de Percepção de uma criatura a até 30 pés, após o que o alvo fica temporariamente imune a novos usos de Improvisar Estratégia por 1 hora.</p><hr /><p><strong>Sucesso Crítico</strong> O alvo recebe uma das seguintes condições, à sua escolha, até o final do seu próximo turno: @UUID[Compendium.pf2e.conditionitems.Item.Clumsy]{Desajeitado 1}, @UUID[Compendium.pf2e.conditionitems.Item.Dazzled]{Ofuscado}, @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard]{Desprevenido} ou @UUID[Compendium.pf2e.conditionitems.Item.Stupefied]{Estupefato 1}. O alvo pode encerrar o efeito usando uma única ação com o traço concentração para se reorientar (se sua estratégia tinha o traço auditivo) ou uma ação de Interagir para esfregar os olhos (se sua estratégia tinha o traço visual). Além disso, o alvo não fica temporariamente imune a novos usos de Improvisar Estratégia.</p>\n<p><strong>Sucesso</strong> Como no sucesso crítico, mas o alvo fica temporariamente imune a novos usos de Improvisar Estratégia.</p>\n<p><strong>Falha</strong> O alvo não é afetado.</p>\n<p><strong>Falha Crítica</strong> O alvo percebe o ardil, deixando você desprevenido até o início do seu próximo turno.</p><hr /><p><strong>Especial</strong> Uma vez por dia, se você lidera uma tropa que tem um vínculo de escaramuça, você pode Improvisar Estratégia para fazer um teste de Saber de Guerra contra uma CD padrão para o nível da sua tropa, em vez de ter um inimigo como alvo. Se obtiver sucesso, sua tropa substitui seu vínculo de escaramuça atual por outro à sua escolha até o final do seu próximo turno.</p>",
+   "prerequisites": [
+    {
+     "value": "mestre em Saber de Guerra"
+    }
+   ]
+  },
+  "LbMPCAyUrLRHykGA": {
+   "name": "Impulso Persistente",
+   "description": "<p>Sua inovação incendeia inimigos, os cobre de ácido, deixa espinhos farpados para trás ou, de outro modo, causa dano persistente a seus inimigos que permanece por muito tempo depois que você entrega seu ataque impulsionado. Quando você ou sua inovação de constructo causa dano a um inimigo com impulso ofensivo, esse inimigo também sofre 1d8 de dano persistente do mesmo tipo de dano do impulso ofensivo.</p>",
+   "prerequisites": [
+    {
+     "value": "impulso ofensivo"
+    }
+   ]
+  },
+  "f5JOSyW1tKMpz6hU": {
+   "name": "Influenciar a Natureza",
+   "description": "<p>Com paciência e tempo, você pode imitar cantos de pássaros, deixar trilhas de caça e, por fim, influenciar o comportamento de um certo tipo de animais da região para que o favoreçam e até o ajudem nos dias que virão.</p>\n<p>O Mestre determina a CD de qualquer teste exigido e a quantidade de tempo que seu trabalho requer (geralmente pelo menos um ou dois dias de recesso). Embora você não possa controlar diretamente como influenciou a natureza, pode esperar certos efeitos, como caçadas mais fáceis ou pássaros que se calam sempre que o perigo se aproxima.</p>\n<p>Se você for lendário em Natureza, pode provocar esses mesmos ajustes no comportamento dos animais da área gastando apenas 10 minutos.</p>",
+   "prerequisites": [
+    {
+     "value": "mestre em Natureza"
+    }
+   ]
+  },
+  "sMCpihnBEpx18GBD": {
+   "name": "Inoculação",
+   "description": "<p>Você tem prática em combater pragas, e seus pacientes têm menos probabilidade de sucumbir à mesma doença novamente por um tempo.</p>\n<p>Quando você @UUID[Compendium.pf2e.actionspf2e.Item.Treat Disease]{Trata uma Doença} com sucesso em alguém e essa pessoa se recupera completamente da doença, ela recebe +2 de bônus de circunstância em salvamentos contra essa mesma doença por 1 semana.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Medicina"
+    }
+   ]
+  },
+  "XYaaj872JOO9CAws": {
+   "name": "Investida de Garra Flamejante",
+   "description": "<p><strong>Requerimentos</strong> Você está na @UUID[Compendium.pf2e.feats-srd.Item.Rain of Embers Stance].</p>\n<hr />\n<p>Você avança e se agarra ao seu inimigo com garras de fogo faminto.</p>\n<p>Ande uma vez. Se você terminar seu movimento ao alcance de pelo menos um inimigo, pode fazer um Golpe de garra de fogo contra esse inimigo que causa @Damage[1d4[persistent,fire]] de dano adicional. Se acertar e causar dano, você pode tentar um teste de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.Grapple] a criatura que acertou.</p>",
+   "prerequisites": [
+    {
+     "value": "Postura da Chuva de Brasas"
+    }
+   ]
+  },
+  "KWXoo738KuddWMOB": {
+   "name": "Investigação Contínua",
+   "description": "<p>Você está sempre investigando o que há ao seu redor, mesmo enquanto realiza outras atividades. Você pode se mover com seu Deslocamento total enquanto usa a atividade de exploração @UUID[Compendium.pf2e.actionspf2e.Item.Investigate]{Investigar}, e pode usar outra atividade de exploração enquanto Investiga.</p>"
+  },
+  "uF0ATN2Zw1Q67ew2": {
+   "name": "Investigação Discreta",
+   "description": "<p>Você é sutil em seus esforços para descobrir as coisas que precisa saber.</p>\n<p>Quando você @UUID[Compendium.pf2e.actionspf2e.Item.Gather Information]{Obtém Informação}, você pode esconder o verdadeiro assunto da sua investigação entre outros tópicos de pouco interesse para você, sem aumentar a dificuldade do teste nem levar mais tempo para Obter Informação.</p>\n<p>Qualquer pessoa que tente Obter Informação para determinar se alguém estava perguntando por aí sobre o assunto em questão deve superar sua CD de Dissimulação ou a CD normal para Obter Informação sobre suas investigações, a que for maior, ou então não descobre seus esforços.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em Dissimulação ou Diplomacia"
+    }
+   ]
+  },
+  "aajcuwKYihsinPCt": {
+   "name": "Ira do Monge Injusticado",
+   "description": "<p>Você ganha a magia de ki @UUID[Compendium.pf2e.spells-srd.Item.Wronged Monk's Wrath]. Aumente em 1 o número de Pontos de Foco em sua reserva de foco.</p>",
+   "prerequisites": [
+    {
+     "value": "magias de ki"
+    }
+   ]
+  },
+  "6LFBPpPPJjDq07fg": {
+   "name": "Jogue-se no Chão!",
+   "description": "<p><strong>Acionamento</strong> Uma criatura que você pode ver tenta um Golpe à distância contra você.</p>\n<hr />\n<p>Você se lança para fora do perigo. Você @UUID[Compendium.pf2e.actionspf2e.Item.Leap]{Salta}. Seu movimento concede a você um bônus de circunstância de +2 na CA contra o ataque que ativou o acionamento. Independentemente de esse ataque acertar ou não, você cai @UUID[Compendium.pf2e.conditionitems.Item.Prone]{Prostrado} depois de completar seu Salto.</p>"
+  },
+  "asELpoofuVihcqJ1": {
+   "name": "Lançamento a Galope",
+   "description": "<p><strong>Requerimentos</strong> Você está montado, e sua montaria se aproximou da sua presa nesta rodada.</p><hr /><p>Você usa o impulso da sua montaria para arremessar sua arma além dos limites normais. Faça um Golpe à distância com uma arma de arremesso. O incremento de distância da arma aumenta em 15 pés para este ataque, ou em 20 pés se o Deslocamento da sua montaria for 40 pés ou mais.</p>"
+  },
+  "9oU92ttNdXEKFOGh": {
+   "name": "Libertar os Presos",
+   "description": "<p><strong>Acionamento</strong> Um aliado ao seu alcance está prestes a tentar um teste de perícia para Escapar</p><hr /><p><strong>Efeito</strong> O aliado que ativou o acionamento tenta o teste para Escapar com um bônus de circunstância de +1 e, se não tiver uma falha crítica, pode Golpear um inimigo ao alcance como uma reação (se possível). Ambas as ações de ataque contam para a penalidade por ataques múltiplos dele, mas a penalidade só aumenta depois que ambas as ações de ataque tiverem sido feitas.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Effect: Free the Bound]</p>"
+  },
+  "Kxckxf4G9URXNc07": {
+   "name": "Lobo em Pele de Ovelha",
+   "description": "<p>Com um pouco de couro, algumas galhadas e restos de pelagem, você pode criar um disfarce que enganaria até um caçador experiente. Você pode @UUID[Compendium.pf2e.actionspf2e.Item.Impersonate]{Personificar} criaturas com os traços animal, besta ou planta, desde que elas tenham o mesmo tamanho que você ou um tamanho acima e tenham um formato de corpo que se adapte pelo menos vagamente ao seu (em outras palavras, um humanoide típico poderia Personificar um urso ou um arbóreo, mas não um cavalo, um escorpião gigante ou uma videira assassina). Personificar uma criatura maior não muda seu tamanho real.</p>",
+   "prerequisites": [
+    {
+     "value": "Treinado em Dissimulação"
+    }
+   ]
+  },
+  "SVcaYXIj8rmvg096": {
+   "name": "Lutar ou Fugir",
+   "description": "<p><strong>Acesso</strong> Você é dos Shackles</p>\n<p><strong>Acionamento</strong> Você recebe a condição assustado.</p><hr /><p>Você aprendeu a aproveitar a onda de adrenalina que vem com o medo. Você pode fazer um Golpe corpo a corpo contra uma criatura que lhe deu a condição assustado, se ela estiver ao alcance, ou pode Andar até seu Deslocamento para longe do efeito ou da criatura que lhe deu a condição assustado.</p>"
+  },
+  "pKnX7MGZayqZui0Z": {
+   "name": "Maestria em Aerobatismo",
+   "description": "<p>Você se move com graça em voo e pode realizar acrobacias aéreas incríveis.</p>\n<p>Você recebe +2 de bônus de circunstância em testes de Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.Maneuver in Flight]{Manobrar em Voo} e pode combinar duas manobras em uma única ação, como inverter a direção enquanto faz uma subida ou descida íngreme ou pairar em ventos de força de vendaval. A CD do teste de Acrobatismo é igual à CD da manobra mais difícil + 5.</p>\n<p>Se você for lendário em Acrobatismo, pode combinar três dessas manobras em uma única ação; a CD do teste de Acrobatismo é igual à CD da manobra mais difícil + 10. Independentemente da combinação, essas manobras raramente permitem que você se mova além do seu Deslocamento de voo ao @UUID[Compendium.pf2e.actionspf2e.Item.Fly]{Voar}.</p>",
+   "prerequisites": [
+    {
+     "value": "mestre em Acrobatismo"
+    }
+   ],
+   "rules": {
+    "0": {
+     "label": "Maestria em Aerobatismo (Maneuver in Flight)"
+    }
+   }
+  },
+  "c9rhGmKft1BVT4JO": {
+   "name": "Maestria em Perícias",
+   "description": "<p><strong>Ladino:</strong> Aumente sua graduação de proficiência em uma de suas perícias de especialista para mestre e em outra de suas perícias de treinado para especialista. Você ganha um talento de perícia associado a uma das perícias que escolheu; você deve cumprir todos os pré-requisitos dele.</p>\n<p><strong>Investigador:</strong> Aumente sua graduação de proficiência em uma de suas perícias de especialista para mestre e em outra de suas perícias de treinado para especialista. Você ganha um talento de perícia associado a uma das perícias que escolheu.</p><hr /><p><strong>Especial</strong> Você pode escolher este talento até cinco vezes.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Ladino ou Dedicação de Investigador"
+    },
+    {
+     "value": "treinado em pelo menos uma perícia e especialista em pelo menos uma perícia"
+    }
+   ]
+  },
+  "wlbfINUTHDPqbV7v": {
+   "name": "Manipulação Mórfica",
+   "description": "<p>Você sintonizou sua aura natural com a da vida vegetal, persuadindo-a a crescer mais rápido que o normal. Você se senta por 10 minutos com uma planta natural pequena que não seja uma criatura, como uma flor solitária, um arbusto pequeno ou uma suculenta em vaso, enquanto sintoniza sua aura por meio de meditação. Você persuade a planta a avançar um estágio em seu ciclo de vida: de semente a broto, de broto a planta, de planta a flor ou de flor a fruto. Se a planta não tiver nutrientes adequados (se você estiver fazendo brotar uma semente sem solo ou água, por exemplo), a planta murcha 5 minutos depois de você concluir a atividade. Realizar esta atividade mais de uma vez por dia deixa você @UUID[Compendium.pf2e.conditionitems.Item.Fatigued]{Fatigado} e incapaz de usar Manipulação Mórfica até seu próximo descanso noturno completo.</p>",
+   "prerequisites": [
+    {
+     "value": "mestre em Natureza"
+    }
+   ]
+  },
+  "imc9XdlVYRGFRXYp": {
+   "name": "Manto de Névoa",
+   "description": "<p>Quando você está @UUID[Compendium.pf2e.conditionitems.Item.Concealed]{Ocultado} por bruma ou névoa, você fica escondido até que uma criatura obtenha sucesso ao Buscar para encontrá-lo.</p>"
+  },
+  "N7IsnLDFt73r7x56": {
+   "name": "Marca Sombria",
+   "description": "<p>Você aprendeu truques especiais que ajudam a seguir indivíduos sem que eles percebam.</p>\n<p>Quando você faz um teste de Furtividade para @UUID[Compendium.pf2e.actionspf2e.Item.Avoid Notice]{Evitar Ser Percebido} enquanto segue um alvo específico, o alvo sofre uma penalidade de circunstância de -2 em sua CD de Percepção. Se você tiver proficiência de mestre em Furtividade, a penalidade é -3, ou -4 se você for lendário.</p>\n<p>Se você começar um encontro com o alvo enquanto o segue, o alvo sofre essa penalidade em sua jogada de iniciativa e em sua CD de Percepção para determinar se ele percebe você, como normal para @UUID[Compendium.pf2e.actionspf2e.Item.Sneak]{Esgueirar}.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em Furtividade"
+    }
+   ]
+  },
+  "TICDIaGvSqWHncox": {
+   "name": "Mascote do Pirata",
+   "description": "<p>Um animal se tornou seu aliado leal, talvez depois de você libertá-lo de outro navio ou encontrá-lo em uma ilha remota. Você ganha o talento geral @UUID[Compendium.pf2e.feats-srd.Item.Pet]. Seu mascote ganha uma habilidade de mascote adicional, que você pode escolher entre as habilidades padrão de mascote ou as seguintes habilidades de familiar: acompanhante, evitar dano, independente, parceiro de crime, fala e criado.</p>\n<p>Além disso, você aprende uma magia comum de 1º ou 2º círculo que tem como alvo seu familiar e pode conjurá-la uma vez por dia como magia inata primal. Você pode, em vez disso, aprender familiar fásico e conjurá-lo uma vez por hora como magia inata primal; não é uma magia de foco para você. Quando você conjura a magia escolhida, tem como alvo o mascote do seu pirata em vez de um familiar.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Pirata"
+    }
+   ]
+  },
+  "xOMwuKCf02aFzyp3": {
+   "name": "Medicina de Batalha Paragônica",
+   "description": "<p><strong>Acesso</strong> Você é de Rahadoum.</p><hr /><p>Kassi Aziril ensinou a você as técnicas dela que deram origem ao uso moderno de Medicina de Batalha. Quando você usa Medicina de Batalha com sucesso, também pode reduzir em 1 a condição @UUID[Compendium.pf2e.conditionitems.Item.Sickened]{Enjoado}, @UUID[Compendium.pf2e.conditionitems.Item.Enfeebled]{Enfraquecido} ou @UUID[Compendium.pf2e.conditionitems.Item.Clumsy]{Desajeitado} do alvo (isso não tem efeito se você estiver sujeito a um efeito que aplique continuamente a condição desajeitado, como crescer).</p>\n<p>Se você for lendário em Medicina, pode escolher, em vez disso, reduzir em 1 a condição @UUID[Compendium.pf2e.conditionitems.Item.Frightened]{Assustado} ou @UUID[Compendium.pf2e.conditionitems.Item.Stunned]{Atordoado} do alvo, e se você tiver o talento @UUID[Compendium.pf2e.feats-srd.Item.Godless Healing]{Cura Ateísta}, pode escolher, em vez disso, reduzir em 1 a condição @UUID[Compendium.pf2e.conditionitems.Item.Stupefied]{Estupefato} ou @UUID[Compendium.pf2e.conditionitems.Item.Drained]{Drenado} do alvo.</p>\n<p>Se você tiver o talento @UUID[Compendium.pf2e.feats-srd.Item.Mortal Healing]{Cura Mortal}, pode reduzir em 1 todas as condições disponíveis de um alvo que não tenha se beneficiado de magia de vitalidade ou de cura nas últimas 24 horas, e se você tirar um sucesso crítico antes de aplicar os efeitos do talento, você reduz em 2 todas as condições disponíveis desse alvo.</p>",
+   "prerequisites": [
+    {
+     "value": "Medicina de Batalha"
+    },
+    {
+     "value": "mestre em Medicina"
+    }
+   ]
+  },
+  "UwsQi1YLzU66Txy9": {
+   "name": "Mergulho do Cisne",
+   "description": "<p>Você plana pelo ar e entra na água, usando seu impulso para se projetar para a frente. Você intencionalmente [[/act leap]] ou de outra forma cai em um corpo d'água, sem sofrer dano de queda independentemente da distância, e então Nada até seu Deslocamento. Até o final do seu turno, quando você tirar um sucesso em um teste de Atletismo para Nadar, você obtém um sucesso crítico em vez disso, e quando tirar uma falha crítica, você obtém uma falha em vez disso.</p>"
+  },
+  "aUhx6xKOhPuK9fEZ": {
+   "name": "Mergulho Libertador",
+   "description": "<p>Você faz brotar asas com penas de aço, semelhantes às do celestial Talmandor. Com um poderoso bater de asas, elas o impulsionam pelo campo de batalha, cortando inimigos e amarras em seu caminho. Até o fim do seu turno, você ganha um Deslocamento de voo igual ao seu Deslocamento terrestre ou 40 pés, o que for maior. Você então Voa até seu Deslocamento, e esse movimento não provoca reações.</p>\n<p>Escolha um inimigo e um aliado dos quais você esteja adjacente em algum ponto durante esse movimento. Usando o fio afiado de uma asa, você pode usar uma Rajada Elemental de 1 ação como um Golpe corpo a corpo usando o elemento metal contra o inimigo. Com a outra asa, você pode ajudar o aliado a se libertar de um efeito que o agarre, restrinja, imobilize ou paralise; ele tenta um novo salvamento contra um desses efeitos que permita salvamento, ou tenta Escapar como uma ação livre. O aliado pode usar seu modificador de ataque de impulso no lugar de seu modificador de ataque desarmado ou de seu modificador de teste de perícia.</p>"
+  },
+  "g64AWb9hj46ZmhlR": {
+   "name": "Montaria Chiardmar",
+   "description": "<p><strong>Acesso</strong> Você é de Nidal.</p><hr /><p>Sua montaria é um dos cavalos selvagens e de espírito livre das Atteran Hills. Seu companheiro animal cavalo recebe +5 pés de bônus de estado em seu Deslocamento e ignora os primeiros 10 pés de terreno difícil pelos quais se move a cada turno.</p><hr /><p><strong>Especial</strong> Seu companheiro animal cavalo não pode receber os benefícios de uma raça diferente, como Montaria Nidarrmar.</p>",
+   "prerequisites": [
+    {
+     "value": "companheiro animal cavalo"
+    }
+   ]
+  },
+  "EE5hE8Ibf49jCome": {
+   "name": "Montaria Nidarrmar",
+   "description": "<p><strong>Acesso</strong> Você é de Nidal.</p><hr /><p>Sua montaria foi criada a partir da linhagem firme dos Atteran Ranches. Seu companheiro animal cavalo reduz em 10 pés quaisquer penalidades ao seu Deslocamento e, se ele fosse receber as condições @UUID[Compendium.pf2e.conditionitems.Item.Fleeing]{Fugindo} ou controlado, você pode escolher que, em vez disso, ele fique @UUID[Compendium.pf2e.conditionitems.Item.Slowed]{Desacelerado 1} pela mesma duração.</p><hr /><p><strong>Especial</strong> Seu companheiro animal cavalo não pode receber os benefícios de uma raça diferente, como Montaria Chiardmar.</p>",
+   "prerequisites": [
+    {
+     "value": "companheiro animal cavalo"
+    }
+   ]
+  },
+  "pp04AVdROQXSeaA8": {
+   "name": "Mutagênico Flamejante",
+   "description": "<p>Você pode adulterar mutagênicos alquímicos com óleos goblins voláteis que escorrem de seus poros, revestindo suas armas e sua pele. Enquanto estiver sob os efeitos do mutagênico, seus Golpes corpo a corpo causam 1d4 de dano de fogo persistente adicional. Quando você bebe o mutagênico, sofre @Damage[2d4[persistent,fire]] de dano, que ignora resistências e imunidades a fogo. Se seu dano de fogo persistente terminar, você deixa de causar dano de fogo persistente com seus Golpes.</p>",
+   "prerequisites": [
+    {
+     "value": "campo de pesquisa Mutagenista"
+    }
+   ]
+  },
+  "AxjjAoU1IZaNUGGS": {
+   "name": "Não tema a lei, não tema ninguém",
+   "description": "<p>Quando seus aliados veem você enfrentar o medo, eles ficam igualmente encorajados. Faça um Golpe. Se você acertar e causar dano, cada aliado em uma @Template[type:emanation|distance:20] ao seu redor que possa ver você reduz em 1 o valor de sua condição @UUID[Compendium.pf2e.conditionitems.Item.Frightened]. Se o alvo do seu Golpe era a fonte da condição assustado deles, eles reduzem o valor em 2.</p>",
+   "prerequisites": [
+    {
+     "value": "Ordem do Flagelo"
+    }
+   ]
+  },
+  "SYVM6Z3sS50e5Vbd": {
+   "name": "Negar Apoio",
+   "description": "<p><strong>Acesso</strong> Ajude os Washboard Dogs ou os Diobel Sweepers a destruir seu rival.</p>\n<hr />\n<p>Quando você obtém sucesso ou sucesso crítico em um teste de Dissimulação para @UUID[Compendium.pf2e.actionspf2e.Item.Feint]{Fintar} um oponente, esse alvo não pode flanquear com seus aliados até o início do seu próximo turno.</p>"
+  },
+  "tMIz6B143mLMsTSI": {
+   "name": "Névoa Afogadora",
+   "description": "<p>Embora não seja exclusiva dos cineticistas de Cheliax, esta técnica inspirada nos sarglagons inunda os pulmões dos inimigos. Seu portal elemental exala uma névoa tênue que parece tão espessa quanto água parada. A umidade não apenas puxa os membros; ela penetra à força nas narinas e nos pulmões de criaturas que respiram ar. Enquanto estiver nesta postura, sua aura é terreno difícil para qualquer criatura que não tenha um Deslocamento de natação. Criaturas que não conseguem respirar água devem prender a respiração enquanto estiverem na aura e, quando tais criaturas realizam uma ação que reduz o ar restante em 1 ou mais rodadas, também devem tentar um salvamento @Check[fortitude|against:class] contra sua CD de classe (no máximo uma vez por rodada). Você é imune aos efeitos da sua própria Névoa Afogadora.</p><hr /><p><strong>Sucesso Crítico</strong> A criatura não é afetada e fica temporariamente imune aos efeitos deste impulso por 24 horas.</p>\n<p><strong>Sucesso</strong> A criatura não é afetada.</p>\n<p><strong>Falha</strong> A umidade penetra nos pulmões da criatura, deixando-a @UUID[Compendium.pf2e.conditionitems.Item.Sickened]{Enjoado 1}.</p>\n<p><strong>Falha Crítica</strong> Como na falha, mas @UUID[Compendium.pf2e.conditionitems.Item.Sickened]{Enjoado 2}.</p>"
+  },
+  "t8CAK8ylu23PUxbn": {
+   "name": "Observador mestre (Investigador)",
+   "description": "<p>Sua graduação de proficiência em Percepção aumenta para mestre.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Investigador"
+    },
+    {
+     "value": "especialista em Percepção"
+    }
+   ]
+  },
+  "rW1q7x5CMf9Rh1bi": {
+   "name": "Observador mestre (Patrulheiro)",
+   "description": "<p>Sua graduação de proficiência em Percepção aumenta para mestre.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Patrulheiro"
+    },
+    {
+     "value": "especialista em Percepção"
+    }
+   ]
+  },
+  "0N8TtGSk5enoLBZ8": {
+   "name": "Olho para Números",
+   "description": "<p>Você aprendeu a estimar rapidamente, com relativa precisão e apenas com um olhar, o número de itens de um grupo. Você descobre imediatamente o número de itens visualmente semelhantes em um grupo que você consegue ver, arredondado para o primeiro dígito do total. Por exemplo, você poderia olhar para uma caixa de frascos de poção e descobrir que ela continha cerca de 30 frascos, mas não saberia que eram exatamente 33 frascos, quantos tipos diferentes de poções havia nem quantos de cada tipo. Da mesma forma, você poderia olhar para uma pilha de 2.805 moedas e saber que havia cerca de 3.000 moedas no total. Você só pode usar esta habilidade em itens que normalmente podem ser contados, portanto não pode usá-la em grãos de areia ou estrelas no céu, por exemplo.</p>\n<p>Se você contar um número específico de itens que um inimigo possui, como o número de moedas ou de peças de equipamento que ele carrega, você pode usar essa informação na próxima vez que @UUID[Compendium.pf2e.actionspf2e.Item.Feint]{Fintar} ou @UUID[Compendium.pf2e.actionspf2e.Item.Create a Diversion]{Criar uma Distração} contra esse alvo em até 1 minuto. Se fizer isso, você recebe +1 de bônus de circunstância no seu teste e pode usar Sociedade em vez de Dissimulação para o teste.</p>\n<p>Você pode usar esta ação durante uma tentativa de Decifrar Escrita que seja principalmente numérica ou matemática para receber +2 de bônus de circunstância no seu teste.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Sociedade"
+    }
+   ],
+   "rules": {
+    "0": {
+     "label": "Olho para Números (decifrar escrita numérica)"
+    }
+   }
+  },
+  "7t2VGjVhYNU3MsEm": {
+   "name": "Orador dos Espíritos",
+   "description": "<p>Você sabe que, quando um animal morre, seu espírito permanece por pouco tempo antes de seguir adiante. Usando cantos baixos, linguagem corporal que demonstra respeito e movimentos especiais que mostram ao espírito que você é um aliado, você colhe informações de um espírito antes que ele parta. Esta é uma atividade de 1 minuto. Você deve começar a atividade adjacente ao corpo de um animal ou besta que tenha morrido no último 1 minuto.</p>\n<p>Como parte da atividade, você faz uma pergunta simples ao espírito. Faça um teste de Natureza com uma CD determinada pelo Mestre (normalmente, a CD apropriada para o nível do animal ou besta quando estava vivo). Independentemente do resultado do seu teste, o espírito parte imediatamente e não pode ser usado para Orador dos Espiritos novamente. Se a criatura tinha a condição @UUID[Compendium.pf2e.conditionitems.Item.Confused]{Confuso} ou @UUID[Compendium.pf2e.conditionitems.Item.Frightened]{Assustado} quando morreu, você não pode obter um resultado melhor que uma falha crítica.</p>\n<p>Apenas uma criatura pode usar Orador dos Espiritos em um determinado animal morto, pois o esforço exige toda a atenção do espírito.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> O espírito responde a você com sinceridade. A resposta do espírito provavelmente será concisa ou enigmática em comparação com a comunicação normal com um animal, e só pode se referir a coisas que a criatura vivenciou diretamente ou considerou importantes. O espírito não se lembra de nada que tenha acontecido há mais de 1 dia.</p>\n<p><strong>Sucesso</strong> Como no sucesso crítico, mas o espírito não se lembra de nada que tenha acontecido há mais de 1 hora.</p>\n<p><strong>Falha</strong> O espírito não responde a você.</p>\n<p><strong>Falha Crítica</strong> O espírito é tomado de sofrimento ou perplexidade e lhe dá uma resposta errada.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em Natureza"
+    }
+   ]
+  },
+  "nRjyyDulHnP5OewA": {
+   "name": "Pancada de Gorila",
+   "description": "<p><strong>Requerimentos</strong> Você está na @UUID[Compendium.pf2e.feats-srd.Item.Gorilla Stance].</p>\n<hr />\n<p>Você bate no peito antes de se lançar contra seus inimigos.</p>\n<p>Tente um teste de Intimidação para @UUID[Compendium.pf2e.actionspf2e.Item.Demoralize] e, em seguida, faça um Golpe de pancada de gorila contra o mesmo alvo. Se seu Golpe acertar, você ganha um bônus de circunstância na jogada de dano igual ao triplo do valor da condição @UUID[Compendium.pf2e.conditionitems.Item.Frightened] do alvo.</p>\n<hr />\n<p><strong>Especial</strong> Se você tem este talento, enquanto estiver na Postura do Gorila, você ganha um Deslocamento de @UUID[Compendium.pf2e.actionspf2e.Item.Climb]{escalada} de 15 pés.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em Intimidação"
+    },
+    {
+     "value": "Postura do Gorila"
+    }
+   ]
+  },
+  "qhHSZ2vHsF3uwBCG": {
+   "name": "Pancada de Pernas Longas",
+   "description": "<p><strong>Requerimentos</strong> Você está adjacente a um inimigo maior que você.</p><hr /><p>Usando uma técnica criada por goblins, você oculta seus movimentos de uma criatura maior e a atinge onde dói. Você usa @UUID[Compendium.pf2e.actionspf2e.Item.Quick Alchemy] para criar uma bomba ou frasco rápido e, então, Golpeia com ele uma criatura adjacente que seja maior que você; nenhuma das ações provoca reações do alvo do seu Golpe. A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard] ao seu Golpe, mas a bomba não causa seu dano de respingo.</p><hr /><p><strong>Especial</strong> Se você tem o talento Bombardeiro Rápido, pode Dar um Passo depois de fazer o Golpe, embora deva permanecer adjacente à criatura exigida.</p>"
+  },
+  "QpRzvfWdj6YH9TyE": {
+   "name": "Parede de Escudos",
+   "description": "<p><strong>Acionamento</strong> Seu escudo está erguido e um aliado adjacente Ergue um Escudo.</p>\n<hr />\n<p>Você usa seu escudo em conjunto com o de um aliado, formando uma barricada. Tanto você quanto a criatura que acionou a reação têm @UUID[Compendium.pf2e.other-effects.Item.Effect: Cover]{Cobertura Padrão} enquanto permanecerem adjacentes um ao outro e ambos tiverem os escudos erguidos; quando isso deixar de ser verdade, o efeito termina. Você e seu aliado não podem usar essa cobertura para @UUID[Compendium.pf2e.actionspf2e.Item.Hide]{Esconder-se}, já que é óbvio que vocês estão ali segurando seus escudos, mas vocês podem usá-la para @UUID[Compendium.pf2e.actionspf2e.Item.Take Cover]{Obter Cobertura}. Normalmente, se você e seu aliado não se moverem, a Parede de Escudos dura até o início do seu próximo turno, quando seu escudo deixa de estar erguido.</p>"
+  },
+  "YhnzFJpIxcYb3Va3": {
+   "name": "Pegada de Pele de Tubarão",
+   "description": "<p>Você serviu no navio da pirata nefilim Ila \"Sharkskin\" Clare, o Scorched Shark, e adotou a prática de enfeitar roupas e armaduras com pele de tubarão. Enquanto estiver vestindo suas roupas, você ganha um bônus de item de +1 em jogadas de ataque desarmado, testes de Acrobatismo e salvamentos de Reflexos e CDs para Escapar, [[/act grab-an-edge]] ou evitar cair @UUID[Compendium.pf2e.conditionitems.Item.Prone]. Além disso, quando você [[/act grapple]] uma criatura com sucesso, você causa a ela dano cortante igual aos dados de dano do seu punho enquanto esfola a pele dela.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Pirata"
+    }
+   ]
+  },
+  "y8VecqdECqyH1h6o": {
+   "name": "Pele Mágica",
+   "description": "<p>Você pode defender seu companheiro em combate. Você recebe a magia de guardião @UUID[Compendium.pf2e.spells-srd.Item.Magic Hide]{Pele Mágica}. Aumente em 1 o número de Pontos de Foco da sua reserva de foco.</p>",
+   "prerequisites": [
+    {
+     "value": "um companheiro animal"
+    },
+    {
+     "value": "magias de guardião"
+    }
+   ]
+  },
+  "MpnYABI76mi1DlmQ": {
+   "name": "Pense Duas Vezes",
+   "description": "<p><strong>Acionamento</strong> Uma criatura que está assustada tem você como alvo de um ataque.</p><hr /><p>Você faz uma ameaça repentina a uma criatura prestes a atacá-lo, fazendo-a vacilar e desviando sua mira. Você recebe +4 de bônus de circunstância na CA contra o ataque que acionou a reação. Esta reação não pode ser acionada pela mesma criatura novamente por 1 dia.</p><hr /><p><strong>Especial</strong> Se você tiver @UUID[Compendium.pf2e.feats-srd.Item.Intimidating Glare], quando usar este talento, você pode fazer com que ele perca o traço auditivo e ganhe o traço visual.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em Intimidação"
+    }
+   ]
+  },
+  "6GO3dtFJnsNnSwWz": {
+   "name": "Pesquisador médico",
+   "description": "<p>Kassi ensinou a você não apenas a aplicar medicamentos com suas habilidades médicas, mas também a prepará-los. Quando você @UUID[Compendium.pf2e.actionspf2e.Item.Craft]{Manufatura} kits de curandeiro, vacinas, supressores de vício, antídotos, antipragas, elixires da vida ou outros itens médicos ou de cura não mágicos, você pode usar Medicina em vez de Manufatura.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Medicina"
+    }
+   ]
+  },
+  "hYu6XxARNJYdf8Qe": {
+   "name": "Ponta do Bisturi",
+   "description": "<p>Seus estratagemas se beneficiam de seu conhecimento preciso de anatomia. Quando você acerta criticamente com um ataque no qual substituiu sua jogada de ataque devido a @UUID[Compendium.pf2e.actionspf2e.Item.Devise a Stratagem]{Conceber um Estratagema}, se seu ataque causou dano perfurante ou cortante, você também causa @Damage[1d6[bleed]] ao seu alvo.</p>",
+   "prerequisites": [
+    {
+     "value": "metodologia medicina forense"
+    }
+   ]
+  },
+  "7FRYyKXDKjGoANYj": {
+   "name": "Postura Cambaleante",
+   "description": "<p>Você entra em uma postura aparentemente desfocada que imita os movimentos dos embriagados: balançando, oscilando, deixando falsas aberturas e distraindo seus inimigos de seus verdadeiros movimentos.</p>\n<p>Enquanto estiver nesta postura, você ganha um bônus de circunstância de +1 em testes de Dissimulação para @UUID[Compendium.pf2e.actionspf2e.Item.Feint]{Fintar}. Os únicos Golpes que você pode fazer são ataques desarmados de golpe cambaleante. Eles causam 1d8 de dano contundente; pertencem ao grupo pugilato; e têm os traços ágil, apunhaladora, acuidade, não-letal e desarmado.</p>\n<p>Se um inimigo acertar você com um Golpe corpo a corpo enquanto você estiver nesta postura, ele fica @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard] contra o próximo Golpe de golpe cambaleante que você fizer contra ele antes do fim do seu próximo turno.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Dissimulação"
+    }
+   ],
+   "selfEffect": "Stance: Postura Cambaleante"
+  },
+  "Jwq5o13uZF3ooln1": {
+   "name": "Postura da Água-viva",
+   "description": "<p><strong>Requerimentos</strong> Você está sem armadura.</p>\n<hr />\n<p>Você relaxa a postura e solta as articulações, permitindo-se mover com fluidez incrível. Você pode fazer ataques de chicotada urticante que causam 1d6 de dano cortante. Esses ataques pertencem ao grupo pugilato e têm os traços acuidade, não-letal, alcance e desarmado.</p>\n<p>Enquanto estiver na Postura da Água-viva, você recebe +2 de bônus de circunstância em salvamentos de Reflexos e em testes para @UUID[Compendium.pf2e.actionspf2e.Item.Escape]{Escapar} e @UUID[Compendium.pf2e.actionspf2e.Item.Squeeze]{Espremer}.</p>",
+   "selfEffect": "Postura: Postura da Água-viva"
+  },
+  "tan8sBy1tjCggnSu": {
+   "name": "Postura da Áspide",
+   "description": "<p>Você adota uma postura fluida e sinuosa, balançando o corpo, torcendo os braços e remexendo as pernas de um modo que parece quase deslizar sobre o chão. Enquanto estiver nesta postura, seus Golpes desarmados causam dano perfurante, e você ganha resistência a veneno igual à metade do seu nível. Quando você escolhe a mesma criatura como alvo de dois Golpes da Rajada de Golpes, se pelo menos um for um acerto crítico, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.Sickened]{Enjoado 1}.</p>"
+  },
+  "6cQSPqXoAO6oJl0i": {
+   "name": "Postura das Estrelas Cadentes",
+   "description": "<p>Você entra em uma postura que permite arremessar shuriken com velocidade de relâmpago.</p>\n<p>Enquanto estiver nesta postura, você pode usar seus talentos de monge ou habilidades de monge que normalmente exigem ataques desarmados com shuriken em vez disso.</p>",
+   "prerequisites": [
+    {
+     "value": "Arsenal Monástico"
+    }
+   ],
+   "selfEffect": "Stance: Postura das Estrelas Cadentes"
+  },
+  "YG2RxXE9SMfwo6wP": {
+   "name": "Postura do Arqueiro Monástico",
+   "description": "<p><strong>Requerimentos</strong> Você está sem armadura e empunhando um arco longo, um arco curto ou um arco com o traço monge.</p>\n<hr />\n<p>Você entra em uma postura especializada para uma arte marcial única, centrada no uso de um arco. Enquanto estiver nesta postura, os únicos Golpes que você pode fazer são aqueles que usam arcos longos, arcos curtos ou arcos com o traço monge.</p>\n<p>Você pode usar @UUID[Compendium.pf2e.actionspf2e.Item.Flurry of Blows]{Rajada de Golpes} com esses arcos. Você pode usar seus outros talentos de monge ou habilidades de monge que normalmente exigem ataques desarmados com esses arcos ao atacar dentro da metade do primeiro incremento de distância (normalmente 50 pés para um arco longo e 30 pés para um arco curto), desde que o talento ou a habilidade não exija um Golpe único e específico.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Stance: Monastic Archer Stance]</p>\n<hr />\n<p><strong>Especial</strong> Quando você escolhe este talento, você se torna treinado no arco longo, no arco curto e em quaisquer arcos simples e marciais com o traço monge. Se você ganhar a característica de classe golpes de especialista, sua graduação de proficiência nessas armas aumenta para especialista e, se você ganhar a característica de classe golpes de mestre, sua graduação de proficiência nessas armas aumenta para mestre.</p>",
+   "selfEffect": "Postura: Postura do Arqueiro Monàstico"
+  },
+  "DqD7htz8Sd1dh3BT": {
+   "name": "Postura do Gorila",
+   "description": "<p>Você se abaixa até o chão e assume uma postura imponente, andando sobre os nós dos dedos.</p>\n<p>Enquanto estiver nesta postura, os únicos Golpes que você pode fazer são ataques desarmados de pancada de gorila. Eles causam 1d8 de dano contundente; pertencem ao grupo pugilato; e têm os traços oscilante, enérgica, agarrar, não-letal e desarmado.</p>\n<p>Enquanto estiver na Postura do Gorila, você ganha um bônus de circunstância de +2 em testes de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.Climb]{Escalar} e, se você obtiver um sucesso em um teste de Atletismo para Escalar, obtém um sucesso crítico em vez disso.</p>",
+   "selfEffect": "Postura: Postura do Gorila"
+  },
+  "C3MgEkPNaIhTddbr": {
+   "name": "Postura do Pavão",
+   "description": "<p><strong>Requerimentos</strong> Você está empunhando em uma mão uma espada que tem o traço monge.</p>\n<hr />\n<p>Você assume uma postura alta e orgulhosa, permanecendo móvel, com toda a graça e a compostura de um pavão.</p>\n<p>Enquanto estiver nesta postura, os únicos Golpes que você pode fazer são Golpes corpo a corpo com a espada exigida. Uma vez por rodada, depois de acertar com um Golpe de espada de monge, você pode Dar um Passo como uma ação livre como sua próxima ação.</p>",
+   "prerequisites": [
+    {
+     "value": "Arsenal Monástico"
+    }
+   ],
+   "selfEffect": "Postura: Postura do Pavão"
+  },
+  "Ziky4XVV7syXVbUg": {
+   "name": "Postura do Soco de Pólvora",
+   "description": "<p><strong>Acesso</strong> Você é de Alkenstar ou dos Ermos de Mana.</p>\n<hr />\n<p>Você impregna suas faixas de mão com pólvora negra. Em seu primeiro Golpe corpo a corpo a cada rodada com um ataque desarmado, @UUID[Compendium.pf2e.equipment-srd.Item.Knuckle Duster] ou @UUID[Compendium.pf2e.equipment-srd.Item.Black Powder Knuckle Dusters], você causa 1 de dano de fogo adicional. Se você obtiver um sucesso crítico em uma tentativa de @UUID[Compendium.pf2e.actionspf2e.Item.Shove] enquanto estiver nesta postura, o alvo é empurrado 5 pés adicionais.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Artista Marcial"
+    }
+   ],
+   "selfEffect": "Postura: Postura do Soco de Pólvora"
+  },
+  "knZUN4sYExIyRC4F": {
+   "name": "Postura Ondulacao Refletiva",
+   "description": "<p><strong>Requerimentos</strong> Você está sem armadura.</p><hr /><p>Você entra em uma postura de graça fluida enquanto pequenas quantidades de água fluem com seus movimentos e ataques. Você pode fazer ataques de onda fluida que causam 1d6 de dano contundente. Eles pertencem ao grupo pugilato e têm os traços ágil, desarmar, acuidade, não-letal, derrubar, desarmado e água. Enquanto estiver na Postura Ondulacao Refletiva, você ganha um bônus de circunstância de +1 em testes de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.Disarm]{Desarmar}, @UUID[Compendium.pf2e.actionspf2e.Item.Swim]{Nadar} ou @UUID[Compendium.pf2e.actionspf2e.Item.Trip]{Derrubar}, e ganha um bônus de circunstância de +2 em sua CD de Reflexos para evitar ser Desarmado e Derrubado.</p><hr /><p><strong>Especial</strong> Este talento ganha o traço divino ou ocultista, à sua escolha, correspondendo à tradição de suas magias de qi, se possível.</p>",
+   "selfEffect": "Postura: Postura Ondulacao Refletiva"
+  },
+  "X5gNhaYNx1xu6NoH": {
+   "name": "Precisão Finalizadora",
+   "description": "<p>Você aprendeu a desferir golpes ousados quando tem @UUID[Compendium.pf2e.feat-effects.Item.Effect: Panache]{Bravata}.</p>\n<p>Você ganha a característica de classe @UUID[Compendium.pf2e.classfeatures.Item.Precise Strike], mas causa 1 de dano adicional em um acerto e 1d6 de dano em uma finalização. Esse dano não aumenta conforme você ganha níveis. Além disso, você ganha a ação @UUID[Compendium.pf2e.actionspf2e.Item.Basic Finisher].</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Espadachim"
+    }
+   ]
+  },
+  "B9cQLRHtXoLlF0iR": {
+   "name": "Prestidigitação Ocultadora",
+   "description": "<p>Em vez de esconder um objeto em um lugar onde os inspetores não vão procurar, você é habilidoso em manter o objeto em movimento para que ele nunca esteja onde eles olham.</p>\n<p>Quando você @UUID[Compendium.pf2e.actionspf2e.Item.Conceal an Object]{Oculta um Objeto} de Volume leve ou menos, você pode usar Ladroagem em vez de Furtividade para seus testes e para a CD do teste de Percepção de quem está procurando ativamente. Você rola o teste apenas uma vez, mas deve continuar usando ações para Ocultar um Objeto durante todo o processo.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Ladroagem"
+    }
+   ]
+  },
+  "pVDgiaqu1RbCOhuv": {
+   "name": "Prever Perigo",
+   "description": "<p><strong>Acionamento</strong> Uma criatura escolhe você como alvo de um ataque e você pode ver o atacante.</p><hr /><p>Você percebe todas as maneiras possíveis pelas quais o ataque do seu inimigo poderia acertar e tenta evitá-las todas.</p>\n<p>A jogada de ataque que ativou o acionamento tem como alvo sua CD de Percepção em vez de sua CA. Embora isso permita que você evite sofrer penalidades na CA, não remove nenhuma condição ou outros efeitos que causem tais penalidades.</p>\n<p>Por exemplo, um inimigo com ataque furtivo ainda causaria dano extra a você por estar @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard], mesmo que você não sofresse a penalidade de circunstância de –2 ao se defender contra o ataque.</p>"
+  },
+  "Wukrctjz2e8W4bbS": {
+   "name": "Prontidão Perfeita",
+   "description": "<p>Você se prepara para disparar com uma velocidade instintiva e uma memória muscular que vão além de seus pensamentos conscientes. Você está permanentemente @UUID[Compendium.pf2e.conditionitems.Item.Quickened]{Acelerado}. Você só pode usar sua ação extra para Dar um Passo ou Interagir para recarregar.</p>"
+  },
+  "mjdLmXLCNaRgMLVw": {
+   "name": "Proteções do mímico",
+   "description": "<p>Ao adotar reflexos ressonantes, você aprendeu a copiar também as habilidades de outras criaturas. Quando você usa @UUID[Compendium.pf2e.actionspf2e.Item.Hunt Prey]{Caçar Presa} em um inimigo a até 100 pés, você recebe resistência 10 a todos os tipos de dano a que esse alvo tenha resistência ou imunidade, enquanto o inimigo permanecer a até 100 pés.</p>"
+  },
+  "jaAnxfXVmUQy0IKU": {
+   "name": "Punho de Uma Polegada",
+   "description": "<p>Você coloca toda a sua força em um único golpe poderoso e cuidadosamente controlado. Faça um Golpe desarmado. Se você gastar duas ações e esse Golpe acertar, você causa um dado extra de dano de arma. Você pode, em vez disso, gastar 3 ações para realizar um ataque ainda mais poderoso, causando um segundo dado adicional de dano de arma ao acertar.</p>\n<p>Se você for pelo menos 10º nível, o número de dados adicionais que você soma com este talento dobra, para um total de 2 dados adicionais se você gastar 2 ações ou 4 dados adicionais se gastar 3 ações.</p>\n<p>Se você for pelo menos 18º nível, o número de dados adicionais que você soma com este talento triplica, para um total de 3 dados adicionais se você gastar 2 ações ou 6 dados adicionais se gastar 3 ações.</p>",
+   "prerequisites": [
+    {
+     "value": "Golpes de especialista"
+    }
+   ]
+  },
+  "qFR5OddDBmhZe6nl": {
+   "name": "Purificação Química",
+   "description": "<p><strong>Frequência</strong> uma vez por rodada</p>\n<p><strong>Acionamento</strong> Você usa Alquimia Rápida para manufaturar um fogo alquímico ou uma carga fantasma, e o nível dessa bomba é pelo menos 2 níveis inferior ao seu nível de alquimia avançada.</p>\n<hr />\n<p>Você desenvolveu um método para purificar e consagrar quimicamente suas bombas na hora. Você inclui essa mistura aditiva ao manufaturar seu fogo alquímico ou carga fantasma. A bomba criada causa @Damage[1d4[persistent,vitality]] de dano, além de qualquer dano que normalmente causaria. Como de costume para dano de vitalidade, esse dano prejudica apenas mortos-vivos e criaturas com cura do vazio.</p>"
+  },
+  "MZgE2yonw4HUAyMk": {
+   "name": "Quanto Maior a Queda (Hellknight)",
+   "description": "<p>Dragões, gigantes, bestas... não importa quão grandes sejam, você estará de pé sobre eles quando forem abatidos. Escolha uma criatura Enorme ou maior que você possa ver. Você ganha um bônus de circunstância de +1 na sua CA e nos salvamentos contra essa criatura por 1 rodada.</p>"
+  },
+  "pBlmJIHlSyt4zpHv": {
+   "name": "Queda de Bala de Canhão",
+   "description": "<p>Você aprendeu a fazer uma descida rápida com uma parada repentina, diretamente sobre um inimigo. Você cai intencionalmente sobre um inimigo a até 10 pés de você na horizontal e pode mirá-lo com precisão a partir de uma altura de até 5 pés vezes o seu nível. Você sofre dano normalmente; o inimigo deve fazer um salvamento de @Check[reflex|against:class] contra a sua CD de classe com os seguintes resultados, em vez das regras normais para cair sobre uma criatura. Se uma habilidade reduzir o dano que você sofre ao cair, o dano do inimigo se baseia no dano que você teria sofrido antes dessa redução. Além disso, se você tiver um meio de controlar sua descida, como segurar uma corda ou deslizar por uma parede adjacente, você não cai @UUID[Compendium.pf2e.conditionitems.Item.Prone]{Prostrado} mesmo que sofra dano da queda.</p><hr /><p><strong>Sucesso Crítico</strong> O inimigo não sofre dano.</p>\n<p><strong>Sucesso</strong> O inimigo sofre dano contundente igual a um quarto do dano de queda que você sofreu.</p>\n<p><strong>Falha</strong> A criatura sofre dano contundente igual à metade do dano de queda que você sofreu e é derrubada prostrada.</p>\n<p><strong>Falha Crítica</strong> A criatura sofre a mesma quantidade de dano contundente que você sofreu com a queda, é derrubada prostrada e fica @UUID[Compendium.pf2e.conditionitems.Item.Stunned]{Atordoada 1}.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Acrobatismo ou Atletismo"
+    }
+   ]
+  },
+  "OEwNLolzBarx8icm": {
+   "name": "Queda Mortal Explosiva",
+   "description": "<p><strong>Requerimentos</strong> Você está na @UUID[Compendium.pf2e.feats-srd.Item.Rain of Embers Stance] e tem um alvo @UUID[Compendium.pf2e.conditionitems.Item.Grabbed] ou @UUID[Compendium.pf2e.conditionitems.Item.Restrained].</p>\n<hr />\n<p>Você ergue seu inimigo no ar antes de derrubá-lo com uma detonação flamejante. Role um @Check[athletics|defense:fortitude] contra a CD de Fortitude do seu alvo. Você sofre uma penalidade de circunstância de -1 em seu teste se o alvo for um tamanho maior que você e uma penalidade de circunstância de -3 se for maior que isso. Você ganha um bônus de circunstância de +1 em seu teste se o alvo for um tamanho menor que você e um bônus de circunstância de +3 se for menor que isso.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> O alvo sofre @Damage[12d6[fire]] de dano e cai @UUID[Compendium.pf2e.conditionitems.Item.Prone] em um quadrado adjacente desocupado à sua escolha. O alvo não está mais agarrado. O alvo e qualquer criatura adjacente a ele também sofrem @Damage[1d6[persistent,fire]] de dano.</p>\n<p><strong>Sucesso</strong> Como no sucesso crítico, mas o alvo sofre @Damage[6d6[fire]] de dano em vez de 12d6, e as criaturas não sofrem dano de fogo persistente.</p>\n<p><strong>Falha</strong> O alvo não está mais agarrado.</p>\n<p><strong>Falha Crítica</strong> Como na falha, mas você cai prostrado.</p>",
+   "prerequisites": [
+    {
+     "value": "Investida de Garra Flamejante"
+    }
+   ]
+  },
+  "pm9PS32YNLJ2wp4o": {
+   "name": "Raciocinar Rapidamente",
+   "description": "<p>Sua mente processa pistas a uma velocidade inacreditável. Você usa instantaneamente até cinco ações @UUID[Compendium.pf2e.actionspf2e.Item.Recall Knowledge]. Se você tiver quaisquer habilidades especiais ou ações livres que normalmente seriam acionadas quando você Recorda Conhecimento, não pode usá-las para essas ações.</p>"
+  },
+  "FbGPETHJR9VKxf9i": {
+   "name": "Radiestesia Popular",
+   "description": "<p>Você consegue encontrar o que procura usando uma vara de radiestesia ou um pêndulo. Se você @UUID[Compendium.pf2e.actionspf2e.Item.Search]{Procurar} enquanto empunha uma vara de radiestesia ou um pêndulo, além dos testes normais de Procurar, o Mestre rola um teste secreto de Sobrevivência para você detectar a maior fonte de água, óleo ou outro fluido natural não corporal na área. Mesmo que o líquido esteja @UUID[Compendium.pf2e.conditionitems.Item.Concealed]{Ocultado} de você, por exemplo, se vier de uma nascente subterrânea ou for canalizado por uma parede, essa técnica indica a direção certa. O Mestre determina a CD, que geralmente é a CD simples de treinado com um ajuste difícil ou muito difícil se a fonte de água for pequena.</p>\n<p>Se você for especialista em Sobrevivência, o Mestre também faz um teste de Sobrevivência para você detectar depósitos consideráveis de metal, minerais e sepulturas próximas. A CD geralmente é a CD simples de especialista, com ajustes de CD para depósitos menores.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Sobrevivência"
+    }
+   ]
+  },
+  "84ML8enTqOOdXA8O": {
+   "name": "Rajada Precisa",
+   "description": "<p><strong>Requerimentos</strong> Você está empunhando duas armas corpo a corpo, cada uma em uma mão diferente.</p>\n<hr />\n<p>Você refina a precisão da sua incrível tempestade de golpes.</p>\n<p>Quando você realiza uma @UUID[Compendium.pf2e.feats-srd.Item.Impossible Flurry]{Rajada Impossível}, seu primeiro ataque com cada arma sofre, em vez disso, a penalidade por ataques múltiplos como se você já tivesse feito um ataque neste turno. Todos os ataques seguintes sofrem a penalidade máxima por ataques múltiplos, como se você já tivesse feito dois ou mais ataques neste turno.</p>",
+   "prerequisites": [
+    {
+     "value": "Rajada Impossível"
+    }
+   ]
+  },
+  "wPHZhgKzNw4VcCFt": {
+   "name": "Rastejo Veloz",
+   "description": "<p>Você consegue deslizar rapidamente pelo chão. Você pode @UUID[Compendium.pf2e.actionspf2e.Item.Crawl]{Rastejar} até metade do seu Deslocamento.</p>",
+   "prerequisites": [
+    {
+     "value": "Destreza +3"
+    },
+    {
+     "value": "Veloz"
+    }
+   ]
+  },
+  "BtZJJClWCpc31Ven": {
+   "name": "Rechaçar os Mortos!",
+   "description": "<p>Você clama ao seu aliado e fortalece sua determinação e suas habilidades para se defender dos truques horríveis que os mortos-vivos empregam. O aliado ganha um bônus de circunstância de +2 em salvamentos contra efeitos originados de mortos-vivos. Ele também ganha resistência a dano de Golpes feitos por criaturas mortas-vivas igual à metade do seu modificador de Carisma.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Effect: Push Back the Dead!]</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Marechal"
+    }
+   ]
+  },
+  "Ig431EeRy3FKMmMq": {
+   "name": "Recordação Acurada",
+   "description": "<p>Você consegue recordar todo tipo de informação. Você ganha a característica de classe @UUID[Compendium.pf2e.classfeatures.Item.Keen Recollection].</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Investigador"
+    }
+   ]
+  },
+  "S4emcZI9KsvCjSvF": {
+   "name": "Recuperação Cômica",
+   "description": "<p><strong>Acionamento</strong> Você tem uma falha crítica em um teste de perícia que o faria cair @UUID[Compendium.pf2e.conditionitems.Item.Prone]{Prostrado}, ou um inimigo obtém sucesso em um teste de perícia que o faria cair prostrado.</p><hr /><p>Quando você está prestes a cair, você roda os braços de forma cômica para tentar manter o equilíbrio. Faça um teste de @Check[performance] contra a mesma CD do teste de perícia que acionou a reação em que você teve falha crítica, ou contra a CD de perícia do inimigo para a perícia que ele usou para derrubá-lo.</p><hr /><p><strong>Sucesso Crítico</strong> Você não cai prostrado. Uma criatura à sua escolha adjacente a você acha sua atuação tão engraçada que não pode usar reações por 1 rodada; este é um efeito mental e de emoção.</p>\n<p><strong>Sucesso</strong> Você não cai prostrado.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Atuação"
+    }
+   ]
+  },
+  "gydOsP9VsdRw3Wg1": {
+   "name": "Rede Subterrânea",
+   "description": "<p>Você está conectado a grupos que sabem o que acontece nas ruas e pode obter informações deles rapidamente. Quando você usa Sociedade para @UUID[Compendium.pf2e.actionspf2e.Item.Gather Information]{Obter Informação} em uma área onde tem uma rede (tipicamente um povoado onde passou pelo menos uma semana ou gastou um dia de recesso para construir uma rede mais rápido), você pode contatar um membro desses grupos para obter informações diretamente deles. Isso geralmente leva cerca de uma hora e não atrai tanta atenção quanto Obter Informação em público poderia atrair. O teste e as informações obtidas seguem, de resto, as regras normais de Obter Informação.</p>\n<p>Além disso, se você consultou com sucesso a rede subterrânea, recebe +1 de bônus de circunstância no próximo teste para @UUID[Compendium.pf2e.actionspf2e.Item.Recall Knowledge]{Recordar Conhecimento} que fizer sobre o assunto do qual estava Obtendo Informação, ou +2 de bônus de circunstância se estiver usando Saber do Submundo para o teste. O Mestre pode mudar a perícia de Saber relacionada à rede dependendo da sua localização ou das particularidades da rede que você está acessando.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em Sociedade"
+    },
+    {
+     "value": "Manha das Ruas"
+    }
+   ]
+  },
+  "XgMV11C8W72SX9Yg": {
+   "name": "Remendo Rápido",
+   "description": "<p>Você pode remendar o dano a um objeto com um conserto rápido. Você ganha o talento geral @UUID[Compendium.pf2e.feats-srd.Item.Improvised Repair]. Quando você usa Reparo Improvisado, pode tentar um teste de Manufatura com a mesma CD de Reparar. Se for bem-sucedido, pode usar o objeto como um objeto normal do seu tipo até que ele sofra dano, em vez de como um objeto precário do seu tipo.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Mecanico de Veiculos"
+    }
+   ]
+  },
+  "zxaE7C1NCGqZR8aU": {
+   "name": "Reparo Improvisado",
+   "description": "<p>Você conserta rapidamente sua inovação, ao custo de sua estabilidade. Você @UUID[Compendium.pf2e.actionspf2e.Item.Repair]{Repara} sua inovação quase imediatamente. Você não precisa colocar a inovação em uma superfície plana, mas precisa estar adjacente a ela (incluindo segurando-a ou vestindo-a), além de ter um kit de reparos, como de costume.</p>"
+  },
+  "iDimfGmQHacwxeh2": {
+   "name": "Resistência Aterradora",
+   "description": "<p>As magias daqueles que você @UUID[Compendium.pf2e.actionspf2e.Item.Demoralize]{Desmoralizou} são menos eficazes contra você. Se você obtiver sucesso ao Desmoralizar uma criatura, pelas próximas 24 horas você recebe +1 de bônus de circunstância em salvamentos contra as magias dessa criatura.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em Intimidação"
+    }
+   ]
+  },
+  "RYUb5oxd46Yvdypz": {
+   "name": "Resistência da Árvore Enraizada",
+   "description": "<p>Assim como o Vale de Aroden mantém luz e vida apesar do entorno inóspito, você pode se sustentar independentemente do seu ambiente. Você não precisa comer, beber nem respirar.</p>\n<p>Além disso, você pode conjurar a magia de qi @UUID[Compendium.pf2e.spells-srd.Item.Harmonize Self] quase sem esforço. Você pode conjurá-la como uma ação livre que é acionada no início do seu turno.</p>",
+   "prerequisites": [
+    {
+     "value": "Integridade do Corpo"
+    }
+   ]
+  },
+  "Kz4E8heU12IGcYoi": {
+   "name": "Resistência justa",
+   "description": "<p>Você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.Resist Energy] como uma magia inata divina duas vezes por dia, exceto que só pode ter a si mesmo como alvo. Se você conceder a si mesmo resistência a dano de fogo, a resistência é igual ao valor normal da magia ou ao seu nível, o que for maior.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Effect: Righteous Resistance]</p>",
+   "prerequisites": [
+    {
+     "value": "Ordem da Pira"
+    }
+   ]
+  },
+  "jZy91ekcS9ZqmdEH": {
+   "name": "Retaliação do Cavaleiro",
+   "description": "<p><strong>Acionamento</strong> Uma criatura morta-viva ao seu alcance tem uma falha crítica em um Golpe contra você.</p>\n<hr />\n<p>Você desvia o golpe do inimigo e gira, desequilibrando seu oponente. Você tenta @UUID[Compendium.pf2e.actionspf2e.Item.Disarm]{Desarmar}, @UUID[Compendium.pf2e.actionspf2e.Item.Shove]{Empurrar} ou @UUID[Compendium.pf2e.actionspf2e.Item.Trip]{Derrubar} a criatura que acionou a reação.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Atletismo"
+    }
+   ]
+  },
+  "mDczSj3GolIbkhGJ": {
+   "name": "Retorno Instantâneo",
+   "description": "<p><strong>Acionamento</strong> Um inimigo erra você com um ataque à distância usando um tipo de munição apropriado à sua arma (uma bala, se você estiver empunhando uma arma de fogo).</p>\n<p><strong>Requerimentos</strong> Você está empunhando uma arma de fogo ou besta descarregada.</p><hr /><p>Com um único gesto fluido, você apanha um projétil no ar, o carrega em sua arma e o dispara de volta contra o atacante. Interaja para carregar o projétil em sua arma e, em seguida, faça um Golpe com a arma exigida contra o oponente que ativou o acionamento. Como você está usando a munição do inimigo, esse Golpe aplica quaisquer efeitos especiais que essa munição teria (por exemplo, se fosse @UUID[Compendium.pf2e.equipment-srd.Item.Explosive Ammunition], ela explodiria em uma explosão de fogo se seu Golpe acertar).</p>"
+  },
+  "D71A2ZQfz9MVndqI": {
+   "name": "Riposta Afortunada",
+   "description": "<p>Você aproveita as aberturas do seu inimigo com probabilidades sobrenaturais.</p>\n<p>Quando você faz uma @UUID[Compendium.pf2e.classfeatures.Item.Opportune Riposte]{Riposta Oportuna}, role duas vezes a jogada de ataque e fique com o melhor resultado.</p>"
+  },
+  "lZ0swL9EEUgbAuaZ": {
+   "name": "Riposta do Espadachim",
+   "description": "<p>Você aprendeu a ripostar contra ataques mal concebidos. Você ganha a reação @UUID[Compendium.pf2e.actionspf2e.Item.Opportune Riposte].</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Espadachim"
+    }
+   ]
+  },
+  "Yec6UwJf5FLvAbZ4": {
+   "name": "Riposta Refletora",
+   "description": "<p><strong>Acionamento</strong> Um oponente conjura uma magia e você obtém um sucesso crítico em um salvamento contra ela.</p>\n<p><strong>Requerimentos</strong> Você está com um escudo erguido ou está se beneficiando de Aparada de duelo ou Aparada Dupla.</p>\n<hr />\n<p>Você tenta anular a magia que ativou o acionamento usando poderosas técnicas mágicas observadas nas Montanhas Kortos. Use seu modificador de jogada de ataque com seu escudo ou arma de aparar para seu teste de neutralização. Se você anular a magia, ela é refletida sobre o conjurador. Se a magia tinha criaturas individuais como alvo, ela passa a ter apenas o conjurador como alvo. Se a magia tinha como alvo uma área centrada em um ponto, a nova área é centrada no conjurador. Se a magia era um cone ou uma linha, o cone ou a linha emana de você em direção ao conjurador. Se a magia tem uma CD de salvamento, ela usa sua CD de classe e, se exige uma jogada de ataque de magia, use o mesmo modificador de jogada de ataque do teste de neutralização.</p>",
+   "prerequisites": [
+    {
+     "value": "Riposta de Duelo, Escudo Espelhado ou Riposta dupla"
+    }
+   ]
+  },
+  "uotQ9yqetPoAWrfW": {
+   "name": "Riposta Reflexiva",
+   "description": "<p>Você consegue fazer uma riposta quase sem pensar. No início de cada um dos seus turnos, quando você recupera suas ações, você recebe uma reação adicional que só pode ser usada para realizar uma @UUID[Compendium.pf2e.actionspf2e.Item.Opportune Riposte]{Riposta Oportuna}.</p>",
+   "prerequisites": [
+    {
+     "value": "Riposta Oportuna"
+    }
+   ]
+  },
+  "nBWoZ311FXFJC8Zl": {
+   "name": "Rolamento Esquivo",
+   "description": "<p><strong>Acionamento</strong> Você sofre dano de um efeito de área que permite um salvamento de Reflexos.</p>\n<hr />\n<p>Você esquiva de um golpe no último momento possível.</p>\n<p>Você Dá um Passo e ganha resistência a todo dano igual ao seu nível contra o efeito que ativou o acionamento. Se seu Passo o tirar da área do efeito, essa resistência é, em vez disso, igual ao seu nível mais seu modificador de Destreza.</p>",
+   "prerequisites": [
+    {
+     "value": "mestre em Acrobatismo"
+    }
+   ]
+  },
+  "qVK2GCvkN0iEiQpi": {
+   "name": "Rumo à Tempestade",
+   "description": "<p>Muitos piratas dos Shackles usam o Olho de Abendego com grande efeito, mas nenhum tem mais familiaridade com a tempestade do que o Mestre das Ventanias, governante de Drenchport e cinco vezes vencedor da Regata dos Capitães Livres. Você aprendeu as técnicas da tripulação dele para lutar em condições climáticas severas. Você reduz em 2 as penalidades de circunstância em ataques com armas à distância devido a vento ou precipitação. Você também pode usar armas nas quais seja mestre com uma penalidade de circunstância de –4 (–2 se for lendário), mesmo que vento ou precipitação normalmente o impedissem, como os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.Wall of Wind].</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Pirata"
+    }
+   ]
+  },
+  "lIrPwGpJk9TldZ4c": {
+   "name": "Salto entre Armadilhas",
+   "description": "<p>Você pode mover magicamente suas arapucas de lugar. Você recebe a magia de guardião @UUID[Compendium.pf2e.spells-srd.Item.Snare Hopping]{Salto entre Armadilhas}. Aumente em 1 o número de Pontos de Foco da sua reserva de foco.</p>",
+   "prerequisites": [
+    {
+     "value": "Manufatura de Arapuca"
+    },
+    {
+     "value": "magias de guardião"
+    }
+   ]
+  },
+  "Ea6Z5cxeBCCtPD5R": {
+   "name": "Sarça do Patrulheiro",
+   "description": "<p>Você pode fazer plantas crescerem e prenderem seus inimigos com espinhos. Você recebe a magia de guardião @UUID[Compendium.pf2e.spells-srd.Item.Ranger's Bramble]{Sarça do Patrulheiro}. Aumente em 1 o número de Pontos de Foco da sua reserva de foco.</p>",
+   "prerequisites": [
+    {
+     "value": "magias de guardião"
+    }
+   ]
+  },
+  "54yrFg10r680EVvJ": {
+   "name": "Segredos do Bestiário",
+   "description": "<p>A Ordem do Pique mantém registros extensos sobre todos os monstros encontrados por seus membros, desde habitat e rastros até habilidades e fraquezas. Quando você é bem-sucedido em um teste de Sobrevivência para [[/act track]] um monstro, você também aprende automaticamente uma das seguintes informações sobre ele, como se tivesse sido bem-sucedido em um teste de @UUID[Compendium.pf2e.actionspf2e.Item.Recall Knowledge]: sua maior fraqueza, sua maior resistência, quaisquer imunidades ou seu pior salvamento. Você escolhe qual informação aprende, mas pode escolher uma informação diferente se sua primeira escolha não for aplicável (como se ele não tiver fraquezas ou resistências). Além disso, quando você rola iniciativa para um encontro que inclua o monstro que você está Rastreando, ele fica @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard] contra você até o fim do seu primeiro turno.</p>"
+  },
+  "hE6fchGuHuPIeKlO": {
+   "name": "Sombra Fugidia",
+   "description": "<p>Você consegue desaparecer rapidamente e, depois, se mover furtivamente. Você @UUID[Compendium.pf2e.actionspf2e.Item.Hide] e, em seguida, @UUID[Compendium.pf2e.actionspf2e.Item.Sneak] duas vezes.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Batedor"
+    }
+   ]
+  },
+  "dmXd68ilbuGR6eUP": {
+   "name": "Sorte do Arqueólogo",
+   "description": "<p><strong>Frequência</strong> uma vez por hora</p>\n<p><strong>Acionamento</strong> Você falha em um teste contra uma armadilha, como um teste de Ladroagem para @UUID[Compendium.pf2e.actionspf2e.Item.Disable a Device]{Desabilitar} a armadilha ou um salvamento de Reflexos para evitar seus efeitos.</p>\n<hr />\n<p>Você é mais do que habilidoso; seu impulso de descobrir os segredos do passado se manifesta como uma estranha espécie de sorte. Role novamente o teste que falhou e use o novo resultado.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Arqueólogo"
+    }
+   ],
+   "rules": {
+    "0": {
+     "text": "<em>Uma vez por hora</em>: role novamente o teste fracassado e use o novo resultado."
+    }
+   }
+  },
+  "uAdnQZSkUuxcpEwz": {
+   "name": "Sorte Incrível (Esgrimista)",
+   "description": "<p>Você sempre parece se recuperar do pior. Quando você usa @UUID[Compendium.pf2e.feats-srd.Item.Charmed Life]{Vida Afortunada}, role o salvamento duas vezes (incluindo o bônus de circunstância de +2 de Vida Afortunada) e use o melhor resultado.</p>",
+   "prerequisites": [
+    {
+     "value": "Vida Afortunada"
+    }
+   ]
+  },
+  "d7DQhCJKYcLxpHen": {
+   "name": "Tiro Concentrado",
+   "description": "<p><strong>Requerimentos</strong> Você está na @UUID[Compendium.pf2e.feats-srd.Item.Monastic Archer Stance].</p>\n<hr />\n<p>Você alcança um estado de calma perfeita antes de desencadear seu ataque, abrindo sua mente aos mínimos movimentos do mundo ao seu redor para aumentar sua precisão.</p>\n<p>Faça um Golpe com arma à distância contra um alvo dentro do primeiro incremento de distância de sua arma. Esse Golpe ignora a condição @UUID[Compendium.pf2e.conditionitems.Item.Concealed] do alvo e toda cobertura.</p>",
+   "prerequisites": [
+    {
+     "value": "Postura do Arqueiro Monàstico"
+    }
+   ]
+  },
+  "w4dijKncXx0ssBOQ": {
+   "name": "Todo Mundo é Suspeito",
+   "description": "<p>Você é tão desconfiado de todos que conhece que mantém anotações mentais sobre como derrotá-los todos: até mesmo seus próprios aliados.</p>\n<p>Depois de interagir com uma criatura por pelo menos 1 minuto, você automaticamente @UUID[Compendium.pf2e.actionspf2e.Item.Pursue a Lead]{Segue uma Pista} tendo essa criatura como assunto. Você pode ter qualquer número dessas pistas ao mesmo tempo e, quando você Segue uma Pista novamente, não abre mão de nenhum desses assuntos automáticos.</p>"
+  },
+  "FqrfyUtoBWJNnSi6": {
+   "name": "Tolerância à Dor",
+   "description": "<p><strong>Acesso</strong> Você é de Alkenstar ou das Mana Wastes.</p>\n<hr />\n<p>Você recebe resistência a dano mental igual à metade do seu nível e +1 de bônus de circunstância em salvamentos contra efeitos que o deixariam @UUID[Compendium.pf2e.conditionitems.Item.Clumsy]{Desajeitado}, @UUID[Compendium.pf2e.conditionitems.Item.Drained]{Drenado} ou @UUID[Compendium.pf2e.conditionitems.Item.Enfeebled]{Enfraquecido}.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em salvamentos de Fortitude"
+    }
+   ]
+  },
+  "81QUajz7ztbVayKK": {
+   "name": "Tombo Distrativo",
+   "description": "<p>Seus tropeços e desajeitamentos podem causar uma breve distração que deixa um inimigo despreparado para um ataque. Você Se Prostra e então faz um teste de @Check[deception|against:perception] contra a CD de Percepção de um alvo a até 30 pés que possa ver você.</p><hr /><p><strong>Sucesso Crítico</strong> O alvo fica completamente distraído com a sua queda. Ele fica @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard]{Desprevenido} contra ataques de criaturas que não sejam você até o início do seu próximo turno.</p>\n<p><strong>Sucesso</strong> A atenção do alvo é momentaneamente desviada para você. Ele fica desprevenido contra o próximo ataque que uma criatura que não seja você tentar contra ele antes do início do seu próximo turno.</p>\n<p><strong>Falha</strong> O alvo não é afetado.</p>\n<p><strong>Falha Crítica</strong> Seu tombo se transforma em uma queda de verdade. Você sofre @Damage[1d6[bludgeoning]] de dano contundente.</p>",
+   "prerequisites": [
+    {
+     "value": "especialista em Dissimulação"
+    }
+   ]
+  },
+  "W7IfFi6MkTDfO2hb": {
+   "name": "Torção de Desengajamento",
+   "description": "<p><strong>Acionamento</strong> Uma criatura impõe a você a condição @UUID[Compendium.pf2e.conditionitems.Item.Grabbed] ou @UUID[Compendium.pf2e.conditionitems.Item.Restrained].</p><hr /><p>Sua capacidade de torcer o corpo de seus oponentes em chaves e imobilizações dolorosas o torna particularmente hábil em escapar dessas situações. Tente um teste de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.Escape] da condição que ativou o acionamento. Você ganha um bônus de circunstância de +2 neste teste.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Lutador de Luta Livre"
+    }
+   ]
+  },
+  "ZpAwFvTPiGJNp0wI": {
+   "name": "Torrente Desimpedida",
+   "description": "<p>Você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.Unfettered Movement] uma vez por dia como uma magia inata divina, potencializada para um círculo abaixo da metade do seu nível, arredondada para cima.</p>"
+  },
+  "FdP21jbjHHGpHut1": {
+   "name": "Toxinas Tenazes",
+   "description": "<p>Suas vítimas tendem a expirar muito antes de seus venenos, já que estes foram especificamente formulados para durar mais. A duração máxima de qualquer veneno que você crie aumenta em uma quantidade igual ao intervalo do estágio 1 do veneno, até o máximo de o dobro da duração máxima do veneno.</p>"
+  },
+  "N7CM5CmHuZ1cylV9": {
+   "name": "Traçar o Futuro",
+   "description": "<p>Você passa 10 minutos em contemplação para prever de forma sobrenatural como os eventos se desenrolarão. Escolha um objetivo ou atividade específica em que você planeja se envolver dentro de 1 semana, ou um evento que você espera que possa acontecer dentro de 1 semana. Você analisa se é provável que isso aconteça, descobrindo se é altamente provável, um tanto provável, um tanto improvável ou altamente improvável. Você também ganha um conselho que sugere um curso de ação que você ou seus aliados poderiam tomar e que poderia tornar o evento escolhido mais ou menos provável, o que você preferir.</p>\n<p>O Mestre determina a probabilidade do evento e o conselho que você aprende.</p>"
+  },
+  "a5Rvd3AFoORbewH5": {
+   "name": "Trapaceiros Sempre Prosperam",
+   "description": "<p>Você não é nenhum campeão da justiça e está perfeitamente disposto a lutar sujo se isso ajudar você a sobreviver. Você pode tentar um teste para realizar um @UUID[Compendium.pf2e.feats-srd.Item.Dirty Trick] usando sua arma corpo a corpo, mesmo que não tenha uma mão livre. Se você tiver uma falha crítica em um teste para fazer um Truque Sujo usando uma arma, pode largar a arma para sofrer os efeitos de uma falha em vez de uma falha crítica.</p>",
+   "prerequisites": [
+    {
+     "value": "Truque Sujo"
+    }
+   ]
+  },
+  "0EY2WQC3Hb6Mitgz": {
+   "name": "Trava de Forma",
+   "description": "<p><strong>Requerimentos</strong> Você tem uma criatura @UUID[Compendium.pf2e.conditionitems.Item.Grabbed] ou @UUID[Compendium.pf2e.conditionitems.Item.Restrained].</p><hr /><p>Sua capacidade de manipular o corpo inteiro de seu inimigo é potente o bastante para que você possa rasgar e quebrar formas alternativas. Tente um teste de Atletismo para anular um efeito de polimorfia que esteja afetando a criatura que você agarrou ou restringiu. Se o alvo estiver, de algum modo, sob o efeito de vários efeitos de polimorfia, você pode escolher qual tentar anular; o Mestre escolhe aleatoriamente se os efeitos separados não forem óbvios. O alvo fica, então, temporariamente imune por 1 dia.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Lutador de Luta Livre"
+    }
+   ]
+  },
+  "gnH9SpdNQegDqIar": {
+   "name": "Tudo do Animal",
+   "description": "<p>Você sabe fazer o melhor e mais eficiente uso da carcaça de um animal caçado. Escolha uma carcaça Grande ou maior de um animal que tenha morrido no último dia. Enquanto usa Sobrevivência para [[/act subsist skill=survival]] perto da carcaça, você sempre recebe comida suficiente para si e para uma criatura Média adicional, consumindo a carne da carcaça para isso. Como você está aproveitando todo o animal, outros não podem usar a carne da carcaça para nenhum outro propósito, incluindo o uso próprio de Tudo do Animal.</p>",
+   "prerequisites": [
+    {
+     "value": "treinado em Sobrevivência"
+    }
+   ]
+  },
+  "Id6C7qTQ3EX4ui2o": {
+   "name": "Uma Bala e uma Salva de Canhões",
+   "description": "<p><span class=\"action-glyph\">1</span> ou <span class=\"action-glyph\">2</span></p>\n<p><strong>Requerimentos</strong> Você está empunhando uma arma de fogo ou besta e está adjacente a uma arma de cerco.</p><hr /><p>Você é familiarizado com armas à distância de todos os tamanhos e pode se mover com eficiência para usá-las em conjunto. Se você gastou uma ação, você Lança a arma de cerco e Golpeia com sua arma de fogo ou besta, em qualquer ordem, usando a mesma penalidade por ataques múltiplos para ambos os ataques. Se você gastou duas ações, você Carrega a arma de cerco e Interage para recarregar sua arma de fogo ou besta, em qualquer ordem, sem precisar de uma mão livre para isso.</p>"
+  },
+  "RU86cGTryRAdaEqx": {
+   "name": "Velocidade do Espadachim",
+   "description": "<p>Você se move mais rápido, com ou sem @UUID[Compendium.pf2e.feat-effects.Item.Effect: Panache]{Bravata}. Aumente o bônus de estado em seus Deslocamentos quando você tem bravata para um bônus de estado de +10 pés; você também ganha um bônus de estado de +5 pés em seus Deslocamentos quando não tem bravata.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Espadachim"
+    }
+   ]
+  },
+  "Pcv6IF8V1yT9tYrN": {
+   "name": "Veneno Combustível",
+   "description": "<p>Por que só as bombas deveriam se divertir ateando fogo nas coisas? Você pode adicionar um aditivo combustível a um veneno alquímico. Se uma criatura falhar em seu salvamento inicial contra o veneno, ela também sofre @Damage[1d4[persistent,fire]] de dano. Se uma criatura já estiver sofrendo dano de fogo persistente, ela sofre, em vez disso, uma penalidade de circunstância de –1 em seu salvamento inicial contra o veneno.</p>",
+   "prerequisites": [
+    {
+     "value": "campo de pesquisa Toxicologista"
+    }
+   ]
+  },
+  "Oyml3OGNy468z3XI": {
+   "name": "Vingança Furiosa",
+   "description": "<p><strong>Acionamento</strong> Um inimigo ao seu alcance corpo a corpo acerta você criticamente com um Golpe corpo a corpo.</p><hr /><p>O golpe do seu inimigo alimenta sua raiva e provoca sua retaliação imediata. Faça um Golpe corpo a corpo contra o inimigo que ativou o acionamento.</p>",
+   "prerequisites": [
+    {
+     "value": "instinto de fúria"
+    }
+   ]
+  },
+  "smYXWVI9WXmqpiCs": {
+   "name": "Vitalidade Eclipsada",
+   "description": "<p>Você se envolve em cinzas que escondem a essência vital procurada por mortos-vivos que sentem a vida. Você sempre toma precauções ao @UUID[Compendium.pf2e.actionspf2e.Item.Avoid Notice]{Evitar Ser Percebido}, @UUID[Compendium.pf2e.actionspf2e.Item.Hide]{Esconder} e @UUID[Compendium.pf2e.actionspf2e.Item.Sneak]{Esgueirar} para frustrar o sentido vital, e você está @UUID[Compendium.pf2e.conditionitems.Item.Concealed] para qualquer criatura que use apenas sentido vital preciso para observá-lo.</p>",
+   "prerequisites": [
+    {
+     "value": "Dedicação de Assassino ou Dedicação de Batedor"
+    },
+    {
+     "value": "mestre em Furtividade"
+    }
+   ]
+  }
+ }
+}

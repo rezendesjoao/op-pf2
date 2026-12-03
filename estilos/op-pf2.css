@@ -8,3 +8,72 @@
 .op-pf2-aviso li {
   margin-bottom: 0.3em;
 }
+
+/* -------------------------------------------- */
+/*  A ficha no cenário                          */
+/*  (classe posta no corpo por scripts/ficha.mjs) */
+/* -------------------------------------------- */
+
+/* O cenário não tem divindades nem idiomas, e a ficha não pergunta gênero e pronomes. */
+body.op-pf2-ficha .sheet.character .tab.character .detail.deity,
+body.op-pf2-ficha .sheet.character .tab.character .subsection.languages,
+body.op-pf2-ficha .sheet.character .tab.character label:has(> input[name="system.details.gender.value"]) {
+  display: none !important;
+}
+
+/* A ficha resumida (permissão limitada) também mostrava o gênero ao lado do nome. */
+body.op-pf2-ficha .sheet.character .non-editable.gender {
+  display: none !important;
+}
+
+/* A classe ocupa a linha inteira no lugar que era da divindade. */
+body.op-pf2-ficha .sheet.character .tab.character .abcd .detail.class {
+  grid-column: span 2;
+}
+
+/* A aba da Sociedade Pathfinder, na barra e na lista de abas. */
+body.op-pf2-ficha .sheet.character nav.sheet-navigation a.item[data-tab="pfs"],
+body.op-pf2-ficha .sheet.character .tab.pfs,
+body.op-pf2-ficha .manage-tabs li.item:has(> input[data-tab-name="pfs"]) {
+  display: none !important;
+}
+
+/* Investidura é regra de item mágico, que o cenário não tem. */
+body.op-pf2-ficha .sheet.character .inventory-bottom-summary .invested-total {
+  display: none !important;
+}
+
+/* A aba de técnicas some de quem não tem nenhuma. */
+body.op-pf2-ficha .sheet.character form.op-pf2-sem-tecnicas nav.sheet-navigation a.item[data-tab="spellcasting"] {
+  display: none !important;
+}
+
+/* Reserva de Haki no cabeçalho, logo abaixo dos Pontos de Vontade. */
+.sheet.character header.char-header .char-details .op-pf2-reserva .pips {
+  cursor: pointer;
+  gap: 1px;
+}
+
+/* -------------------------------------------- */
+/*  Belly                                       */
+/* -------------------------------------------- */
+
+.coinage .currency .denomination.op-pf2-belly {
+  align-items: baseline;
+  display: flex;
+  gap: 0.35em;
+}
+
+.coinage .currency .denomination.op-pf2-belly .simbolo {
+  font-weight: 700;
+}
+
+/* O total em Belly já está na barra de cima; a linha de baixo fica só com o patrimônio. */
+body.op-pf2-ficha .coinage .wealth .item-name:first-child {
+  display: none;
+}
+
+/* As moedas oficiais continuam guardadas como itens, mas não aparecem na lista. */
+li.op-pf2-moeda-oculta {
+  display: none !important;
+}

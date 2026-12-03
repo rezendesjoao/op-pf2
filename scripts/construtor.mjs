@@ -84,7 +84,9 @@ async function indexarOficiais() {
   for (const pack of game.packs.filter((p) => p.metadata.packageName === "pf2e" && p.documentName === "Item")) {
     await pack.getIndex();
     for (const entrada of pack.index) {
-      const chave = `${pack.metadata.name}|${entrada.name}`;
+      // Com o Babele ligado o índice vem traduzido; os dados do módulo citam o nome original, em inglês.
+      const nome = entrada.originalName ?? entrada.flags?.babele?.originalName ?? entrada.name;
+      const chave = `${pack.metadata.name}|${nome}`;
       mapa.set(chave, mapa.has(chave) ? null : entrada.uuid);
     }
   }
