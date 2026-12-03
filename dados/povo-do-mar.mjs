@@ -25,7 +25,7 @@ const IMG_BOLHA = "icons/magic/water/orb-water-bubbles-blue.webp";
 const IMG_SHOTEI = "icons/magic/water/water-hand.webp";
 
 /** Dano de Karakusagawara Seiken: 5d6 no 9º nível, +1d6 no 11º e a cada 2 níveis depois (o molde de Fleeing Shriek). */
-const DADOS_KARAKUSAGAWARA = "(5+max(0,floor((@actor.level-9)/2)))";
+const DADOS_KARAKUSAGAWARA = "(5+max(0,floor((@actor.level -9)/2)))";
 /** Dano de Redemoinho: 8d6, e 11d6 a partir do 17º nível (o molde de Pummeling Whirlpool). */
 const DADOS_REDEMOINHO = "(ternary(gte(@actor.level,17),11,8))";
 

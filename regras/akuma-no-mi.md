@@ -18,7 +18,7 @@
 | **Trilha** | uma técnica fixa em cada nível par, do 2 ao 20 |
 | **Fraquezas** | a Maldição do Mar, igual para todos, e a fraqueza própria da fruta |
 
-As frutas já detalhadas estão na pasta [frutas](../frutas/): [Mera Mera no Mi](../frutas/mera-mera-no-mi.md), [Uo Uo no Mi, Modelo Seiryu](../frutas/uo-uo-no-mi-seiryu.md) e [Gura Gura no Mi](../frutas/gura-gura-no-mi.md).
+As frutas já detalhadas estão na pasta [frutas](../frutas/): [Mera Mera no Mi](../frutas/mera-mera-no-mi.md), [Uo Uo no Mi, Modelo Seiryu](../frutas/uo-uo-no-mi-seiryu.md), [Gura Gura no Mi](../frutas/gura-gura-no-mi.md), [Ope Ope no Mi](../frutas/ope-ope-no-mi.md), [Pika Pika no Mi](../frutas/pika-pika-no-mi.md) e [Ryu Ryu no Mi, Modelo Alossauro](../frutas/ryu-ryu-no-mi-alossauro.md).
 
 ## Regras de toda fruta
 
@@ -52,6 +52,7 @@ Se a obra mostra que o usuário é imune a alguma coisa, o Dom dá a imunidade, 
 | Mera Mera, Magu Magu | fogo |
 | Hie Hie | frio |
 | Goro Goro | eletricidade |
+| Pika Pika | luz: lasers e clarões |
 | Doku Doku, Gasu Gasu | veneno |
 
 ### Haki contra fruta
@@ -146,7 +147,7 @@ A trilha de uma Zoan comum é quase toda oficial:
 | 18 | Despertar: forma híbrida Grande e cura maior |
 | 20 | resistência a dano cortante igual à metade do nível |
 
-Para bichos que a tabela do Werecreature não tem, usa-se a tabela do Instinto Animal do Barbarian. As Zoans Antigas usam os ataques da magia *dinosaur form*. As Míticas somam uma segunda fonte de poder e têm trilha própria, como a do [Seiryu](../frutas/uo-uo-no-mi-seiryu.md).
+Para bichos que a tabela do Werecreature não tem, usa-se a tabela do Instinto Animal do Barbarian. As Zoans Antigas usam os ataques da magia *dinosaur form* e têm o couro mais duro, como a do [Alossauro](../frutas/ryu-ryu-no-mi-alossauro.md). As Míticas somam uma segunda fonte de poder e têm trilha própria, como a do [Seiryu](../frutas/uo-uo-no-mi-seiryu.md).
 
 ### Paramecia
 

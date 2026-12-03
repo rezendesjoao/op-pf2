@@ -2,10 +2,10 @@
   "id": "op-pf2",
   "title": "One Piece PF2e",
   "description": "Homebrew de One Piece para Pathfinder 2e, em português: as ancestralidades Humano, Mink, Povo do Mar, Gigante e Povo do Céu, as 13 classes do cenário, as Funções da tripulação, Akuma no Mi, Haki e as regras do cenário. Restringe as opções de criação de personagem ao que existe no homebrew.",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "url": "https://github.com/rezendesjoao/op-pf2",
   "manifest": "https://github.com/rezendesjoao/op-pf2/releases/latest/download/module.json",
-  "download": "https://github.com/rezendesjoao/op-pf2/releases/download/v0.4.0/module.zip",
+  "download": "https://github.com/rezendesjoao/op-pf2/releases/download/v0.5.0/module.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371"
@@ -273,6 +273,18 @@
           "uo-uo-seiryu": {
             "label": "Uo Uo: Seiryu",
             "description": "Uma técnica da Uo Uo no Mi, Modelo Seiryu."
+          },
+          "ope-ope": {
+            "label": "Ope Ope",
+            "description": "Uma técnica da Ope Ope no Mi. Só alcança o que está dentro da ROOM."
+          },
+          "pika-pika": {
+            "label": "Pika Pika",
+            "description": "Uma técnica da Pika Pika no Mi."
+          },
+          "ryu-ryu-alossauro": {
+            "label": "Ryu Ryu: Alossauro",
+            "description": "Uma técnica da Ryu Ryu no Mi, Modelo Alossauro."
           }
         },
         "weaponTraits": {

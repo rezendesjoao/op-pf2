@@ -11,7 +11,7 @@ O módulo `op-pf2` põe o homebrew dentro do sistema Pathfinder 2e do Foundry VT
 | Talentos de Ancestralidade | 25 talentos novos de Humano, 18 oficiais com nome novo, 16 de Mink, 23 do Povo do Mar, 14 de Gigante e 10 do Povo do Céu |
 | Classes | as 13 classes do cenário, copiadas das oficiais com nome e apresentação em português |
 | Funções na Tripulação | as 10 Funções, como biografias |
-| Akuma no Mi | Mera Mera, Gura Gura e Uo Uo Modelo Seiryu: a entrada de cada fruta, as 30 técnicas das trilhas, as 8 técnicas do Portador, a Maldição do Mar e a ação Concentrar |
+| Akuma no Mi | Mera Mera, Gura Gura, Uo Uo Modelo Seiryu, Ope Ope, Pika Pika e Ryu Ryu Modelo Alossauro: a fruta de comer (item), o Dom de cada uma, as 60 técnicas das trilhas, as 16 técnicas do Portador, a ação ROOM, a Maldição do Mar e a ação Concentrar |
 | Haki e Caminhos do Poder | Caminho do Haki, Técnica e Ciência, 6 talentos de garra, 13 talentos de Haki e o Lampejo de Haki |
 | Dádivas do Mestre | os três estágios da Vontade de Rei (os jogadores não veem este compêndio) |
 | Efeitos | Carga de Eletro, Sulong, Anel de Bolha, Samehada Shotei, Arrancada de Jato, posturas e o Lampejo de Haki |

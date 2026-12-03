@@ -17,15 +17,22 @@ export const nivelMinimo = (n) => ({ gte: ["self:level", n] });
 export const EXCECAO_HAKI = { definition: [{ or: ["haki:matoi", "self:trait:haki"] }], label: "Golpes com Haki" };
 export const EXCECAO_KAIROSEKI = { definition: ["item:trait:kairoseki"], label: "kairoseki" };
 
+/** Só o Ryuo (Emissão) ignora o couro de uma Zoan. */
+export const EXCECAO_RYUO = { definition: ["haki:ryuo"], label: "Ryuo (Emissão)" };
+
 /** Regras que toda fruta põe no Dom: concede a Maldição do Mar e a ação Concentrar. */
 export const CONCESSOES_DE_TODA_FRUTA = [
   { key: "GrantItem", uuid: uuid(AKU, "maldicao-do-mar"), flag: "maldicaoDoMar", allowDuplicate: false },
   { key: "GrantItem", uuid: uuid(AKU, "concentrar"), flag: "concentrar", allowDuplicate: false },
 ];
 
-/** Dados que crescem um a cada dois níveis a partir de um nível inicial. Ex.: dados(5, 6) dá 5 no nível 6 e 12 no 20. */
+/**
+ * Dados que crescem um a cada dois níveis a partir de um nível inicial. Ex.: dados(5, 6) dá 5 no nível 6 e 12 no 20.
+ * O espaço antes do sinal de menos é obrigatório: sem ele o Foundry lê "@actor.level-6" como o nome de um
+ * campo que não existe, não troca nada, e o dano fica parado nos dados iniciais.
+ */
 export const dados = (iniciais, nivelInicial, passo = 2) =>
-  `(${iniciais}+max(0,floor((@actor.level-${nivelInicial})/${passo})))`;
+  `(${iniciais}+max(0,floor((@actor.level -${nivelInicial})/${passo})))`;
 
 /** Pastas do compêndio Akuma no Mi. */
 export const PASTA_FRUTAS = "Frutas";

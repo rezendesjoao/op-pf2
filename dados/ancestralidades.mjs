@@ -1131,7 +1131,7 @@ const talentosMink = [
     frequencia: { max: 1, per: "PT1H" },
     img: "icons/magic/lightning/bolt-strike-explosion-blue.webp",
     descricao: paragrafos(
-      "Você salta e, no ar, solta toda a carga do corpo de uma vez. Você pode Saltar. Em seguida, cada criatura em uma @Template[emanation|distance:10]{emanação de 10 pés} ao seu redor, menos você, sofre @Damage[(5+max(0,floor((@actor.level-9)/2)))d6[electricity]|options:area-damage]{5d6 de dano de eletricidade}, com um salvamento básico de @Check[reflex|against:class-spell|basic|options:area-effect]{Reflexos} contra a sua CD de classe (ou a sua CD de técnica, se for maior). A descarga não escolhe lado: aliados na área também são atingidos.",
+      "Você salta e, no ar, solta toda a carga do corpo de uma vez. Você pode Saltar. Em seguida, cada criatura em uma @Template[emanation|distance:10]{emanação de 10 pés} ao seu redor, menos você, sofre @Damage[(5+max(0,floor((@actor.level -9)/2)))d6[electricity]|options:area-damage]{5d6 de dano de eletricidade}, com um salvamento básico de @Check[reflex|against:class-spell|basic|options:area-effect]{Reflexos} contra a sua CD de classe (ou a sua CD de técnica, se for maior). A descarga não escolhe lado: aliados na área também são atingidos.",
       "O dano aumenta em 1d6 no 11º nível e a cada 2 níveis depois dele.",
     ),
   }),

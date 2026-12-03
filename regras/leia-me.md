@@ -2,7 +2,7 @@
 
 Homebrew que adapta o mundo de One Piece para as regras do Pathfinder 2ª Edição.
 
-**Estado atual: protótipo (POC).** Existem cinco ancestralidades, a estrutura do sistema (classes, Akuma no Mi e Haki) e três frutas detalhadas. A estrutura foi decidida em conversa; os números são rascunho e nada foi testado em mesa.
+**Estado atual: protótipo (POC).** Existem cinco ancestralidades, a estrutura do sistema (classes, Akuma no Mi e Haki) e seis frutas detalhadas. A estrutura foi decidida em conversa; os números são rascunho e nada foi testado em mesa.
 
 ## Conteúdo
 
@@ -20,6 +20,9 @@ Homebrew que adapta o mundo de One Piece para as regras do Pathfinder 2ª Ediç�
 | [frutas/mera-mera-no-mi.md](frutas/mera-mera-no-mi.md) | Logia, rank A: Dom, Higan e as dez técnicas da trilha | rascunho |
 | [frutas/gura-gura-no-mi.md](frutas/gura-gura-no-mi.md) | Paramecia, rank SS: Dom, Kaishin e as dez técnicas da trilha | rascunho |
 | [frutas/uo-uo-no-mi-seiryu.md](frutas/uo-uo-no-mi-seiryu.md) | Zoan Mítica, rank SS: as formas de dragão e as dez técnicas da trilha | rascunho |
+| [frutas/ope-ope-no-mi.md](frutas/ope-ope-no-mi.md) | Paramecia especial, rank SS: a ROOM, Amputate, as dez técnicas da trilha e a operação final | rascunho |
+| [frutas/pika-pika-no-mi.md](frutas/pika-pika-no-mi.md) | Logia, rank S: Dom, Yatagarasu e as dez técnicas da trilha | rascunho |
+| [frutas/ryu-ryu-no-mi-alossauro.md](frutas/ryu-ryu-no-mi-alossauro.md) | Zoan Antiga, rank A: as formas de alossauro e as dez técnicas da trilha | rascunho |
 | [foundry/LEIA-ME.md](foundry/LEIA-ME.md) | o módulo de Foundry VTT (`op-pf2`): tudo o que está acima dentro do Pathfinder 2e do Foundry, com as opções de criação restritas ao cenário | versão 0.3.0, com as cinco ancestralidades, testada no Foundry 14.371 com PF2e 8.7.2 |
 
 ## Os pilares

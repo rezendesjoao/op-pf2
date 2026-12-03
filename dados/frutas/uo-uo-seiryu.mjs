@@ -1,7 +1,7 @@
 /** Uo Uo no Mi, Modelo Seiryu: Zoan Mítica, rank SS, Dado de Poder d12, Peso 3. */
 
 import { A1, C, DURACAO, efeito, oficial, paragrafos, uuid } from "../fabrica.mjs";
-import { AKU, COM_FORCAS, EFE, dados, fruta, nivelMinimo, tecnica } from "./comum.mjs";
+import { AKU, COM_FORCAS, EFE, EXCECAO_RYUO, dados, fruta, nivelMinimo, tecnica } from "./comum.mjs";
 
 const SEIRYU = { nome: "Uo Uo no Mi, Modelo Seiryu", traco: "uo-uo-seiryu" };
 
@@ -14,9 +14,6 @@ const EM_FORMA = { or: [DRAGAO, HIBRIDA] };
 const TEM_JORYU = "feat:joryu";
 const SEM_JORYU = { not: TEM_JORYU };
 const TEM_JINJU = "feat:jinju-gata";
-
-/** Só o Ryuo (Emissão) ignora o couro de uma Zoan. */
-const EXCECAO_RYUO = { definition: ["haki:ryuo"], label: "Ryuo (Emissão)" };
 
 const golpe = (slug, label, img, tipo, tracos, predicado) => ({
   key: "Strike",

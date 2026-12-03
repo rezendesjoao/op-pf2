@@ -22,6 +22,9 @@ const ARQUIVOS_DE_DADOS = [
   "frutas/mera-mera",
   "frutas/gura-gura",
   "frutas/uo-uo-seiryu",
+  "frutas/ope-ope",
+  "frutas/pika-pika",
+  "frutas/ryu-ryu-alossauro",
 ];
 
 /** Páginas do diário de regras, na ordem em que aparecem. Cada uma vem de regras/<arquivo>.md. */
@@ -40,6 +43,9 @@ const PAGINAS_DE_REGRAS = [
   { arquivo: "mera-mera-no-mi", nome: "Fruta: Mera Mera no Mi" },
   { arquivo: "gura-gura-no-mi", nome: "Fruta: Gura Gura no Mi" },
   { arquivo: "uo-uo-no-mi-seiryu", nome: "Fruta: Uo Uo no Mi, Modelo Seiryu" },
+  { arquivo: "ope-ope-no-mi", nome: "Fruta: Ope Ope no Mi" },
+  { arquivo: "pika-pika-no-mi", nome: "Fruta: Pika Pika no Mi" },
+  { arquivo: "ryu-ryu-no-mi-alossauro", nome: "Fruta: Ryu Ryu no Mi, Modelo Alossauro" },
 ];
 
 const ID_DO_DIARIO = idDe("regras:diario");
