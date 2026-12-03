@@ -1,6 +1,7 @@
 /** O que toda Akuma no Mi tem em comum: a Maldição do Mar, a ação Concentrar e os moldes das técnicas. */
 
-import { C, ID_CONDICAO, PACOTES, acao, paragrafos, talento, uuid } from "../fabrica.mjs";
+import { A1, C, ID_CONDICAO, PACOTES, acao, consumivel, paragrafos, talento, uuid } from "../fabrica.mjs";
+import { MODULO } from "../../scripts/constantes.mjs";
 
 export const AKU = PACOTES.akuma;
 export const EFE = PACOTES.efeitos;
@@ -16,7 +17,7 @@ export const nivelMinimo = (n) => ({ gte: ["self:level", n] });
 export const EXCECAO_HAKI = { definition: [{ or: ["haki:matoi", "self:trait:haki"] }], label: "Golpes com Haki" };
 export const EXCECAO_KAIROSEKI = { definition: ["item:trait:kairoseki"], label: "kairoseki" };
 
-/** Regras que toda fruta põe no item de entrada: concede a Maldição do Mar e a ação Concentrar. */
+/** Regras que toda fruta põe no Dom: concede a Maldição do Mar e a ação Concentrar. */
 export const CONCESSOES_DE_TODA_FRUTA = [
   { key: "GrantItem", uuid: uuid(AKU, "maldicao-do-mar"), flag: "maldicaoDoMar", allowDuplicate: false },
   { key: "GrantItem", uuid: uuid(AKU, "concentrar"), flag: "concentrar", allowDuplicate: false },
@@ -26,18 +27,57 @@ export const CONCESSOES_DE_TODA_FRUTA = [
 export const dados = (iniciais, nivelInicial, passo = 2) =>
   `(${iniciais}+max(0,floor((@actor.level-${nivelInicial})/${passo})))`;
 
+/** Pastas do compêndio Akuma no Mi. */
+export const PASTA_FRUTAS = "Frutas";
+export const PASTA_DONS = "Dons (vêm ao comer a fruta)";
+export const PASTA_COMUM = "Toda fruta";
+const pastaDeTecnicas = (dono) => `Técnicas: ${dono.nome}`;
+
+const NOME_DO_TIPO = { logia: "Logia", paramecia: "Paramecia", zoan: "Zoan" };
+
 /**
- * Entrada de uma fruta: o item de 1º nível que ocupa o espaço de Poder e carrega o Dom, o Golpe da Fruta e a Fusão.
- * tipo: "logia", "paramecia" ou "zoan".
+ * Uma fruta inteira: dois itens.
+ *
+ * 1. O item que se come (consumível, no inventário). Usar o item na ficha é comer a fruta: o módulo
+ *    (scripts/frutas.mjs) põe o Dom no personagem e o item some.
+ * 2. O Dom, o talento que carrega o corpo, o Golpe da Fruta e a Fusão. Ele não ocupa espaço de talento e
+ *    não aparece no navegador de talentos: fica fixo no topo da aba de Talentos.
+ *
+ * tipo: "logia", "paramecia" ou "zoan". resumo: a linha curta do Dom ("rank A · Dado de Poder d8").
+ * aparencia: a fruta como objeto, para o texto do item. preco: em peças de ouro.
  */
 export function fruta(d) {
-  return talento({
-    categoria: "class",
+  const tracos = ["akuma", d.tipo, d.traco, ...(d.tracos ?? [])];
+  const resumo = `${NOME_DO_TIPO[d.tipo] ?? d.tipo} · ${d.resumo}`;
+  const dom = talento({
+    categoria: "bonus",
     nivel: 1,
     ...d,
-    tracos: ["poder", "akuma", d.tipo, d.traco, ...(d.tracos ?? [])],
+    pasta: PASTA_DONS,
+    tracos,
+    flags: { [MODULO]: { akumaNoMi: { traco: d.traco, tipo: d.tipo, resumo } } },
     regras: [...CONCESSOES_DE_TODA_FRUTA, ...(d.regras ?? [])],
   });
+  const item = consumivel({
+    chave: `${d.chave}-fruta`,
+    slug: `${d.chave}-fruta`,
+    nome: d.nome,
+    img: d.img,
+    nivel: 1,
+    preco: d.preco,
+    raridade: "unique",
+    pasta: PASTA_FRUTAS,
+    tracos: ["consumable", "akuma", d.tipo],
+    flags: { [MODULO]: { fruta: { dom: uuid(AKU, d.chave), traco: d.traco } } },
+    descricao: paragrafos(
+      `<strong>Ativar</strong> ${A1} (manipular)`,
+      "<hr>",
+      d.aparencia,
+      `<em>${resumo}.</em> Uma mordida basta. Quem come ganha o poder da fruta para sempre e, junto, a Maldição do Mar: nunca mais nada. O gosto é horrível. Só existe uma de cada no mundo, e ninguém come duas: o corpo de quem tenta se despedaça.`,
+      `<strong>Comer.</strong> No inventário da ficha, abra a fruta e clique em Usar. O Dom (@UUID[${uuid(AKU, d.chave)}]{${d.nome}}) fica fixo no topo da aba de Talentos, fora das seções, e a trilha de técnicas da fruta passa a ser o seu espaço de Poder.`,
+    ),
+  });
+  return [dom, item];
 }
 
 /** Técnica da trilha de uma fruta: um talento do nível par em que ela é recebida. */
@@ -45,6 +85,7 @@ export function tecnica(dono, d) {
   return talento({
     categoria: "class",
     prerequisitos: [dono.nome],
+    pasta: pastaDeTecnicas(dono),
     ...d,
     tracos: ["akuma", dono.traco, ...(d.tracos ?? [])],
   });
@@ -55,6 +96,7 @@ export function tecnicaDoPortador(dono, d) {
   return talento({
     categoria: "class",
     prerequisitos: ["classe Portador", dono.nome],
+    pasta: pastaDeTecnicas(dono),
     ...d,
     tracos: ["akuma", dono.traco, "kineticist", ...(d.tracos ?? [])],
   });
@@ -66,6 +108,7 @@ const comuns = [
     nome: "Maldição do Mar",
     categoria: "bonus",
     nivel: 1,
+    pasta: PASTA_COMUM,
     tracos: ["akuma"],
     img: "icons/magic/water/wave-water-blue.webp",
     descricao: paragrafos(
@@ -101,6 +144,7 @@ const comuns = [
     nome: "Concentrar",
     acoes: 1,
     categoria: "interaction",
+    pasta: PASTA_COMUM,
     tracos: ["concentrate"],
     img: "icons/magic/control/energy-stream-link-large-orange.webp",
     descricao: paragrafos(
@@ -112,3 +156,6 @@ const comuns = [
 ];
 
 export const pacotes = { [AKU]: comuns };
+
+/** No compêndio, as frutas vêm primeiro, depois os Dons e o que é de toda fruta; as técnicas, depois. */
+export const ordemDasPastas = { [AKU]: [PASTA_FRUTAS, PASTA_DONS, PASTA_COMUM] };

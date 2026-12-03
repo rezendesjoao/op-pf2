@@ -3,7 +3,7 @@
  *
  * 1. Seletor de ancestralidade, herança, biografia e classe: usa a marca "skipABC" que o próprio PF2e
  *    lê nos compêndios, então só os compêndios do módulo aparecem.
- * 2. Navegador de talentos: tira os talentos oficiais que não existem no cenário.
+ * 2. Navegador de talentos: tira os talentos oficiais que não existem no cenário, e o Dom das frutas.
  * 3. Seções Poder e Haki por personagem: o filtro do espaço de Poder acompanha o caminho escolhido,
  *    e quem segue o Caminho do Haki desperta no 5º nível.
  */
@@ -11,6 +11,7 @@
 import { MODULO } from "./constantes.mjs";
 import { COMPENDIOS_OFICIAIS_OCULTOS, ID_SECAO_HAKI, ID_SECAO_PODER } from "./configuracao.mjs";
 import { PERICIAS_FORA_DO_CENARIO } from "./ficha.mjs";
+import { domDaFruta, escondidoDoNavegador } from "./frutas.mjs";
 
 /** Classes do cenário, pelo traço oficial de cada uma. */
 const CLASSES_PERMITIDAS = new Set([
@@ -179,13 +180,19 @@ function talentoPermitido(entrada, arquetipos, tracosDeClasse, semPericia) {
   return true;
 }
 
-export function filtrarNavegadorDeTalentos() {
+/**
+ * Filtra o navegador de talentos. O Dom das frutas sai sempre (ele vem ao comer a fruta, não se escolhe);
+ * o resto do filtro só vale com a configuração "Restringir as opções ao cenário".
+ */
+export function filtrarNavegadorDeTalentos(restringir) {
   const aba = game.pf2e?.compendiumBrowser?.tabs?.feat;
   if (!aba || typeof aba.loadData !== "function" || aba.opPf2Filtrado) return;
   const original = aba.loadData.bind(aba);
   aba.loadData = async function () {
     await original();
     try {
+      this.indexData = this.indexData.filter((entrada) => !escondidoDoNavegador(entrada));
+      if (!restringir) return;
       const arquetipos = await talentosDeArquetipoPermitidos();
       const tracosDeClasse = Object.keys(CONFIG.PF2E.classTraits);
       const semPericia = await talentosDePericiaDeMagia();
@@ -201,23 +208,26 @@ export function filtrarNavegadorDeTalentos() {
 /*  3. Seções Poder e Haki por personagem       */
 /* -------------------------------------------- */
 
-const TRACOS_DE_FRUTA = ["mera-mera", "gura-gura", "uo-uo-seiryu"];
-
-/** Ajusta as seções do cenário ao caminho de Poder que o personagem escolheu. */
+/**
+ * Ajusta as seções do cenário ao caminho de Poder do personagem. Quem comeu uma fruta segue a trilha dela,
+ * mesmo que antes seguisse outro caminho (a troca de caminho do Sabo), e perde o espaço 1: o Dom fica fora
+ * das seções, no painel da fruta.
+ */
 function secoesParaPersonagem(ator, secoes) {
+  const dom = domDaFruta(ator);
   const entrada = ator.itemTypes.feat.find((talento) => talento.system.traits.value.includes("poder"));
-  if (!entrada) return secoes;
+  if (!dom && !entrada) return secoes;
 
-  const tracos = entrada.system.traits.value;
-  const slug = entrada.slug ?? "";
-  const fruta = tracos.includes("akuma") ? TRACOS_DE_FRUTA.find((traco) => tracos.includes(traco)) : null;
+  const fruta = dom?.flags[MODULO].akumaNoMi.traco ?? null;
+  const slug = dom ? "" : entrada.slug ?? "";
 
   return secoes.map((secao) => {
     if (secao.id === ID_SECAO_PODER) {
       const copia = foundry.utils.deepClone(secao);
-      if (fruta) copia.filter = { traits: [fruta] };
-      else if (tracos.includes("akuma")) copia.filter = { traits: ["akuma"] };
-      else if (slug === "caminho-do-haki") copia.filter = { traits: ["haki", "garra"], conjunction: "or" };
+      if (fruta) {
+        copia.filter = { traits: [fruta] };
+        copia.slots = copia.slots.filter((espaco) => (typeof espaco === "number" ? espaco : espaco.level) !== 1);
+      } else if (slug === "caminho-do-haki") copia.filter = { traits: ["haki", "garra"], conjunction: "or" };
       else if (slug === "tecnica-e-ciencia") copia.filter = { traits: ["archetype"] };
       return copia;
     }

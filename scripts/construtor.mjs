@@ -83,11 +83,13 @@ function pacote(nome) {
 async function carregarDados() {
   const carimbo = Date.now();
   const porPacote = {};
+  const ordemDasPastas = {};
   for (const arquivo of ARQUIVOS_DE_DADOS) {
     const dados = await import(`../dados/${arquivo}.mjs?v=${carimbo}`);
     for (const [nome, itens] of Object.entries(dados.pacotes)) (porPacote[nome] ??= []).push(...itens);
+    for (const [nome, pastas] of Object.entries(dados.ordemDasPastas ?? {})) (ordemDasPastas[nome] ??= []).push(...pastas);
   }
-  return porPacote;
+  return { porPacote, ordemDasPastas };
 }
 
 /** Mapa "pacote|Nome" → UUID de todos os itens dos compêndios do sistema. Nome repetido vira null. */
@@ -138,9 +140,28 @@ async function esvaziar(pack) {
   await pack.getIndex();
   const ids = pack.index.map((entrada) => entrada._id);
   if (ids.length > 0) await pack.documentClass.deleteDocuments(ids, { pack: pack.collection });
+  const pastas = pack.folders.map((pasta) => pasta.id);
+  if (pastas.length > 0) await Folder.implementation.deleteDocuments(pastas, { pack: pack.collection });
 }
 
-async function construirItens(nome, itens, oficiais, relatorio) {
+/**
+ * Cria as pastas que os itens pedem (campo "pasta"). Vêm primeiro as da lista "ordemDasPastas" que um arquivo
+ * de dados exporta; as outras seguem na ordem em que aparecem nos dados.
+ */
+async function criarPastas(pack, nome, itens, primeiras = []) {
+  const nomes = [...new Set([...primeiras, ...itens.map((item) => item.pasta)].filter(Boolean))].filter((pasta) =>
+    itens.some((item) => item.pasta === pasta),
+  );
+  const ids = {};
+  const fontes = nomes.map((pasta, posicao) => {
+    ids[pasta] = idDe(`${nome}:pasta:${pasta}`);
+    return { _id: ids[pasta], name: pasta, type: "Item", sorting: "m", sort: (posicao + 1) * 100000 };
+  });
+  if (fontes.length > 0) await Folder.implementation.createDocuments(fontes, { pack: pack.collection, keepId: true });
+  return ids;
+}
+
+async function construirItens(nome, itens, oficiais, relatorio, ordemDasPastas = []) {
   const pack = pacote(nome);
   // Os dados já estão no formato atual do PF2e. Sem este carimbo, o sistema trataria cada item novo como
   // antigo e rodaria todas as migrações nele; uma delas apaga a regra que dá pontos à Reserva de Haki.
@@ -157,6 +178,10 @@ async function construirItens(nome, itens, oficiais, relatorio) {
     fontes.push(fonte);
   }
   await esvaziar(pack);
+  const pastas = await criarPastas(pack, nome, itens, ordemDasPastas);
+  itens.forEach((item, posicao) => {
+    if (item.pasta) fontes[posicao].folder = pastas[item.pasta];
+  });
   const criados = await pack.documentClass.createDocuments(fontes, { pack: pack.collection, keepId: true });
   await pack.configure({ locked: true });
   relatorio[nome] = criados.length;
@@ -223,9 +248,11 @@ export async function construirCompendios() {
   if (!game.user.isGM) throw new Error("Só o Mestre pode refazer os compêndios.");
   ui.notifications.info("One Piece PF2e: refazendo os compêndios…");
   const relatorio = {};
-  const dados = await carregarDados();
+  const { porPacote, ordemDasPastas } = await carregarDados();
   const oficiais = await indexarOficiais();
-  for (const [nome, itens] of Object.entries(dados)) await construirItens(nome, itens, oficiais, relatorio);
+  for (const [nome, itens] of Object.entries(porPacote)) {
+    await construirItens(nome, itens, oficiais, relatorio, ordemDasPastas[nome]);
+  }
   await construirRegras(relatorio);
   await construirMacros(relatorio);
   const resumo = Object.entries(relatorio)

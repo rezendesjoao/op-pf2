@@ -41,7 +41,7 @@ export function secoesDoCenario() {
           id: `${ID_SECAO_PODER}-1`,
           level: 1,
           label: "1",
-          placeholder: "Akuma no Mi, Caminho do Haki ou Técnica e Ciência",
+          placeholder: "Caminho do Haki ou Técnica e Ciência (a Akuma no Mi se come pelo item)",
           filter: { traits: ["poder"] },
         },
         2,

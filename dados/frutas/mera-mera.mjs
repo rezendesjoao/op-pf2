@@ -25,7 +25,11 @@ const entrada = fruta({
   traco: MERA.traco,
   tracos: ["fire"],
   raridade: "rare",
-  img: "icons/magic/fire/elemental-fire-humanoid.webp",
+  img: "modules/op-pf2/assets/frutas/mera-mera.webp",
+  resumo: "rank A · Dado de Poder d8 · fogo",
+  preco: 10000,
+  aparencia:
+    "Uma fruta redonda e laranja, feita de gomos em forma de chama que se enrolam para cima, cada um com um redemoinho escuro: amarela nas pontas, vermelha embaixo. O cabo é verde-azulado, em T, com uma espiral em cada ponta.",
   descricao: paragrafos(
     "<em>Logia · rank A · Dado de Poder d8 · elemento fogo · Peso 2.</em> Quem come vira fogo. O corpo se desfaz em chamas quando é atingido, e o usuário cria e comanda fogo à vontade. Na obra, foi a fruta de Portgas D. Ace e, depois dele, de Sabo.",
     "<h3>Dom: Corpo de Fogo</h3>",
@@ -324,6 +328,6 @@ const efeitos = [
 ];
 
 export const pacotes = {
-  [AKU]: [entrada, ...tecnicas, ...doPortador],
+  [AKU]: [...entrada, ...tecnicas, ...doPortador],
   [EFE]: efeitos,
 };

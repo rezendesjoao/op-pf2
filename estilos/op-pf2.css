@@ -77,3 +77,118 @@ body.op-pf2-ficha .coinage .wealth .item-name:first-child {
 li.op-pf2-moeda-oculta {
   display: none !important;
 }
+
+/* -------------------------------------------- */
+/*  Akuma no Mi (scripts/frutas.mjs)            */
+/* -------------------------------------------- */
+
+/* O Dom da fruta, fixo no topo da aba de Talentos, fora das seções. */
+.sheet.character .tab.feats .op-pf2-fruta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0 0 0.75rem;
+  padding: 0.5rem 0.75rem 0.5rem 0.5rem;
+  border: 1px solid #7b1e1e;
+  border-radius: 6px;
+  background: linear-gradient(90deg, rgba(123, 30, 30, 0.16), rgba(123, 30, 30, 0.04));
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+}
+
+.sheet.character .tab.feats .op-pf2-fruta-imagem {
+  flex: 0 0 72px;
+  height: 72px;
+}
+
+.sheet.character .tab.feats .op-pf2-fruta-imagem img {
+  width: 72px;
+  height: 72px;
+  border: 2px solid #7b1e1e;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.sheet.character .tab.feats .op-pf2-fruta-texto {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.sheet.character .tab.feats .op-pf2-fruta-rotulo {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7b1e1e;
+}
+
+.sheet.character .tab.feats .op-pf2-fruta-texto h3 {
+  margin: 0;
+  border: none;
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+
+.sheet.character .tab.feats .op-pf2-fruta-resumo {
+  font-size: 0.8rem;
+  font-style: italic;
+  opacity: 0.85;
+}
+
+.sheet.character .tab.feats .op-pf2-fruta-concedidos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  margin: 0.25rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8rem;
+}
+
+.sheet.character .tab.feats .op-pf2-fruta-concedidos a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.sheet.character .tab.feats .op-pf2-fruta-concedidos img {
+  width: 18px;
+  height: 18px;
+  border: none;
+}
+
+.sheet.character .tab.feats .op-pf2-fruta-controles {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  align-self: flex-start;
+}
+
+/* A janela de comer e a mensagem no chat: o ícone da fruta ao lado do texto. */
+.op-pf2-comer,
+.op-pf2-comeu {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.op-pf2-comer img,
+.op-pf2-comeu img {
+  flex: 0 0 64px;
+  width: 64px;
+  height: 64px;
+  border: 1px solid #7b1e1e;
+  border-radius: 4px;
+}
+
+.op-pf2-comer p,
+.op-pf2-comeu p {
+  margin: 0 0 0.35em;
+}
+
+.op-pf2-comeu-resumo {
+  font-style: italic;
+  font-size: 0.85em;
+}

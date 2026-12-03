@@ -39,7 +39,11 @@ const entrada = fruta({
   tipo: "zoan",
   traco: SEIRYU.traco,
   raridade: "rare",
-  img: "icons/creatures/reptiles/dragon-horned-blue.webp",
+  img: "modules/op-pf2/assets/frutas/uo-uo-seiryu.webp",
+  resumo: "Mítica · rank SS · Dado de Poder d12 · dragão azul",
+  preco: 50000,
+  aparencia:
+    "Uma fruta oval coberta de escamas redondas sobrepostas, como uma pinha ou couro de dragão: cada escama azul-clara, com o centro mais escuro e um redemoinho. Em cima, um cálice laranja em estrela, de onde saem dois cabos roxos enrolados em espiral.",
   descricao: paragrafos(
     "<em>Zoan Mítica · rank SS · Dado de Poder d12 · dragão azul do oriente · Peso 3.</em> A fruta do Kaido, a criatura mais forte do mundo. Quem come se torna um dragão serpentino que voa sobre nuvens de chamas, sopra calor que derrete montanhas e chama raios e tornados. Na obra existe também uma cópia artificial, comida por Momonosuke.",
     "<h3>Dom: Corpo do Dragão</h3>",
@@ -304,6 +308,6 @@ const efeitos = [
 ];
 
 export const pacotes = {
-  [AKU]: [entrada, ...tecnicas],
+  [AKU]: [...entrada, ...tecnicas],
   [EFE]: efeitos,
 };

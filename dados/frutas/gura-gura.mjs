@@ -10,7 +10,11 @@ const entrada = fruta({
   nome: GURA.nome,
   tipo: "paramecia",
   traco: GURA.traco,
-  img: "icons/magic/earth/barrier-stone-explosion-debris.webp",
+  img: "modules/op-pf2/assets/frutas/gura-gura.webp",
+  resumo: "rank SS · Dado de Poder d12 · vibração",
+  preco: 50000,
+  aparencia:
+    "Uma fruta em forma de pera. A metade de cima é azul-escura, coberta de redemoinhos pequenos; a de baixo é azul-gelo e rachada como chão depois de um terremoto. O cabo é verde-claro, em T, enrolado de um lado e cortado reto do outro.",
   descricao: paragrafos(
     "<em>Paramecia de emissão · rank SS · Dado de Poder d12 · vibração (dano contundente) · Peso 3.</em> A mais forte das Paramecia: o poder de destruir o mundo. O usuário racha o ar com um soco, e o tremor atravessa terra, mar e céu. Na obra, foi a fruta de Edward Newgate, o Barba Branca, e depois de Marshall D. Teach.",
     "<h3>Dom: Homem-Terremoto</h3>",
@@ -244,5 +248,5 @@ const doPortador = [
 ];
 
 export const pacotes = {
-  [AKU]: [entrada, ...tecnicas, ...doPortador],
+  [AKU]: [...entrada, ...tecnicas, ...doPortador],
 };

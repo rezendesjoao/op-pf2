@@ -20,7 +20,7 @@ Nas configurações do módulo há três opções. **Restringir as opções ao c
 | Herança | campo Heritage | uma das heranças da ancestralidade escolhida |
 | Função | campo Background | uma das dez Funções na tripulação |
 | Classe | campo Class | uma das treze classes do cenário |
-| Poder | seção Poder, espaço 1 | uma Akuma no Mi, o Caminho do Haki, ou Técnica e Ciência |
+| Poder | seção Poder, espaço 1, ou o inventário | o Caminho do Haki ou Técnica e Ciência no espaço 1; ou comer uma Akuma no Mi |
 
 A Origem do personagem é só história e não tem campo de regra. O Sonho também.
 
@@ -28,7 +28,7 @@ A Origem do personagem é só história e não tem campo de regra. O Sonho tamb�
 
 A seção **Poder** tem um espaço no 1º nível e um em cada nível par.
 
-- **Akuma no Mi.** Ponha a fruta no espaço 1. Ela traz o Dom, o Golpe da Fruta, a Maldição do Mar e a ação Concentrar. Em cada nível par, o espaço daquele nível recebe a técnica da trilha, e o navegador já mostra só as técnicas da sua fruta.
+- **Akuma no Mi.** A fruta é um item. O Mestre põe a fruta no inventário do personagem (ela está no compêndio Akuma no Mi, na pasta Frutas), e o jogador usa o item: comer é usar. Depois de confirmar, o **Dom** da fruta fica fixo no topo da aba de Talentos, fora das seções, com o Golpe da Fruta, a Maldição do Mar e a ação Concentrar, e o item some do inventário. O espaço 1 da seção Poder deixa de existir para esse personagem: em cada nível par, o espaço daquele nível recebe a técnica da trilha, e o navegador já mostra só as técnicas da sua fruta. Quem já comeu uma fruta não consegue comer outra. O Dom não aparece no navegador de talentos, e só o Mestre pode tirá-lo da ficha. O Portador começa a campanha com a fruta: dê o item na criação do personagem.
 - **Caminho do Haki.** Ponha o Caminho do Haki no espaço 1. Nos níveis 2 e 4 entram talentos de garra, e do 6 em diante, talentos de Haki. No 5º nível a seção **Haki** abre o espaço do Despertar precoce.
 - **Técnica e Ciência.** Ponha Técnica e Ciência no espaço 1 e escolha o arquétipo. A dedicação entra junto, e nos níveis pares o espaço recebe talentos desse arquétipo.
 

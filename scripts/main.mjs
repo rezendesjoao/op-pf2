@@ -13,6 +13,7 @@ import { filtrarNavegadorDeTalentos, instalarSecoesPorPersonagem, ocultarOficiai
 import { instalarFicha, removerPericiasDeMagia, trocarTextos, trocarTextosDaFicha } from "./ficha.mjs";
 import { instalarBelly, trocarTextosDeBelly } from "./belly.mjs";
 import { atualizarTextosDasFichas } from "./fichas.mjs";
+import { instalarComerFruta, instalarPainelDaFruta, migrarDonsAntigos } from "./frutas.mjs";
 
 Hooks.once("init", () => {
   registrarConfiguracoes();
@@ -36,16 +37,17 @@ Hooks.once("babele.init", (babele) => {
 Hooks.once("setup", () => {
   instalarFicha();
   instalarBelly();
+  instalarComerFruta();
+  instalarPainelDaFruta();
 });
 
 Hooks.once("ready", async () => {
   const modulo = game.modules.get(MODULO);
   modulo.api = { construirCompendios, aplicarConfiguracao, desfazerConfiguracao, atualizarTextosDasFichas, idDe, uuid };
 
-  if (game.settings.get(MODULO, "restringirOpcoes")) {
-    ocultarOficiaisDoSeletor();
-    filtrarNavegadorDeTalentos();
-  }
+  const restringir = game.settings.get(MODULO, "restringirOpcoes");
+  if (restringir) ocultarOficiaisDoSeletor();
+  filtrarNavegadorDeTalentos(restringir);
 
   oferecerPortugues();
 
@@ -68,5 +70,6 @@ Hooks.once("ready", async () => {
     return;
   }
 
+  await migrarDonsAntigos();
   await oferecerConfiguracao();
 });

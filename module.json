@@ -2,10 +2,10 @@
   "id": "op-pf2",
   "title": "One Piece PF2e",
   "description": "Homebrew de One Piece para Pathfinder 2e, em português: as ancestralidades Humano, Mink, Povo do Mar, Gigante e Povo do Céu, as 13 classes do cenário, as Funções da tripulação, Akuma no Mi, Haki e as regras do cenário. Restringe as opções de criação de personagem ao que existe no homebrew.",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "url": "https://github.com/rezendesjoao/op-pf2",
   "manifest": "https://github.com/rezendesjoao/op-pf2/releases/latest/download/module.json",
-  "download": "https://github.com/rezendesjoao/op-pf2/releases/download/v0.3.1/module.zip",
+  "download": "https://github.com/rezendesjoao/op-pf2/releases/download/v0.4.0/module.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371"
@@ -228,7 +228,7 @@
           },
           "poder": {
             "label": "Poder",
-            "description": "A entrada de um dos três caminhos do Poder: Akuma no Mi, Haki, ou Técnica e Ciência. Ocupa o espaço de Poder de 1º nível."
+            "description": "A entrada do caminho do Haki ou de Técnica e Ciência, no espaço de Poder de 1º nível. O caminho da Akuma no Mi não tem entrada: começa quando o personagem come a fruta."
           },
           "akuma": {
             "label": "Akuma",
@@ -286,6 +286,24 @@
             "label": "magma",
             "category": "energy",
             "icon": "fa-volcano"
+          }
+        },
+        "equipmentTraits": {
+          "akuma": {
+            "label": "Akuma",
+            "description": "Vem de uma Akuma no Mi. Não é magia e não pertence a nenhuma tradição. Não funciona enquanto o usuário está sem forças, no mar ou em contato com kairoseki."
+          },
+          "logia": {
+            "label": "Logia",
+            "description": "Uma Akuma no Mi de elemento. O usuário é intangível: imune a todo dano físico de quem não tem Haki, e imune ao próprio elemento."
+          },
+          "paramecia": {
+            "label": "Paramecia",
+            "description": "Uma Akuma no Mi que muda o corpo do usuário, produz uma substância ou uma força, ou muda uma regra do mundo."
+          },
+          "zoan": {
+            "label": "Zoan",
+            "description": "Uma Akuma no Mi de transformação, com forma animal e forma híbrida."
           }
         }
       }

@@ -2,7 +2,8 @@
  * Funções que montam a fonte (JSON) de cada tipo de item do PF2e.
  * Os arquivos de dados só descrevem o conteúdo; o formato exato que o sistema espera fica aqui.
  *
- * Todo item devolvido tem a forma { chave, fonte } ou { chave, clonar, alteracoes }.
+ * Todo item devolvido tem a forma { chave, fonte } ou { chave, clonar, alteracoes }, e pode ter "pasta":
+ * o nome da pasta do compêndio em que ele fica (sem pasta, fica na raiz).
  * O construtor (scripts/construtor.mjs) dá o _id a partir da chave e grava no compêndio.
  */
 
@@ -113,13 +114,47 @@ export function talento(d) {
   };
   if (d.frequencia) system.frequency = d.frequencia;
   if (d.efeitoProprio) system.selfEffect = d.efeitoProprio;
-  return { chave: d.chave, fonte: { name: d.nome, type: "feat", img: d.img ?? ICONE_PADRAO, system } };
+  const fonte = { name: d.nome, type: "feat", img: d.img ?? ICONE_PADRAO, system };
+  if (d.flags) fonte.flags = d.flags;
+  return { chave: d.chave, pasta: d.pasta, fonte };
+}
+
+/**
+ * Consumível (item do tipo "consumable"), de uma carga, que some do inventário quando é usado.
+ * preco: em peças de ouro, que a ficha mostra em Belly. categoria: as do PF2e ("other", "elixir", "potion"...).
+ */
+export function consumivel(d) {
+  const system = {
+    slug: d.slug ?? d.chave,
+    baseItem: null,
+    bulk: { value: d.volume ?? 0.1 },
+    category: d.categoria ?? "other",
+    containerId: null,
+    damage: null,
+    description: { value: d.descricao, gm: "" },
+    hardness: 0,
+    hp: { max: 0, value: 0 },
+    level: { value: d.nivel ?? 1 },
+    material: { grade: null, type: null },
+    price: { value: { gp: d.preco ?? 0 } },
+    publication: PUBLICACAO,
+    quantity: 1,
+    rules: d.regras ?? [],
+    size: "med",
+    traits: { value: d.tracos ?? [], rarity: d.raridade ?? "common", otherTags: [] },
+    usage: { value: "held-in-one-hand" },
+    uses: { autoDestroy: true, max: 1, value: 1 },
+  };
+  const fonte = { name: d.nome, type: "consumable", img: d.img ?? ICONE_PADRAO, system };
+  if (d.flags) fonte.flags = d.flags;
+  return { chave: d.chave, pasta: d.pasta, fonte };
 }
 
 /** Efeito aplicado a um personagem. Sem duração informada, dura até ser removido. */
 export function efeito(d) {
   return {
     chave: d.chave,
+    pasta: d.pasta,
     fonte: {
       name: d.nome,
       type: "effect",
@@ -166,7 +201,7 @@ export function acao(d) {
   };
   if (d.frequencia) system.frequency = d.frequencia;
   if (d.efeitoProprio) system.selfEffect = d.efeitoProprio;
-  return { chave: d.chave, fonte: { name: d.nome, type: "action", img: d.img ?? ICONE_PADRAO, system } };
+  return { chave: d.chave, pasta: d.pasta, fonte: { name: d.nome, type: "action", img: d.img ?? ICONE_PADRAO, system } };
 }
 
 /** Herança de uma ancestralidade. */
