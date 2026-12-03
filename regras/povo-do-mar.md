@@ -25,13 +25,9 @@ Durante séculos a superfície os classificou como peixe. Foram caçados, leiloa
 
 Como em qualquer ancestralidade do Pathfinder, você pode trocar as melhorias listadas por duas melhorias livres.
 
-*Base oficial: é o bloco do Athamaru (*Howl of the Wild*), o povo-peixe oficial do Pathfinder: 8 PV, Médio, 20 pés em terra, 25 pés nadando, anfíbio e visão na penumbra. O Azarketi (*Lost Omens*) tem o mesmo desenho, com natação de 30 pés. Só as melhorias mudam: o Athamaru tem Força, Sabedoria e Livre com falha em Inteligência, e aqui ficam Constituição e Livre sem falha, que é o formato do Kashrishi oficial. Não há falha porque nenhum atributo é fraco ao mesmo tempo em Jinbe e em Shirahoshi.*
-
 ### Anfíbio
 
 Você respira na água e no ar, por quanto tempo quiser. Seus Golpes desarmados contundentes e cortantes não sofrem a penalidade de −2 por atravessarem água. Como você tem Velocidade de natação, não precisa de teste para Nadar em água calma e não fica desprevenido por estar dentro d'água.
-
-*Base oficial: o traço Amphibious e as regras de combate aquático, sem mudança.*
 
 > **O Povo do Mar e a Akuma no Mi**
 >
@@ -95,8 +91,6 @@ Você fica treinado em Atletismo (se já for treinado, escolhe outra perícia) e
 
 Suas Velocidades são as da ancestralidade: 20 pés em terra e 25 pés nadando.
 
-*Base oficial: a herança Laborer Android (*Lost Omens Ancestry Guide*), igual.*
-
 ### Sireno
 
 Da cintura para baixo você é peixe, e nada no oceano acompanha você.
@@ -107,8 +101,6 @@ Da cintura para baixo você é peixe, e nada no oceano acompanha você.
 
 Você tem dois braços e usa armas e ferramentas como qualquer um. Para andar em terra, veja os talentos Anel de Bolha (1º nível) e Cauda Bipartida (5º nível).
 
-*Base oficial: o Merfolk (*Howl of the Wild*) tem 5 pés em terra e a habilidade Aquatic Grace. A natação de 30 pés é a da herança Sailfish Merfolk, e a Fala do Mar é o talento Wave Speaker (merfolk, talento 1). Esta herança vale mais que um talento de propósito: é a compensação pelos 15 pés de Velocidade em terra que ela tira.*
-
 ### Meio-Tritão · incomum
 
 Um dos seus pais é do mar, e o outro é da superfície. Você passa por humano na rua. O mar aparece nos detalhes: uma barbatana que você recolhe nas costas, dentes que crescem quando você se zanga, guelras escondidas pela gola.
@@ -117,8 +109,6 @@ Um dos seus pais é do mar, e o outro é da superfície. Você passa por humano 
 - Você ganha o traço humano, além dos traços do Povo do Mar, e pode escolher talentos de ancestralidade de [Humano](humano.md) como se fosse humano. Os que exigem uma herança humana continuam fechados.
 
 Se você nasceu com cauda, como Charlotte Praline, use a herança Sireno. Meio-Tritão é para quem nasceu de pernas.
-
-*Base oficial: a herança Mistbreath Azarketi troca as Velocidades exatamente assim, 25 pés em terra por 15 nadando. O acesso aos talentos da outra ancestralidade é o do meio-elfo oficial, o mesmo que o [Meio-Gigante](humano.md) usa.*
 
 ---
 
@@ -153,8 +143,6 @@ Você carrega um coral de bolhas, como todo sireno da Ilha dos Homens-Peixe, e s
 
 A bolha estoura quando você sofre dano de um acerto crítico, e você pode estourá-la quando quiser. Soprar outra custa mais uma ação.
 
-*Base oficial: Strong Tail (merfolk, talento 5) dá 15 pés de Velocidade em terra, sem condição. A bolha dá 20 pés quatro níveis antes e, em troca, estoura. O coral de bolhas é da obra.*
-
 #### Braços a Mais · Talento 1
 
 `POVO DO MAR`
@@ -165,23 +153,17 @@ Você pode segurar até quatro mãos de armas e equipamento, mas só empunha e u
 
 **Especial** Você só pode escolher este talento no 1º nível.
 
-*Base oficial: a habilidade Four-Armed do Kasatha e os talentos de 1º nível que dão um segundo par de braços (Four-Armed Copaxi, Grasping Tendrils), todos de *Starfinder 2e*, que usa o mesmo motor de regras. O Pathfinder não tem ancestralidade de vários braços.*
-
 #### Canto do Mar · Talento 1
 
 `POVO DO MAR`
 
 O som viaja longe debaixo d'água, e o seu povo sempre cantou. Você fica treinado em Atuação (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Virtuosic Performer para canto. Sua voz se propaga igual dentro e fora d'água.
 
-*Base oficial: Seasong (merfolk, talento 1), igual.*
-
 #### Dentes de Tubarão · Talento 1
 
 `POVO DO MAR`
 
 Sua boca abre mais do que deveria e tem dente demais. Você ganha o ataque desarmado **mandíbula**: 1d8 de dano perfurante, com o traço desarmado, no grupo briga (brawling). Um dente quebrado cresce de novo até a manhã seguinte.
-
-*Base oficial: Razorsharp Bite (athamaru, talento 1) e Ocean's Bite (merfolk, talento 1), iguais.*
 
 #### Fala do Mar · Talento 1
 
@@ -191,15 +173,11 @@ Você pode fazer perguntas, receber respostas e usar Diplomacia com animais que 
 
 Conversar não é mandar, e os Reis dos Mares não respondem a ninguém. A voz que os comanda é uma Dádiva do Mestre.
 
-*Base oficial: Wave Speaker (merfolk, talento 1), igual.*
-
 #### Faro de Sangue · Talento 1
 
 `POVO DO MAR`
 
 Você ganha faro (scent) como sentido impreciso com distância de 30 pés. Sangue derramado você fareja a 120 pés no ar e a 500 pés dentro d'água.
-
-*Base oficial: a herança Carcharodon Merfolk, igual.*
 
 #### Marca do Sol · Talento 1
 
@@ -207,15 +185,11 @@ Você ganha faro (scent) como sentido impreciso com distância de 30 pés. Sangu
 
 Seu povo já usou corrente, e você jurou que não usa. Você pode trazer o sol de Fisher Tiger na pele ou só ter crescido ouvindo a história. Quando você obtém um sucesso em um teste para Escapar, ou em um salvamento contra um efeito que deixaria você agarrado, imobilizado ou contido, obtém um sucesso crítico. Quando uma criatura falha em um teste para Agarrar você, obtém uma falha crítica.
 
-*Base oficial: Unfettered Halfling (halfling, talento 1), igual. A descrição oficial fala de quem fugiu da servidão e treinou para nunca mais ser preso.*
-
 #### Mergulho Perfeito ◆ · Talento 1
 
 `POVO DO MAR`
 
 Você Salta ou se deixa cair de propósito dentro d'água e não sofre dano de queda, seja qual for a altura.
-
-*Base oficial: Perfect Dive (azarketi, talento 1), igual.*
 
 #### Nadadeiras-Lâmina · Talento 1
 
@@ -223,15 +197,11 @@ Você Salta ou se deixa cair de propósito dentro d'água e não sofre dano de q
 
 As barbatanas dos seus antebraços, ou o seu focinho de serra, cortam como aço. Você ganha o ataque desarmado **nadadeira**: 1d6 de dano cortante, com os traços ágil, acuidade e desarmado, no grupo briga.
 
-*Base oficial: a herança Quilled Athamaru (1d6, ágil, acuidade), trocando perfurante por cortante. Os números são os das garras da herança Clawed Catfolk.*
-
 #### Nado Veloz · Talento 1
 
 `POVO DO MAR`
 
 Sua Velocidade de natação aumenta em 5 pés.
-
-*Base oficial: [Nimble Elf](https://pf2.d20pfsrd.com/feat/nimble-elf/) (elfo, talento 1), aplicado à natação.*
 
 #### Saber do Mar · Talento 1
 
@@ -239,23 +209,17 @@ Sua Velocidade de natação aumenta em 5 pés.
 
 Você cresceu entre recifes, correntes e as histórias da ilha. Você fica treinado em Atletismo e em Natureza. Se já ficaria treinado em uma delas pela biografia ou pela classe, escolhe outra perícia no lugar. Você também fica treinado em Saber da Ilha dos Homens-Peixe.
 
-*Base oficial: Athamaru Lore (athamaru, talento 1) e Azarketi Lore (azarketi, talento 1), iguais.*
-
 #### Samehada Shotei ◆ · Talento 1
 
 `ÁGUA` `CONCENTRAÇÃO` `POVO DO MAR` · **Requisitos** você tem pelo menos uma mão livre
 
 A Palma de Pele de Tubarão: a umidade do ar se junta na sua mão aberta e desvia o que vier. Você recebe +1 de bônus de circunstância na CA até o início do seu próximo turno.
 
-*Base oficial: Hydraulic Deflection (azarketi, talento 1), igual. Lá a água forma um disco no ar. Aqui ela fica na palma, e por isso pede a mão livre.*
-
 #### Tinta ↺ · Talento 1
 
 `POVO DO MAR` · **Frequência** uma vez por hora · **Gatilho** uma criatura acerta você com um Golpe corpo a corpo
 
 Você cospe tinta na cara de quem bateu. A criatura fica ofuscada enquanto a tinta estiver nela, e pode se limpar com uma ação de Interagir.
-
-*Base oficial: Spray Ink (merfolk, talento 1), igual.*
 
 #### Uchimizu · Talento 1
 
@@ -264,8 +228,6 @@ Você cospe tinta na cara de quem bateu. A criatura fica ofuscada enquanto a tin
 Nas mãos de um tritão, uma gota d'água é uma bala. Você ganha o ataque desarmado à distância **uchimizu** (tiro d'água): 1d4 de dano contundente, com incremento de distância de 30 pés. Você não soma modificador de atributo ao dano. O ataque pertence ao grupo funda para efeitos de especialização em crítico.
 
 Você precisa de uma mão livre e de água ao alcance dela: o mar, a chuva, uma poça, um cantil aberto na cintura.
-
-*Base oficial: Seedpod (leshy, talento 1), que dá o mesmo ataque à distância de 1d4 contundente com incremento de 30 pés. A regra de não somar atributo e o grupo funda vêm de Foxfire (kitsune, talento 1).*
 
 ### 5º nível
 
@@ -280,8 +242,6 @@ Você agarra uma criatura adjacente, na água ou na beira dela, e a puxa para ba
 
 O deslocamento é movimento forçado para a criatura, mas não para você.
 
-*Base oficial: Drag Down (azarketi, talento 5), igual. Steal for the Depths (merfolk, talento 5) é o mesmo talento com outro nome.*
-
 #### Cauda Bipartida · Talento 5
 
 `POVO DO MAR` · **Pré-requisito** herança Sireno
@@ -290,15 +250,11 @@ Sua cauda se divide em duas, e você anda sobre as pontas como quem tem pernas. 
 
 Na obra isso acontece com as sereias por volta dos trinta anos, e nunca com os machos. Na mesa o talento está aberto a qualquer sireno, e a idade é só história.
 
-*Base oficial: Strong Tail (merfolk, talento 5) dá 15 pés em terra. Shore Gift (merfolk, talento 9) dá 25 pés, mas tira a natação enquanto dura. Este talento fica entre os dois.*
-
 #### Filho da Corrente · Talento 5
 
 `POVO DO MAR`
 
 Em ambiente aquático, você ignora terreno difícil. Além disso, nadar para cima ou para baixo não conta como terreno difícil para você.
-
-*Base oficial: Skilled Swimmer (athamaru, talento 5) e Fishblooded (merfolk, talento 5), iguais.*
 
 #### Shark on Darts ◆◆ · Talento 5
 
@@ -311,8 +267,6 @@ Você se lança como um arpão. Nade até a sua Velocidade de natação, tentand
 - **Falha.** O alvo sofre dano contundente igual ao seu modificador de Força, e você para antes de entrar no espaço dele.
 - **Falha crítica.** Nada acontece, e você para antes de entrar no espaço dele.
 
-*Base oficial: Swimming Charge (athamaru, talento 5), igual. O nome é o do golpe do Arlong.*
-
 ### 9º nível
 
 #### Correnteza ↺ · Talento 9
@@ -320,8 +274,6 @@ Você se lança como um arpão. Nade até a sua Velocidade de natação, tentand
 `POVO DO MAR` · **Pré-requisitos** Arrastar para o Fundo; especialista em Atletismo · **Requisitos** você está a até 10 pés de água com pelo menos 10 pés de profundidade · **Gatilho** você tem sucesso em Agarrar uma criatura do seu tamanho ou menor
 
 Você Anda até 10 pés para entrar na água, levando junto a criatura agarrada.
-
-*Base oficial: Riptide (azarketi, talento 9), igual.*
 
 #### Karakusagawara Seiken ◆◆ · Talento 9
 
@@ -331,8 +283,6 @@ O Punho das Telhas de Arabesco. Você soca o ar, e o golpe viaja pela umidade e 
 
 O dano aumenta em 1d6 no 11º nível e a cada 2 níveis depois dele.
 
-*Base oficial: Fleeing Shriek (kobold, talento 9), com os mesmos números: duas ações, uma vez por hora, 5d6 que crescem do mesmo jeito, salvamento básico de Fortitude contra a mesma CD. Lá a área é uma emanação de 10 pés seguida de um deslocamento. Aqui é um cone, e o empurrão é o da magia Gale Blast.*
-
 ### 13º nível
 
 #### Mizugokoro ◆ · Talento 13
@@ -341,15 +291,11 @@ O dano aumenta em 1d6 no 11º nível e a cada 2 níveis depois dele.
 
 Coração d'Água: você agarra a água do ar como quem agarra um pano e puxa. Se a sua próxima ação for um teste de Atletismo para Desarmar, Empurrar ou Derrubar, essa ação tem distância de 15 pés. Você não recebe nesse teste bônus de item nem bônus de circunstância ligados ao seu corpo, mas, se obtiver uma falha crítica, obtém uma falha.
 
-*Base oficial: Hydraulic Maneuvers (azarketi, talento 13), igual. O nome é o da técnica-base do Jujutsu dos Homens-Peixe.*
-
 #### Redemoinho ◆◆ · Talento 13
 
 `ÁGUA` `CONCENTRAÇÃO` `MANUSEAR` `POVO DO MAR` · **Frequência** uma vez por dia · **Requisitos** há água por perto: o mar, um rio, chuva, um tanque cheio
 
 Você puxa a água em volta e a faz girar. Cada criatura em uma emanação de 10 pés ao seu redor sofre 8d6 de dano contundente, com um salvamento básico de Reflexos contra a sua CD de classe (ou a sua CD de técnica, se for maior). Quem falhar fica caído. Se você estiver dentro de um corpo d'água, a emanação tem 15 pés. O dano aumenta para 11d6 no 17º nível.
-
-*Base oficial: Pummeling Whirlpool (merfolk, talento 13), igual. Na obra, os sirenos mudam o curso das correntes e levantam redemoinhos quando lutam a sério.*
 
 ### 17º nível
 
@@ -363,8 +309,6 @@ O golpe secreto do Karatê dos Homens-Peixe. Você junta um punhado d'água entr
 - **Sucesso.** Metade do dano.
 - **Falha.** Dano total, e a criatura é empurrada 20 pés para longe de você.
 - **Falha crítica.** Dobro do dano. A criatura é empurrada 20 pés e fica caída.
-
-*Base oficial: Doom of Sailors (merfolk, talento 17), com a mesma estrutura: duas ações, uma vez por dia, um alvo, 10d10, metade em sucesso e dobro em falha crítica. Lá o dano é mental, o alcance é de 60 pés e os efeitos extras são de medo.*
 
 ---
 

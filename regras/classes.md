@@ -12,21 +12,21 @@ As classes são as marciais oficiais do Pathfinder, renomeadas. Não se reescrev
 
 ## As classes
 
-| Classe | Base oficial | A fantasia | Na obra |
-|---|---|---|---|
-| **Guerreiro** | Fighter | mestre de armas: espada, lança, clava | Zoro, Mihawk, Vista, Oden |
-| **Lutador** | Monk | artes marciais e posturas | Sanji, Luffy, Sabo, Lucci |
-| **Fanfarrão** | Swashbuckler | esgrima, bravata e estilo | Brook, Cavendish, Buggy |
-| **Brutamontes** | Barbarian | fúria e força bruta | Urouge, Jack, Dorry e Brogy |
-| **Atirador** | Gunslinger | franco-atirador, pistoleiro | Usopp, Yasopp, Izo, Van Augur |
-| **Caçador** | Ranger | caçador de recompensas, rastreador | Zoro no East Blue, Johnny e Yosaku |
-| **Trapaceiro** | Rogue | ladra, espiã, assassino | Nami, agentes da Baroque Works e da CP9 |
-| **Estudioso** | Investigator | plano, dedução, conhecimento | Robin, Law |
-| **Cientista** | Alchemist | remédios, drogas, venenos, bombas | Chopper, Caesar, Queen |
-| **Inventor** | Inventor | ciborgue, armeiro, engenheiro | Franky, Germa 66 |
-| **Comandante** | Commander | bandeira, ordens e táticas | Smoker, Bege, Tsuru |
-| **Guardião** | Guardian | apanha no lugar dos companheiros | Jinbe |
-| **Portador** | Kineticist | a fruta é o estilo de luta | Ace, Crocodile, Enel, Barba Branca |
+| Classe | A fantasia | Na obra |
+|---|---|---|
+| **Guerreiro** | mestre de armas: espada, lança, clava | Zoro, Mihawk, Vista, Oden |
+| **Lutador** | artes marciais e posturas | Sanji, Luffy, Sabo, Lucci |
+| **Fanfarrão** | esgrima, bravata e estilo | Brook, Cavendish, Buggy |
+| **Brutamontes** | fúria e força bruta | Urouge, Jack, Dorry e Brogy |
+| **Atirador** | franco-atirador, pistoleiro | Usopp, Yasopp, Izo, Van Augur |
+| **Caçador** | caçador de recompensas, rastreador | Zoro no East Blue, Johnny e Yosaku |
+| **Trapaceiro** | ladra, espiã, assassino | Nami, agentes da Baroque Works e da CP9 |
+| **Estudioso** | plano, dedução, conhecimento | Robin, Law |
+| **Cientista** | remédios, drogas, venenos, bombas | Chopper, Caesar, Queen |
+| **Inventor** | ciborgue, armeiro, engenheiro | Franky, Germa 66 |
+| **Comandante** | bandeira, ordens e táticas | Smoker, Bege, Tsuru |
+| **Guardião** | apanha no lugar dos companheiros | Jinbe |
+| **Portador** | a fruta é o estilo de luta | Ace, Crocodile, Enel, Barba Branca |
 
 Para um primeiro teste de mesa, bastam seis: Guerreiro, Lutador, Atirador, Trapaceiro, Cientista e Portador.
 
@@ -82,14 +82,14 @@ Quase todo estilo de luta de One Piece já existe como peça oficial de classe. 
 
 Para o personagem que luta só com a fruta existe o Portador, que é o Kineticist oficial com a fruta no lugar do elemento. Todo usuário da mesma fruta tem a mesma trilha fixa. O Portador é quem tira mais dela.
 
-| O que o Portador tem | Como funciona | Base oficial |
-|---|---|---|
-| **Chassi** | Constituição como atributo-chave, 8 PV por nível | Kineticist |
-| **Golpe da Fruta completo** | com 2 ações, soma Constituição ao dano; ganha um dado a mais nos níveis 5, 9, 13 e 17 | Elemental Blast |
-| **Presença** | uma emanação de 10 pés onde as posturas da fruta agem; o tamanho passa a ser ajustável no nível 10 | aura cinética; Aura Shaping |
-| **Concentrar com golpe** | a ação de se recompor depois de uma técnica de esforço já inclui um Golpe da Fruta de 1 ação | Channel Elements |
-| **Passos do portal** | nos níveis 5, 9, 13 e 17, uma melhora à escolha: resistência igual ao nível, efeito extra em acerto crítico, ou efeito na Presença | Gate's Threshold e as junções |
-| **Talentos de classe** | as técnicas extras de cada fruta ("Só para o Portador"), mais os talentos de manipulação: dar forma de arma ao golpe, poupar aliados das áreas, encadear o golpe em vários alvos | Weapon Infusion, Safe Elements, Chain Infusion |
+| O que o Portador tem | Como funciona |
+|---|---|
+| **Chassi** | Constituição como atributo-chave, 8 PV por nível |
+| **Golpe da Fruta completo** | com 2 ações, soma Constituição ao dano; ganha um dado a mais nos níveis 5, 9, 13 e 17 |
+| **Presença** | uma emanação de 10 pés onde as posturas da fruta agem; o tamanho passa a ser ajustável no nível 10 |
+| **Concentrar com golpe** | a ação de se recompor depois de uma técnica de esforço já inclui um Golpe da Fruta de 1 ação |
+| **Passos do portal** | nos níveis 5, 9, 13 e 17, uma melhora à escolha: resistência igual ao nível, efeito extra em acerto crítico, ou efeito na Presença |
+| **Talentos de classe** | as técnicas extras de cada fruta ("Só para o Portador"), mais os talentos de manipulação: dar forma de arma ao golpe, poupar aliados das áreas, encadear o golpe em vários alvos |
 
 - O Portador começa a campanha já com a fruta, e o espaço de Poder dele é a trilha dela.
 - Como ninguém come duas frutas, sai a opção do Kineticist de abrir um segundo elemento.
@@ -120,8 +120,6 @@ A Função quase não mexe em combate. O lugar dela é a viagem, o porto e o com
 | **Carpinteiro** | Força ou Inteligência | Ofícios | Engenharia | Quick Repair | conserta o navio em metade do tempo |
 | **Músico** | Destreza ou Carisma | Atuação | Teatro | Fascinating Performance | uma canção de trabalho dá à tripulação bônus em tarefas longas |
 | **Arqueólogo** | Inteligência ou Sabedoria | Sociedade | História | Multilingual | +1 para Recordar Conhecimento sobre história e povos antigos |
-
-*Base oficial: Cozinheiro, Médico e Músico copiam as biografias oficiais Cook, Field Medic e Entertainer. As outras seguem o mesmo molde, com talentos de perícia oficiais de 1º nível.*
 
 Para ir além da Função com talentos de classe, os arquétipos oficiais são: Marshal (Capitão), Bounty Hunter (Combatente), Scout (Navegador), Trick Driver (Timoneiro), Artillerist (Vigia e artilheiro), Wandering Chef (Cozinheiro), Medic (Médico), Vehicle Mechanic (Carpinteiro), Celebrity (Músico) e Archaeologist (Arqueólogo).
 

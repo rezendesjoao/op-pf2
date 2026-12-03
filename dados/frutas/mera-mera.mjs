@@ -229,7 +229,6 @@ const doPortador = [
     img: "icons/magic/fire/beam-jet-stream-yellow.webp",
     descricao: paragrafos(
       `Um pilar de fogo de 10 pés de largura e 30 de altura, a até 60 pés: cada criatura nele sofre @Damage[(1+floor(@actor.level/3))d8[fire]|options:area-damage]{1d8 de fogo} (+1d8 a cada 3 níveis), com salvamento básico de @Check[reflex|against:class|basic|options:area-effect]{Reflexos}. A área segue queimando, e você pode Sustentar.`,
-      "<em>Base oficial: o impulso Scorching Column.</em>",
     ),
   }),
   tecnicaDoPortador(MERA, {
@@ -242,7 +241,6 @@ const doPortador = [
     descricao: paragrafos(
       "<strong>Acionamento</strong> um inimigo na sua Presença fere você",
       "O inimigo sofre @Damage[(1+floor(@actor.level/4))d8[fire]]{1d8 de fogo} (+1d8 a cada 4 níveis), e você salta metade da sua Velocidade sem ativar reações.",
-      "<em>Base oficial: o impulso Volcanic Escape.</em>",
     ),
   }),
   tecnicaDoPortador(MERA, {
@@ -254,7 +252,6 @@ const doPortador = [
     img: "icons/magic/fire/elemental-fire-humanoid.webp",
     descricao: paragrafos(
       "Um boneco de fogo aparece a até 30 pés. Suas técnicas podem sair dele em vez de você.",
-      "<em>Base oficial: o impulso Crawling Fire.</em>",
     ),
   }),
   tecnicaDoPortador(MERA, {
@@ -266,7 +263,6 @@ const doPortador = [
     img: "icons/magic/fire/flame-burning-campfire-yellow-blue.webp",
     descricao: paragrafos(
       "Aliados na sua Presença ganham +1 de bônus de estado em Reflexos e um Passo grátis por rodada.",
-      "<em>Base oficial: o impulso Kindle Inner Flames.</em>",
     ),
   }),
   tecnicaDoPortador(MERA, {
@@ -278,7 +274,6 @@ const doPortador = [
     img: "icons/magic/fire/explosion-mushroom-nuke-orange.webp",
     descricao: paragrafos(
       `<em>O mar de fogo.</em> Uma @Template[burst|distance:30]{explosão de 30 pés} a até 500 pés: @Damage[13d8[fire]|options:area-damage]{13d8 de fogo}, com salvamento básico de @Check[reflex|against:class|basic|options:area-effect]{Reflexos}. Quem chega a 0 PV vira cinzas.`,
-      "<em>Base oficial: o impulso All Shall End in Flames.</em>",
     ),
   }),
 ];

@@ -72,7 +72,7 @@ const comuns = [
       "<em>O preço de toda Akuma no Mi, igual para todos os usuários.</em>",
       "<strong>Não nada.</strong> Você afunda. Todo teste seu para Nadar é uma falha crítica.",
       `<strong>Sem forças.</strong> Com água parada até a cintura, ou em contato com kairoseki (algemas, rede, a ponta de uma arma encostada no corpo), você não pode usar o Golpe da Fruta nem técnicas, suas posturas de fruta terminam e você fica ${C.enfraquecido(2)}. Um Logia perde a intangibilidade. Os Dons que são só corpo continuam: um homem de borracha segue de borracha debaixo d'água.`,
-      `<strong>Submerso.</strong> Totalmente debaixo d'água você também fica ${C.paralisado}, e valem as regras oficiais de afogamento: o fôlego dura 5 + modificador de Constituição rodadas, e depois vêm os salvamentos de Fortitude.`,
+      `<strong>Submerso.</strong> Totalmente debaixo d'água você também fica ${C.paralisado}, e valem as regras de afogamento: o fôlego dura 5 + modificador de Constituição rodadas, e depois vêm os salvamentos de Fortitude.`,
       "<strong>Fraqueza a kairoseki</strong> igual à metade do seu nível (mínimo 1).",
       "Chuva, respingos e ondas passando não contam. O Haki não é afetado por mar nem por kairoseki.",
       "<em>No Foundry: ligue a opção “Sem forças (mar ou kairoseki)” na ficha. Ela aplica enfraquecido 2, tira o Golpe da Fruta e suspende a intangibilidade. A fraqueza a kairoseki vale contra armas com o traço Kairoseki.</em>",
@@ -106,7 +106,7 @@ const comuns = [
     descricao: paragrafos(
       "<strong>Requisitos</strong> você usou uma técnica de esforço e ainda não se recompôs",
       "Você respira e junta de novo o poder da fruta. Depois de Concentrar, você pode voltar a usar técnicas de Akuma no Mi. Você só usa uma técnica de esforço por rodada; o Golpe da Fruta continua disponível mesmo sem Concentrar.",
-      "<strong>Portador.</strong> Para o Portador, Concentrar é a ação oficial Channel Elements: ela já inclui um Golpe da Fruta de 1 ação.",
+      "<strong>Portador.</strong> Para o Portador, Concentrar é a ação Canalizar Elementos: ela já inclui um Golpe da Fruta de 1 ação.",
     ),
   }),
 ];

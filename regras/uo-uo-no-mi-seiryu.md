@@ -15,16 +15,12 @@ As regras gerais estão em [sistema/akuma-no-mi.md](../sistema/akuma-no-mi.md). 
 
 **Forma de dragão.** Você fica Grande, com Velocidade de 40 pés, visão no escuro e faro de 60 pés. Não usa armas nem ações de manusear, e o equipamento se funde ao corpo e continua valendo. No começo é um dragão jovem, que só sai do chão pelas próprias nuvens.
 
-*Base oficial: Werecreature Dedication (Toughness e troca de forma), a magia dragon form (sentidos e tamanho) e Dragon Disciple Dedication (resistência igual à metade do nível ao elemento do dragão).*
-
 ## Golpe da Fruta: Ryuga e Ryubi
 
 Na forma de dragão e na híbrida, você tem dois ataques desarmados:
 
 - **Ryuga**, as presas: 1d12 de dano perfurante.
 - **Ryubi**, a cauda: 1d12 de dano contundente, com alcance de 10 pés.
-
-*Base oficial: os ataques da magia dragon form, com o dado do rank SS no lugar da tabela do Werecreature.*
 
 ## A trilha
 
@@ -49,15 +45,11 @@ Você cria nuvens de chamas sólidas: um caminho de até 30 pés de comprimento,
 
 Na forma de dragão, você se move pelo ar com a sua Velocidade, desde que termine o turno sobre uma nuvem ou no chão.
 
-*Base oficial: Stepping Stones (impulso 1), para o caminho, e a magia de qi Wind Jump, para o voo que precisa de onde pousar.*
-
 ### Kaifu ◆◆ · nível 4
 
 `AKUMA` `AR`
 
 Lâminas de vento cortam uma linha de 180 pés. Cada criatura sofre 3d12 de dano cortante, com salvamento básico de Reflexos. As lâminas ficam girando no último quadrado até o fim do seu próximo turno. No seu próximo turno, com ◆, você as traz de volta pela mesma linha, com o mesmo efeito. O dano aumenta em 1d12 a cada dois níveis (6d12 no nível 10, 11d12 no 20).
-
-*Base oficial: Aerial Boomerang (impulso 1), que usa os mesmos dados em d4, numa linha de 60 pés.*
 
 ### Boro Breath ◆◆ · nível 6
 
@@ -65,23 +57,17 @@ Lâminas de vento cortam uma linha de 180 pés. Cada criatura sofre 3d12 de dano
 
 O sopro de calor. Uma linha de 180 pés, ou um cone de 90 pés. Cada criatura sofre 5d12 de fogo, com salvamento básico de Reflexos, e em falha crítica pega fogo: 2d12 de dano persistente de fogo. O sopro ignora a Dureza de objetos, navios e construções. O dano aumenta em 1d12 a cada dois níveis (7d12 no nível 10, 12d12 no 20).
 
-*Base oficial: Blazing Wave (impulso 4) para os dados. Para a escala: no nível 19, o Boro Breath causa 11d12 (71 em média), o mesmo que o sopro de um dragão ancião oficial de nível 19 (20d6, 70 em média), numa linha três vezes mais longa.*
-
 ### Tenrai ◆◆◆ · nível 8
 
 `AKUMA` `ELETRICIDADE` `ESFORÇO`
 
 Um raio cai numa explosão de 60 pés a até 180 pés. Cada criatura sofre 3d12 de eletricidade e 1d12 de dano sônico, com salvamento básico de Reflexos. Quem falhar fica ensurdecido até o fim do próprio turno seguinte, ou por 1 minuto em falha crítica. Quem usa armadura de metal sofre -1 no salvamento. A eletricidade aumenta em 1d12 a cada três níveis (7d12 no nível 20).
 
-*Base oficial: Storm Spiral (impulso 8), com o triplo da área.*
-
 ### Joryu · nível 10
 
 A forma de dragão passa a ser **Enorme**. As Presas ganham alcance de 15 pés. Você ganha Velocidade de voo de 100 pés e não precisa mais das nuvens para ficar no ar.
 
 Você também ganha a **Presença Aterradora**: uma emanação de 90 pés enquanto estiver na forma de dragão. Uma criatura que entra nela pela primeira vez faz um salvamento de Vontade contra a sua CD de classe: fica amedrontada 1 em um sucesso, amedrontada 2 em uma falha e amedrontada 4 em uma falha crítica. Depois disso, fica imune por 1 minuto.
-
-*Base oficial: a magia dragon form elevada (tamanho Enorme e voo) e a habilidade Frightful Presence dos dragões oficiais.*
 
 ### Tatsumaki ◆◆◆ · nível 12
 
@@ -96,13 +82,9 @@ A até 500 pés, nasce um tornado de 45 pés de raio e 80 de altura. Cada criatu
 
 Você pode Sustentar o tornado por até 1 minuto. Cada vez que Sustenta, ele anda 30 pés em linha reta e repete o efeito em quem estiver na nova área. Navios dentro dele são erguidos como as criaturas.
 
-*Base oficial: a magia whirlwind (magia de nível 8), que tem 15 pés de raio e causa 5d10.*
-
 ### Jinju-gata · nível 14
 
 Três Formas passa a incluir a **forma híbrida**: Grande, com mãos. Nela você usa armas e ações de manusear, mantém as Presas, a Cauda e o Couro do Seiryu igual ao nível, e voa a 60 pés. Seus Golpes com armas ganham 5 pés de alcance. Ao rolar iniciativa, você pode assumir a forma híbrida como ação livre.
-
-*Base oficial: Rapid Hybridization (Werecreature 14) e Dragon Transformation (barbarian 16).*
 
 ### Kaen Daiko ◆◆ · nível 16
 
@@ -112,13 +94,9 @@ Três Formas passa a incluir a **forma híbrida**: Grande, com mãos. Nela você
 
 O seu corpo vira um dragão de chamas por 1 minuto. Uma emanação de 30 pés queima em volta de você: quem entra nela ou começa o turno nela sofre 4d12 de fogo, com salvamento básico de Reflexos, e objetos e construções dentro dela sofrem o dano sem contar a Dureza. Você fica imune a fogo, e os seus ataques naturais e de arma causam 2d12 de fogo a mais. Depois que a postura termina, você não pode usá-la de novo por 10 minutos.
 
-*Base oficial: a aura Dragon Heat dos dragões anciões oficiais (4d6 em 10 pés) e a magia fiery body.*
-
 ### Shima Ukashi · nível 18
 
 Um poder de cena, fora do combate. Com 1 minuto de concentração, as suas nuvens de chamas erguem um navio, uma construção ou um pedaço de ilha em que você esteja tocando, de qualquer tamanho, e o carregam pelo ar na velocidade de um navio. Se você ficar inconsciente, tudo cai.
-
-*Base oficial: técnica nova. A obra mostra Kaido carregando Onigashima pelo céu.*
 
 ### Shoryu: Kaen Hakke ◆◆◆ · nível 20
 
@@ -127,8 +105,6 @@ Um poder de cena, fora do combate. Com 1 minuto de concentração, as suas nuven
 **Requisito** Kaen Daiko está ativa.
 
 O Dragão Ascendente. Você voa até 200 pés em linha reta. Cada criatura numa faixa de 30 pés de largura ao longo do caminho sofre 15d12 de fogo, com salvamento básico de Reflexos. A Kaen Daiko termina.
-
-*Base oficial: All Shall End in Flames (impulso 18), que causa 15d6 no nível 20.*
 
 ## Fusão: Ryuketsu
 

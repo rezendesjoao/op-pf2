@@ -48,35 +48,35 @@ const IMG = {
 /* -------------------------------------------- */
 
 const ARQUETIPOS = [
-  ["Arte do Clima — Kineticist", "Kineticist Dedication"],
-  ["Engenhocas — Unexpected Sharpshooter", "Unexpected Sharpshooter Dedication"],
+  ["Arte do Clima — Cineticista", "Kineticist Dedication"],
+  ["Engenhocas — Atirador Improvável", "Unexpected Sharpshooter Dedication"],
   ["Ciborgue — Inventor", "Inventor Dedication"],
-  ["Ciborgue — Sterling Dynamo", "Sterling Dynamo Dedication"],
-  ["Luta de Rua — Wrestler", "Wrestler Dedication"],
-  ["Luta de Rua — Martial Artist", "Martial Artist Dedication"],
-  ["Rokushiki — Monk", "Monk Dedication"],
-  ["Médico de bordo — Medic", "Medic Dedication"],
-  ["Líder nato — Marshal", "Marshal Dedication"],
-  ["Abordagem de navio — Pirate", "Pirate Dedication"],
-  ["Espada e punho — Spirit Warrior", "Spirit Warrior Dedication"],
-  ["Caçador de recompensas — Bounty Hunter", "Bounty Hunter Dedication"],
-  ["Batedor — Scout", "Scout Dedication"],
-  ["Piloto — Trick Driver", "Trick Driver Dedication"],
-  ["Artilheiro — Artillerist", "Artillerist Dedication"],
-  ["Cozinheiro andarilho — Wandering Chef", "Wandering Chef Dedication"],
-  ["Mecânico — Vehicle Mechanic", "Vehicle Mechanic Dedication"],
-  ["Celebridade — Celebrity", "Celebrity Dedication"],
-  ["Arqueólogo — Archaeologist", "Archaeologist Dedication"],
-  ["Segunda arte: Guerreiro — Fighter", "Fighter Dedication"],
-  ["Segunda arte: Fanfarrão — Swashbuckler", "Swashbuckler Dedication"],
-  ["Segunda arte: Brutamontes — Barbarian", "Barbarian Dedication"],
-  ["Segunda arte: Atirador — Gunslinger", "Gunslinger Dedication"],
-  ["Segunda arte: Caçador — Ranger", "Ranger Dedication"],
-  ["Segunda arte: Trapaceiro — Rogue", "Rogue Dedication"],
-  ["Segunda arte: Estudioso — Investigator", "Investigator Dedication"],
-  ["Segunda arte: Cientista — Alchemist", "Alchemist Dedication"],
-  ["Segunda arte: Comandante — Commander", "Commander Dedication"],
-  ["Segunda arte: Guardião — Guardian", "Guardian Dedication"],
+  ["Ciborgue — Dínamo Sterling", "Sterling Dynamo Dedication"],
+  ["Luta de Rua — Lutador de Luta Livre", "Wrestler Dedication"],
+  ["Luta de Rua — Artista Marcial", "Martial Artist Dedication"],
+  ["Rokushiki — Monge", "Monk Dedication"],
+  ["Médico de bordo — Médico", "Medic Dedication"],
+  ["Líder nato — Marechal", "Marshal Dedication"],
+  ["Abordagem de navio — Pirata", "Pirate Dedication"],
+  ["Espada e punho — Guerreiro Espiritual", "Spirit Warrior Dedication"],
+  ["Caçador de recompensas", "Bounty Hunter Dedication"],
+  ["Batedor", "Scout Dedication"],
+  ["Piloto — Piloto de Manobras", "Trick Driver Dedication"],
+  ["Artilheiro", "Artillerist Dedication"],
+  ["Cozinheiro andarilho — Chef Errante", "Wandering Chef Dedication"],
+  ["Mecânico — Mecânico de Veículos", "Vehicle Mechanic Dedication"],
+  ["Celebridade", "Celebrity Dedication"],
+  ["Arqueólogo", "Archaeologist Dedication"],
+  ["Segunda arte: Guerreiro", "Fighter Dedication"],
+  ["Segunda arte: Fanfarrão", "Swashbuckler Dedication"],
+  ["Segunda arte: Brutamontes", "Barbarian Dedication"],
+  ["Segunda arte: Atirador", "Gunslinger Dedication"],
+  ["Segunda arte: Caçador", "Ranger Dedication"],
+  ["Segunda arte: Trapaceiro", "Rogue Dedication"],
+  ["Segunda arte: Estudioso", "Investigator Dedication"],
+  ["Segunda arte: Cientista", "Alchemist Dedication"],
+  ["Segunda arte: Comandante", "Commander Dedication"],
+  ["Segunda arte: Guardião", "Guardian Dedication"],
 ];
 
 const entradas = [
@@ -107,8 +107,8 @@ const entradas = [
     img: "icons/skills/melee/drill-heavy-earth.webp",
     descricao: paragrafos(
       "<em>O caminho de quem não comeu uma Akuma no Mi e aposta em engenho ou numa segunda arte: ciborgue, Clima-Tact, engenhocas, Rokushiki.</em>",
-      "Funciona como a variante oficial Free Archetype: você escolhe um arquétipo oficial, recebe a dedicação dele já no 1º nível e, em cada nível par, o espaço de Poder recebe um talento desse arquétipo.",
-      "<ul><li><strong>Arte do Clima</strong> (Nami): impulsos de ar e água do Kineticist, que exigem o Clima-Tact na mão.</li><li><strong>Engenhocas</strong> (Usopp): Unexpected Sharpshooter, munição alquímica e dials.</li><li><strong>Ciborgue</strong> (Kuma, Queen): arquétipo do Inventor ou Sterling Dynamo.</li><li><strong>Luta de Rua</strong> (Franky): Wrestler ou Martial Artist.</li><li><strong>Rokushiki</strong> (CP9, oficiais da Marinha): seis técnicas, uma por talento, nas peças do Monk: Qi Rush (Soru), Wind Jump (Geppo), Ironblood Stance (Tekkai), Wild Winds Stance (Rankyaku), Deflect Projectile (Kami-e) e Qi Blast (Rokuogan).</li><li><strong>Médico de bordo</strong> (Chopper, Law): Medic.</li><li><strong>Líder nato</strong> (capitães e oficiais): Marshal.</li></ul>",
+      "Funciona como a variante Arquétipo Livre: você escolhe um arquétipo, recebe a dedicação dele já no 1º nível e, em cada nível par, o espaço de Poder recebe um talento desse arquétipo.",
+      "<ul><li><strong>Arte do Clima</strong> (Nami): impulsos de ar e água do Cineticista, que exigem o Clima-Tact na mão.</li><li><strong>Engenhocas</strong> (Usopp): Atirador Improvável, munição alquímica e dials.</li><li><strong>Ciborgue</strong> (Kuma, Queen): arquétipo do Inventor ou Dínamo Sterling.</li><li><strong>Luta de Rua</strong> (Franky): Lutador de Luta Livre ou Artista Marcial.</li><li><strong>Rokushiki</strong> (CP9, oficiais da Marinha): seis técnicas, uma por talento, nas peças do Monge: Ímpeto de Qi (Soru), Salto do Vento (Geppo), Postura do Sangue de Ferro (Tekkai), Postura dos Ventos Selvagens (Rankyaku), Desviar Projétil (Kami-e) e Rajada de Qi (Rokuogan).</li><li><strong>Médico de bordo</strong> (Chopper, Law): Médico.</li><li><strong>Líder nato</strong> (capitães e oficiais): Marechal.</li></ul>",
       "Você tem Haki básico: três talentos, nos níveis 9, 13 e 17.",
       "<em>No Foundry: ao pôr este talento na ficha, escolha o arquétipo; a dedicação entra junto.</em>",
     ),
@@ -154,7 +154,7 @@ const talentosDeGarra = [
     nome: "Corpo Forjado no Treino",
     img: "icons/magic/control/buff-strength-muscle-damage-orange.webp",
     descricao: paragrafos(
-      "Seus Pontos de Vida máximos aumentam em um valor igual ao seu nível. Não se acumula com o talento geral Toughness.",
+      "Seus Pontos de Vida máximos aumentam em um valor igual ao seu nível. Não se acumula com o talento geral Vitalidade.",
     ),
     regras: [
       {
@@ -171,7 +171,7 @@ const talentosDeGarra = [
     nome: "Come, Dorme e Sara",
     img: "icons/consumables/fruit/apple-ripe-red.webp",
     descricao: paragrafos(
-      "Você recupera o dobro de Pontos de Vida ao descansar. Quando obtém um sucesso em um salvamento de Fortitude contra uma doença ou um veneno em andamento, você reduz o estágio em 2, ou em 1 se for um veneno virulento; em um sucesso crítico, reduz em 3, ou em 2 se for virulento. Não se acumula com o talento geral Fast Recovery.",
+      "Você recupera o dobro de Pontos de Vida ao descansar. Quando obtém um sucesso em um salvamento de Fortitude contra uma doença ou um veneno em andamento, você reduz o estágio em 2, ou em 1 se for um veneno virulento; em um sucesso crítico, reduz em 3, ou em 2 se for virulento. Não se acumula com o talento geral Recuperação Rápida.",
     ),
     regras: [
       {
@@ -227,7 +227,7 @@ const talentosDeHaki = [
     descricao: paragrafos(
       "<em>Busoshoku, básico. Um dos dois talentos do Despertar.</em>",
       "Seus Golpes e suas técnicas físicas atravessam a intangibilidade de um Logia e ignoram as imunidades de corpo de uma Akuma no Mi. A resistência de couro de uma Zoan continua valendo: só o Ryuo passa por ela.",
-      "Ao despertar, você ganha a Reserva de Haki, com 1 ponto. Ela usa as regras de pontos de foco: Recuperar o Fôlego (Refocus) leva 10 minutos e devolve 1 ponto. Matoi é passivo e continua funcionando com a Reserva zerada.",
+      "Ao despertar, você ganha a Reserva de Haki, com 1 ponto. Ela usa as regras de pontos de foco: Recuperar o Fôlego leva 10 minutos e devolve 1 ponto. Matoi é passivo e continua funcionando com a Reserva zerada.",
     ),
     regras: [{ key: "RollOption", domain: "all", option: "haki:matoi" }, RESERVA_DO_DESPERTAR],
   }),
@@ -318,7 +318,7 @@ const talentosDeHaki = [
     descricao: paragrafos(
       "<em>Kenbunshoku, básico. Um dos dois talentos do Despertar.</em>",
       "Você sente criaturas vivas a até 30 pés como sentido impreciso, mesmo atrás de paredes ou invisíveis.",
-      "Ao despertar, você ganha a Reserva de Haki, com 1 ponto. Ela usa as regras de pontos de foco: Recuperar o Fôlego (Refocus) leva 10 minutos e devolve 1 ponto. Kehai é passivo e continua funcionando com a Reserva zerada.",
+      "Ao despertar, você ganha a Reserva de Haki, com 1 ponto. Ela usa as regras de pontos de foco: Recuperar o Fôlego leva 10 minutos e devolve 1 ponto. Kehai é passivo e continua funcionando com a Reserva zerada.",
     ),
     regras: [
       { key: "Sense", selector: "lifesense", acuity: "imprecise", range: 30, predicate: [{ not: "feat:shikaku-nashi" }] },

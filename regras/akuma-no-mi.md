@@ -40,8 +40,6 @@ As frutas já detalhadas estão na pasta [frutas](../frutas/): [Mera Mera no Mi]
 - **Fraqueza a kairoseki** igual à metade do seu nível (mínimo 1).
 - Chuva, respingos e ondas passando não contam. O Haki não é afetado por mar nem por kairoseki.
 
-*Base oficial: o arquétipo Werecreature cobra uma fraqueza a prata igual à metade do nível em troca de uma dedicação mais forte que o normal.*
-
 ### Imunidades da obra
 
 Se a obra mostra que o usuário é imune a alguma coisa, o Dom dá a imunidade, sem meio-termo.
@@ -134,19 +132,19 @@ Toda Zoan começa com o talento Toughness, a ação Três Formas e os ataques na
 
 A trilha de uma Zoan comum é quase toda oficial:
 
-| Nível | Técnica | Base oficial (arquétipo Werecreature) |
-|---|---|---|
-| ao comer | Toughness; Três Formas; ataques e Velocidade pela tabela do bicho | Werecreature Dedication |
-| 2 | visão na penumbra e faro de 30 pés nas formas | Feral Senses |
-| 4 | +10 pés de Velocidade na forma animal | Animal Fleetness |
-| 6 | o talento do bicho: o lobo causa dano extra em bando, o tigre apavora depois de um crítico, o urso agarra, o crocodilo rola a presa | Pack Attack, Fearful Symmetry, Bear Hug, Death Roll |
-| 8 | ao trocar de forma, recupera 1d6 PV a cada 2 níveis, uma vez por hora | Feral Mending |
-| 10 | a forma animal cresce, com o efeito da magia *enlarge* | Dire Growth |
-| 12 | ao chegar a 0 PV, estabiliza na hora | Undying Beast |
-| 14 | assume a forma híbrida ao rolar iniciativa | Rapid Hybridization |
-| 16 | cura acelerada 5 nas formas | Force of Nature |
-| 18 | Despertar: forma híbrida Grande e cura maior | novo |
-| 20 | resistência a dano cortante igual à metade do nível | Scarred Hide |
+| Nível | Técnica |
+|---|---|
+| ao comer | Toughness; Três Formas; ataques e Velocidade pela tabela do bicho |
+| 2 | visão na penumbra e faro de 30 pés nas formas |
+| 4 | +10 pés de Velocidade na forma animal |
+| 6 | o talento do bicho: o lobo causa dano extra em bando, o tigre apavora depois de um crítico, o urso agarra, o crocodilo rola a presa |
+| 8 | ao trocar de forma, recupera 1d6 PV a cada 2 níveis, uma vez por hora |
+| 10 | a forma animal cresce, com o efeito da magia *enlarge* |
+| 12 | ao chegar a 0 PV, estabiliza na hora |
+| 14 | assume a forma híbrida ao rolar iniciativa |
+| 16 | cura acelerada 5 nas formas |
+| 18 | Despertar: forma híbrida Grande e cura maior |
+| 20 | resistência a dano cortante igual à metade do nível |
 
 Para bichos que a tabela do Werecreature não tem, usa-se a tabela do Instinto Animal do Barbarian. As Zoans Antigas usam os ataques da magia *dinosaur form*. As Míticas somam uma segunda fonte de poder e têm trilha própria, como a do [Seiryu](../frutas/uo-uo-no-mi-seiryu.md).
 
@@ -176,8 +174,6 @@ A partir do nível 8, os Golpes de arma e os ataques desarmados do usuário caus
 - **Fruta de elemento:** o dado é do elemento. Um espadachim que comeu a Mera Mera passa a cortar com fogo, e o Ryusoken do Sabo queima.
 - **Fruta de corpo:** o dado é do dano físico do corpo, contundente na Gomu Gomu, cortante na Supa Supa.
 - **Zoan:** vale nas formas híbrida e animal, com o tipo de dano do ataque natural.
-
-*Base oficial: a runa de propriedade flaming, um item de 8º nível, soma 1d6 de fogo a cada golpe da arma. Como o cenário não tem runas, a Fusão ocupa esse lugar.*
 
 ## Comer no meio da campanha
 

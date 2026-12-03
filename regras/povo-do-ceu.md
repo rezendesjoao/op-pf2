@@ -26,13 +26,9 @@ O céu deu a eles duas coisas que o Mar Azul não tem. A primeira são os dials,
 
 Como em qualquer ancestralidade do Pathfinder, você pode trocar as melhorias listadas por duas melhorias livres.
 
-*Base oficial: o chassi é o das ancestralidades oficiais de uma melhoria fixa e uma livre, sem falha, com uma habilidade de base: o Goloma (Sabedoria e Livre, 8 PV), o Strix e o Tengu (Destreza e Livre).*
-
 ### Pulmões do Céu
 
 Você nasceu onde o ar é ralo. Você prende a respiração por 25 vezes mais tempo que o normal, e o ar rarefeito das grandes altitudes não incomoda você. Você recebe +1 de bônus de circunstância em salvamentos contra ameaças inaladas, como gases e venenos de inalação, e um sucesso nesses salvamentos vira sucesso crítico.
-
-*Base oficial: o talento geral [Breath Control](https://pf2.d20pfsrd.com/feat/breath-control/), igual. O texto oficial fala de respirar em ar perigoso ou rarefeito.*
 
 ### Cria dos Dials
 
@@ -47,8 +43,6 @@ Na sua casa o fogão, a lâmpada e o brinquedo eram conchas. Você tem **acesso*
 | **Breath** | vento | soprar uma brisa constante: encher uma vela pequena, empurrar um bote |
 
 Um dial doméstico é ferramenta: não causa dano nem impõe condição. Os dials de combate vêm do talento Dial de Combate. A lista completa, com preços, fica para o capítulo de tesouro.
-
-*Base oficial: o acesso a itens incomuns da própria cultura é o que os talentos de familiaridade com armas dão (por exemplo, [Elven Weapon Familiarity](https://pf2.d20pfsrd.com/feat/elven-weapon-familiarity/)). O dial de presente é um item de utilidade, do nível de uma lanterna.*
 
 ### Asas
 
@@ -108,21 +102,15 @@ Você é do povo que transformou conchas em civilização. Mexer em dial, para v
 
 Você fica treinado em Ofícios (se já for treinado, escolhe outra perícia). Você pode Consertar um item sem o kit de reparos, improvisando com o que tiver, sem sofrer a penalidade por isso, e recebe +1 de bônus de circunstância em testes de Ofícios para Consertar quando tem o kit. Você começa o jogo com dois dials domésticos em vez de um.
 
-*Base oficial: [Tinkering Fingers](https://pf2.d20pfsrd.com/feat/tinkering-fingers/) (ratfolk, talento 1), igual. O segundo dial é um extra de utilidade.*
-
 ### Shandia
 
 Cada tatuagem sua é uma história de guerra, e a sua gente não sabe o que é parar. Você recebe **10 Pontos de Vida** da ancestralidade em vez de 8, e ganha o talento geral Diehard: você só morre ao chegar a morrendo 5, em vez de morrendo 4.
-
-*Base oficial: a herança Hold-Scarred Orc, que soma 2 PV de ancestralidade e dá Diehard a uma comunidade de tatuagens e cicatrizes rituais. Diehard é o mesmo talento que aparece em [haki.md](../sistema/haki.md) como Nada Aconteceu.*
 
 ### Birkano
 
 Em Birka, criança aprendia a ficar quieta e escutar: o passo atrás da parede, a respiração no escuro, a intenção antes do golpe. Ainda não é Mantra, mas é o caminho.
 
 Você recebe +2 de bônus de circunstância ao usar Procurar (Seek) para achar criaturas escondidas ou não detectadas a até 30 pés de você. Quando você mira uma criatura oculta ou escondida, a CD do teste simples cai para 3 no caso de uma criatura oculta, e para 9 no de uma escondida.
-
-*Base oficial: Keen Eyes, a habilidade de base do Halfling, igual. A herança Murkeyed Azarketi entrega a metade dos testes simples.*
 
 ---
 
@@ -165,15 +153,11 @@ Você carrega um dial de combate escondido na palma, debaixo de uma luva ou de u
 
 **Especial** Se o dial se perder ou quebrar, você arranja outro na próxima vez que passar um dia de folga num porto. O Axe é raro até no céu: combine com o Mestre.
 
-*Base oficial: Tengu Feather Fan (tengu, talento 5) é o precedente do formato: um talento de ancestralidade que dá um item pessoal de uso limitado, repõe o item perdido e cresce com talentos seguintes até um teto de três. Os números de área são os de [Kobold Breath](https://pf2.d20pfsrd.com/feat/kobold-breath/) (kobold, talento 1): cone de 15 pés ou linha de 30, um dado a cada dois níveis, salvamento básico contra a CD de classe. Lá o dado é d4 e o sopro volta em 1d4 rodadas. Aqui o dado é maior e o dial só volta em 10 minutos, como manda a obra: dial vazio precisa ser enchido de novo.*
-
 #### Guerrilheiro de Upper Yard · Talento 1
 
 `POVO DO CÉU`
 
 Você aprendeu a guerra do jeito shandia, na mata fechada e sem ser visto. Você fica treinado em Furtividade (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Terrain Stalker para vegetação rasteira.
-
-*Base oficial: a herança Stalker Minotaur, que dá o mesmo par de perícia e talento de perícia.*
 
 #### Saber do Céu · Talento 1
 
@@ -181,23 +165,17 @@ Você aprendeu a guerra do jeito shandia, na mata fechada e sem ser visto. Você
 
 Você sabe que nuvem aguenta peso e que nuvem engole, e desmonta um dial de olhos fechados. Você fica treinado em Ofícios e em Sobrevivência. Se já ficaria treinado em uma delas pela biografia ou pela classe, escolhe outra perícia no lugar. Você também fica treinado em Saber das Ilhas do Céu.
 
-*Base oficial: os talentos de saber das ancestralidades oficiais, como [Catfolk Lore](https://pf2.d20pfsrd.com/feat/catfolk-lore/): duas perícias e um Saber.*
-
 #### Shooter · Talento 1
 
 `DIAL` `POVO DO CÉU`
 
 Você calça os Shooters, os patins de guerra dos shandias, com um Breath Dial em cada calcanhar. Enquanto estiver com eles, sua Velocidade aumenta em 5 pés.
 
-*Base oficial: [Nimble Elf](https://pf2.d20pfsrd.com/feat/nimble-elf/) (elfo, talento 1), igual.*
-
 #### Sino de Ouro ↺ · Talento 1
 
 `POVO DO CÉU` · **Frequência** uma vez por hora · **Gatilho** você faz um teste de perícia que exige 3 ações ou menos
 
 Os antepassados seguem o som do sino de volta para casa, e de vez em quando seguram a sua mão. Você recebe +2 de bônus de estado no teste que serviu de gatilho.
-
-*Base oficial: Community Knowledge (kashrishi, talento 1), igual: lá o personagem ouve o eco dos antepassados e da comunidade. Nanite Surge (android, talento 1) tem os mesmos números. Aqui não há magia nenhuma, só fé.*
 
 ### 5º nível
 
@@ -207,15 +185,11 @@ Os antepassados seguem o som do sino de volta para casa, e de vez em quando segu
 
 Você ouve a luta chegar antes dos outros. Você recebe +2 de bônus de circunstância em testes de Percepção feitos como rolagem de iniciativa. Além disso, se a sua iniciativa empatar com a de um oponente, você age primeiro.
 
-*Base oficial: [Elven Instincts](https://pf2.d20pfsrd.com/feat/elven-instincts/) (elfo, talento 5), igual.*
-
 #### Segundo Dial · Talento 5
 
 `DIAL` `POVO DO CÉU` · **Pré-requisito** Dial de Combate
 
 Você passa a carregar dois dials de combate, do mesmo tipo ou de tipos diferentes. Cada um se esvazia por conta própria, e os mesmos 10 minutos recarregam os dois, se as fontes estiverem à mão.
-
-*Base oficial: Wind God's Fan (tengu, talento 9), que dá ao leque uma ativação a mais.*
 
 ### 9º nível
 
@@ -227,8 +201,6 @@ Você tem um Jet Dial, o parente raro e violento do Breath, preso à cintura ou 
 
 O Jet Dial não conta para o limite de dials de combate.
 
-*Base oficial: Plane-Stepping Dash (Jotunborn, talento 1), que dá uma vez por dia um deslocamento que não ativa reações e um bônus de estado na Velocidade. Aqui o talento é de 9º nível, e por isso volta a cada 10 minutos.*
-
 ### 13º nível
 
 #### Terceiro Dial · Talento 13
@@ -236,8 +208,6 @@ O Jet Dial não conta para o limite de dials de combate.
 `DIAL` `POVO DO CÉU` · **Pré-requisito** Segundo Dial
 
 Você passa a carregar três dials de combate. Ninguém leva mais de três prontos ao mesmo tempo, não importa de onde venham.
-
-*Base oficial: Thunder God's Fan (tengu, talento 13), a terceira ativação do leque, e o teto de três ativações que o próprio leque impõe.*
 
 ### 17º nível
 
@@ -259,8 +229,6 @@ O dial proibido. Ele devolve dez vezes tudo o que guardou, e cobra de quem apert
 - **Terceiro uso do dia.** Como o segundo. Depois disso, se ainda estiver de pé, você cai a 0 PV e fica morrendo.
 
 O Reject se enche sozinho, de cada pancada, queda e passo seu: 10 minutos depois de disparado, está cheio de novo. Ele não conta para o limite de dials de combate.
-
-*Base oficial: Doom of Sailors (merfolk, talento 17), com a mesma estrutura: duas ações, um alvo, 10d10, metade em sucesso e dobro em falha crítica. O coice é próprio deste homebrew e vem da obra: Wyper usou o Reject três vezes, saiu ileso da primeira, exausto da segunda e quase morto da terceira.*
 
 ---
 

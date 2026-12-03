@@ -12,6 +12,7 @@ import { conferirCompendios, construirCompendios } from "./construtor.mjs";
 import { filtrarNavegadorDeTalentos, instalarSecoesPorPersonagem, ocultarOficiaisDoSeletor } from "./restricoes.mjs";
 import { instalarFicha, removerPericiasDeMagia, trocarTextos, trocarTextosDaFicha } from "./ficha.mjs";
 import { instalarBelly, trocarTextosDeBelly } from "./belly.mjs";
+import { atualizarTextosDasFichas } from "./fichas.mjs";
 
 Hooks.once("init", () => {
   registrarConfiguracoes();
@@ -39,7 +40,7 @@ Hooks.once("setup", () => {
 
 Hooks.once("ready", async () => {
   const modulo = game.modules.get(MODULO);
-  modulo.api = { construirCompendios, aplicarConfiguracao, desfazerConfiguracao, idDe, uuid };
+  modulo.api = { construirCompendios, aplicarConfiguracao, desfazerConfiguracao, atualizarTextosDasFichas, idDe, uuid };
 
   if (game.settings.get(MODULO, "restringirOpcoes")) {
     ocultarOficiaisDoSeletor();

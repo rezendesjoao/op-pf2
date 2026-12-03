@@ -55,26 +55,26 @@ São treze. Os sete básicos estão ao alcance de todos; os seis avançados são
 
 ### Armamento (Busoshoku)
 
-| Talento | Faixa | Nível | Custo | O que faz (rascunho) | Base oficial |
-|---|---|---|---|---|---|
-| **Matoi** (Revestimento) | básico | despertar | passivo | seus Golpes e suas técnicas físicas atravessam a intangibilidade do Logia e ignoram as imunidades de corpo de uma Akuma no Mi | regra do cenário |
-| **Koka** (Endurecimento) | básico | 6 | ◆, 1 ponto | faça um Golpe, ou uma atividade de Golpes de 1 ação, como a Rajada de Golpes: +1 de bônus de estado no ataque e +1d6 de dano. São 2d6 a partir do nível 9 e 3d6 a partir do 17 | Inner Upheaval (monk), mesmos números |
-| **Koka: Zenshin** (Corpo Endurecido) | básico | 8 | ↺, 1 ponto | resistência ao dano físico de um golpe igual a 2 + nível | reação do Champion |
-| **Ryuo** (Emissão) | avançado | 12 | passivo, e ◆ a ◆◆◆ por 1 ponto | Passivo: seus Golpes ignoram a resistência de Zoan e as outras resistências físicas que venham de fruta. Ativo: um cone de força de 15, 30 ou 60 pés conforme as ações gastas (5d6, 6d6 ou 7d6 no nível 12, +1d6 a cada dois níveis), que empurra quem falhar em Fortitude | Qi Blast (monk; o antigo Ki Blast), mesmos números |
-| **Naibu Hakai** (Destruição Interna) | avançado | 16 | ◆◆, 1 ponto | um Golpe corpo a corpo que ignora toda resistência e toda Dureza. Se acertar, causa 4d6 a mais, e o alvo faz Fortitude: atordoado 1 em falha, atordoado 3 em falha crítica | Quivering Palm (monk 16), sem o efeito de morte |
-| **Busoshoku: Kiwami** (Armamento Supremo) | avançado | 20 | passivo | todos os seus Golpes ignoram 10 pontos de qualquer resistência | novo |
+| Talento | Faixa | Nível | Custo | O que faz (rascunho) |
+|---|---|---|---|---|
+| **Matoi** (Revestimento) | básico | despertar | passivo | seus Golpes e suas técnicas físicas atravessam a intangibilidade do Logia e ignoram as imunidades de corpo de uma Akuma no Mi |
+| **Koka** (Endurecimento) | básico | 6 | ◆, 1 ponto | faça um Golpe, ou uma atividade de Golpes de 1 ação, como a Rajada de Golpes: +1 de bônus de estado no ataque e +1d6 de dano. São 2d6 a partir do nível 9 e 3d6 a partir do 17 |
+| **Koka: Zenshin** (Corpo Endurecido) | básico | 8 | ↺, 1 ponto | resistência ao dano físico de um golpe igual a 2 + nível |
+| **Ryuo** (Emissão) | avançado | 12 | passivo, e ◆ a ◆◆◆ por 1 ponto | Passivo: seus Golpes ignoram a resistência de Zoan e as outras resistências físicas que venham de fruta. Ativo: um cone de força de 15, 30 ou 60 pés conforme as ações gastas (5d6, 6d6 ou 7d6 no nível 12, +1d6 a cada dois níveis), que empurra quem falhar em Fortitude |
+| **Naibu Hakai** (Destruição Interna) | avançado | 16 | ◆◆, 1 ponto | um Golpe corpo a corpo que ignora toda resistência e toda Dureza. Se acertar, causa 4d6 a mais, e o alvo faz Fortitude: atordoado 1 em falha, atordoado 3 em falha crítica |
+| **Busoshoku: Kiwami** (Armamento Supremo) | avançado | 20 | passivo | todos os seus Golpes ignoram 10 pontos de qualquer resistência |
 
 ### Observação (Kenbunshoku)
 
-| Talento | Faixa | Nível | Custo | O que faz (rascunho) | Base oficial |
-|---|---|---|---|---|---|
-| **Kehai** (Presença) | básico | despertar | passivo | você sente criaturas vivas a até 30 pés como sentido impreciso, mesmo atrás de paredes ou invisíveis | o sentido oficial lifesense |
-| **Sakiyomi** (Antecipar) | básico | 6 | ↺ | +2 de bônus de circunstância na CA contra um ataque que você percebe | Nimble Dodge (rogue 1) |
-| **Shikaku Nashi** (Sem Ponto Cego) | básico | 8 | passivo | você não fica desprevenido contra criaturas escondidas, não detectadas ou flanqueando, se forem do seu nível ou menor. Kehai passa a 60 pés | Deny Advantage (característica de classe, nível 3) |
-| **Sen no Sen** (Golpe Previsto) | básico | 10 | ◆, 1 ponto | seu próximo ataque neste turno rola duas vezes e fica com o melhor resultado, e ignora ocultação | magia sure strike |
-| **Mikiri** (Ler o Golpe) | avançado | 12 | ↺ | o ataque contra você mira a sua CD de Percepção em vez da sua CA | Foresee Danger (investigator 12) |
-| **Mirai-shi** (Visão do Futuro) | avançado | 16 | ↺, 1 ponto | quem acabou de acertar você rola o ataque de novo e fica com o pior resultado | o infortúnio da magia foresight |
-| **Mirai-shi: Kiwami** (Futuro Constante) | avançado | 20 | ◆, 1 ponto | por 1 minuto, você tem os efeitos da magia foresight: não fica desprevenido e, uma vez por rodada, faz um inimigo rolar duas vezes contra você e ficar com o pior | foresight (magia de nível 9) |
+| Talento | Faixa | Nível | Custo | O que faz (rascunho) |
+|---|---|---|---|---|
+| **Kehai** (Presença) | básico | despertar | passivo | você sente criaturas vivas a até 30 pés como sentido impreciso, mesmo atrás de paredes ou invisíveis |
+| **Sakiyomi** (Antecipar) | básico | 6 | ↺ | +2 de bônus de circunstância na CA contra um ataque que você percebe |
+| **Shikaku Nashi** (Sem Ponto Cego) | básico | 8 | passivo | você não fica desprevenido contra criaturas escondidas, não detectadas ou flanqueando, se forem do seu nível ou menor. Kehai passa a 60 pés |
+| **Sen no Sen** (Golpe Previsto) | básico | 10 | ◆, 1 ponto | seu próximo ataque neste turno rola duas vezes e fica com o melhor resultado, e ignora ocultação |
+| **Mikiri** (Ler o Golpe) | avançado | 12 | ↺ | o ataque contra você mira a sua CD de Percepção em vez da sua CA |
+| **Mirai-shi** (Visão do Futuro) | avançado | 16 | ↺, 1 ponto | quem acabou de acertar você rola o ataque de novo e fica com o pior resultado |
+| **Mirai-shi: Kiwami** (Futuro Constante) | avançado | 20 | ◆, 1 ponto | por 1 minuto, você tem os efeitos da magia foresight: não fica desprevenido e, uma vez por rodada, faz um inimigo rolar duas vezes contra você e ficar com o pior |
 
 O que separa as faixas na prática: só quem tem **Ryuo** fere uma Zoan como o Seiryu sem perder dano para o couro. Um grupo só de usuários de fruta não tem essa resposta.
 
@@ -93,14 +93,14 @@ O que separa as faixas na prática: só quem tem **Ryuo** fere uma Zoan como o S
 
 São o que o especialista tem antes de despertar: corpo e teimosia.
 
-| Talento | O que faz | Base oficial |
-|---|---|---|
-| **Eu Não Vou Cair Aqui** ↺ | uma vez por dia, quando seria reduzido a 0 PV sem morrer na hora, você fica com 1 PV, e sua condição ferido aumenta em 1 | Orc Ferocity (orc 1) |
-| **Nada Aconteceu** | você só morre ao chegar a morrendo 5, em vez de morrendo 4 | Diehard |
-| **Corpo Forjado no Treino** | seus PV máximos aumentam em um valor igual ao seu nível | Toughness |
-| **Come, Dorme e Sara** | você recupera o dobro de PV ao descansar, e se livra mais depressa de venenos e doenças | Fast Recovery |
-| **Instinto de Luta** | +2 de bônus de circunstância na iniciativa | Incredible Initiative |
-| **Vontade que Não Dobra** | um sucesso em salvamento contra efeito mental que tente controlar as suas ações vira sucesso crítico | Haughty Obstinacy (humano 1) |
+| Talento | O que faz |
+|---|---|
+| **Eu Não Vou Cair Aqui** ↺ | uma vez por dia, quando seria reduzido a 0 PV sem morrer na hora, você fica com 1 PV, e sua condição ferido aumenta em 1 |
+| **Nada Aconteceu** | você só morre ao chegar a morrendo 5, em vez de morrendo 4 |
+| **Corpo Forjado no Treino** | seus PV máximos aumentam em um valor igual ao seu nível |
+| **Come, Dorme e Sara** | você recupera o dobro de PV ao descansar, e se livra mais depressa de venenos e doenças |
+| **Instinto de Luta** | +2 de bônus de circunstância na iniciativa |
+| **Vontade que Não Dobra** | um sucesso em salvamento contra efeito mental que tente controlar as suas ações vira sucesso crítico |
 
 O que o especialista tem e o usuário de fruta não tem:
 
@@ -119,8 +119,6 @@ Um em um milhão nasce com ela. A Vontade de Rei é uma **Dádiva do Mestre**: n
 | **Latente** | a qualquer momento | num momento de desespero, o Mestre solta a onda por você. Você ainda não controla |
 | **Haoshoku** ◆◆ | depois do Despertar do Haki | uma vez por encontro. Emanação de 60 pés, e você escolhe quem ela atinge. Criaturas 3 ou mais níveis abaixo de você caem inconscientes por 1 minuto, sem salvamento. As outras de nível menor que o seu fazem Vontade contra a sua CD de classe: amedrontadas 1 em sucesso, amedrontadas 2 em falha, e também atordoadas 2 em falha crítica. Criaturas do seu nível ou acima só ficam amedrontadas 1 se falharem. Tropas se dispersam |
 | **Haoshoku: Matoi** | do nível 15 em diante | sempre ativa. Seus Golpes acertam sem tocar, com 10 pés a mais de alcance, causam dois dados de dano adicionais e ignoram todas as resistências |
-
-*Base oficial, só para comparar: a habilidade Frightful Presence dos dragões deixa amedrontado em 90 pés, e o talento Scare to Death (perícia 15) derruba um alvo por vez. A Vontade de Rei faz mais do que os dois juntos.*
 
 ## Como tudo interage
 

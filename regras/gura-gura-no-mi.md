@@ -17,8 +17,6 @@ As regras gerais estão em [sistema/akuma-no-mi.md](../sistema/akuma-no-mi.md). 
 
 Ataque desarmado que causa **1d12 de dano contundente**. Pode ser feito corpo a corpo ou à distância, até 90 pés: o soco racha o ar e a onda de choque viaja. Ignora a Dureza de objetos, navios e construções.
 
-*Base oficial: a Elemental Blast de terra (1d8, 30 pés), com o d12 e o triplo do alcance do rank SS.*
-
 ## A trilha
 
 | Nível | Técnica | Ações | Em uma linha |
@@ -40,23 +38,17 @@ Ataque desarmado que causa **1d12 de dano contundente**. Pode ser feito corpo a 
 
 O chão treme numa explosão de 30 pés a até 90 pés. Cada criatura no chão sofre dano contundente igual a 1d12 para cada dois níveis seus (1d12 no nível 2, 5d12 no 10, 10d12 no 20), com salvamento básico de Fortitude, e fica caída se falhar. O chão da área vira terreno difícil até o início do seu próximo turno.
 
-*Base oficial: Tremor (impulso 1), que usa os mesmos dados em d8, numa explosão de 10 pés a até 30 pés, e só derruba em falha crítica.*
-
 ### Gekishin ◆◆ · nível 4
 
 `AKUMA` `FLOREIO`
 
 Você envolve o punho numa bolha de tremor e acerta de perto. Faça um Golpe corpo a corpo de Kaishin, que conta como dois ataques para a penalidade por ataques múltiplos. Se acertar, o Golpe causa um dado de dano adicional (dois dados no nível 10, três no 18) e arremessa o alvo 15 pés para longe de você, ou 30 pés em um acerto crítico.
 
-*Base oficial: Vicious Swing (fighter 1; o antigo Power Attack), com a mesma escala, e o empurrão de Brutish Shove (fighter 2), com a distância triplicada.*
-
 ### Shogekiha ◆◆ · nível 6
 
 `AKUMA` `ESFORÇO`
 
 O ar racha e a onda varre um cone de 90 pés ou uma linha de 180 pés. Cada criatura sofre 5d12 de dano contundente, com salvamento básico de Fortitude. Quem falhar é empurrado 10 pés e fica caído; em falha crítica, 20 pés. O dano aumenta em 1d12 a cada dois níveis (7d12 no nível 10, 12d12 no 20).
-
-*Base oficial: Blazing Wave (impulso 4) para os dados, e Call the Hurricane (impulso 8) para o empurrão.*
 
 ### Sorawari ↺ · nível 8
 
@@ -66,15 +58,11 @@ O ar racha e a onda varre um cone de 90 pés ou uma linha de 180 pés. Cada cria
 
 Contra o ataque, você ganha +4 de bônus de circunstância na CA. Se ele errar, o projétil se despedaça, mesmo sendo uma bala de canhão ou uma lança de gelo. Contra o que prende você, o objeto sofre 6d12 de dano, ignorando a Dureza (+1d12 a cada dois níveis).
 
-*Base oficial: Deflect Projectile (monk 4; o antigo Deflect Arrow) e a magia shatter.*
-
 ### Shima Yurashi ◆◆◆ · nível 10
 
 `AKUMA` `ESFORÇO`
 
 Você agarra o ar e inclina o mundo. Uma explosão de 60 pés a até 500 pés sofre os efeitos da magia *earthquake* por 1 rodada, sem as fendas. O chão é terreno difícil. As criaturas nele sofrem -2 de penalidade de circunstância em ataques, CA e perícias, e cada uma faz um salvamento de Reflexos no início do turno ou cai. Navios na área ficam sem controle até o fim da rodada.
-
-*Base oficial: a magia earthquake (magia de nível 8) e Rattle the Earth (impulso 12).*
 
 ### Tsunami ◆◆◆ · nível 12
 
@@ -84,23 +72,17 @@ Você agarra o ar e inclina o mundo. Uma explosão de 60 pés a até 500 pés so
 
 Uma onda nasce da água e varre um cone de 90 pés ou uma linha de 180 pés. Cada criatura sofre 8d12 de dano contundente, com salvamento básico de Reflexos. Quem falhar é arrastado 20 pés; em falha crítica, 40 pés. A onda apaga chamas comuns. Navios atingidos sofrem o dano e são arrastados como as criaturas. O dano aumenta em 1d12 a cada dois níveis (12d12 no nível 20).
 
-*Base oficial: Ride the Tsunami (impulso 18), que causa 10d10 num cone de 90 pés ou numa linha de 180 quando é usado dentro da água.*
-
 ### Kabutowari ◆◆ · nível 14
 
 `AKUMA` `ESFORÇO`
 
 O Racha-Elmo. Faça um Golpe corpo a corpo com uma arma ou com o Kaishin. Se acertar, o alvo sofre 7d12 de dano contundente adicional, e cada outra criatura a até 20 pés dele sofre metade desse dano adicional, com salvamento básico de Fortitude, e cai se falhar. O dano adicional aumenta em 1d12 a cada dois níveis (10d12 no nível 20).
 
-*Base oficial: técnica nova. A referência de escala é a magia disintegrate, que causa 12d10 em um alvo (magia de nível 6).*
-
 ### Daijishin ◆◆◆ · nível 16
 
 `AKUMA` `ESFORÇO`
 
 O efeito completo da magia *earthquake* numa explosão de 120 pés a até 500 pés, por 1 rodada. Além dos efeitos de Shima Yurashi, abrem-se fendas permanentes de 40 pés de profundidade, que engolem quem tiver uma falha crítica no salvamento. Construções fazem o teste de desabamento com a CD 4 pontos maior, e um desabamento causa 11d12 de dano contundente.
-
-*Base oficial: a magia earthquake, com o dobro da área. No original a explosão é de 60 pés e o desabamento causa 11d6.*
 
 ### Kaisho ◆◆◆ · nível 18
 
@@ -110,15 +92,11 @@ O efeito completo da magia *earthquake* numa explosão de 120 pés a até 500 p�
 
 Você sacode o mar. Numa área de 150 por 150 pés, o nível da água sobe ou desce 10 pés, de forma permanente, e o mar fica revolto. No início do seu próximo turno, duas ondas de Tsunami chegam de direções que você escolhe, sem custar ações.
 
-*Base oficial: Usurp the Lunar Reins (impulso 18), com a área triplicada.*
-
 ### Tenchi Hokai ◆◆◆ · nível 20
 
 `AKUMA` `ESFORÇO`
 
 Uma explosão de 60 pés a até 360 pés. Cada criatura sofre 10d12 de dano contundente, com salvamento básico de Fortitude, e cai se falhar. As resistências a esse dano contam como 10 pontos menores. Pelo próximo minuto, a área é terreno difícil e causa 4d12 de dano a quem terminar o turno nela. Construções e navios na área sofrem o dano em dobro.
-
-*Base oficial: The Shattered Mountain Weeps (impulso 18), que causa 10d10 no nível 20 numa explosão de 20 pés a até 120 pés, e a regra de resistência da magia cataclysm.*
 
 ## Fusão: Shingeki
 
@@ -128,11 +106,11 @@ A partir do nível 8, os seus Golpes de arma causam **1d12 de dano contundente a
 
 Técnicas extras que o Portador pode comprar com talentos de classe. Usam o nível real do impulso oficial.
 
-| Nível | Técnica | O que faz | Base oficial |
-|---|---|---|---|
-| 1 | **Chimyaku** ◆, postura | você sente tudo o que toca o chão dentro da sua Presença | Geologic Attunement |
-| 6 | **Tenraku** ◆◆◆, esforço | um cilindro de 60 pés de largura e 80 de altura, a até 360 pés: 4d12 (+1d12 a cada 2 níveis), e quem falhar é jogado 40 pés para baixo | Weight of Stone |
-| 12 | **Ganpeki** ◆◆◆, esforço | ergue uma muralha de pedra de até 120 pés de comprimento | Rock Rampart |
+| Nível | Técnica | O que faz |
+|---|---|---|
+| 1 | **Chimyaku** ◆, postura | você sente tudo o que toca o chão dentro da sua Presença |
+| 6 | **Tenraku** ◆◆◆, esforço | um cilindro de 60 pés de largura e 80 de altura, a até 360 pés: 4d12 (+1d12 a cada 2 níveis), e quem falhar é jogado 40 pés para baixo |
+| 12 | **Ganpeki** ◆◆◆, esforço | ergue uma muralha de pedra de até 120 pés de comprimento |
 
 ## Contra o que ela perde
 

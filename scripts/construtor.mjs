@@ -65,6 +65,12 @@ const MACROS = [
     img: "icons/sundries/books/book-red-exclamation.webp",
     comando: `game.modules.get("${MODULO}").api.construirCompendios();`,
   },
+  {
+    chave: "atualizar-fichas",
+    nome: "OP: atualizar os textos das fichas",
+    img: "icons/sundries/documents/document-sealed-red-tan.webp",
+    comando: `game.modules.get("${MODULO}").api.atualizarTextosDasFichas();`,
+  },
 ];
 
 function pacote(nome) {

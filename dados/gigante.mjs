@@ -69,14 +69,14 @@ const ancestralidades = [
     tracos: ["giant"],
     img: IMG_PORTE,
     descricao: paragrafos(
-      "<strong>Personagens Enormes.</strong> As regras oficiais de personagens grandes param no tamanho Grande. Aqui a mesma lógica sobe um degrau.",
+      "<strong>Personagens Enormes.</strong> As regras de personagens grandes param no tamanho Grande. Aqui a mesma lógica sobe um degrau.",
       "<ul>" +
         "<li><strong>Espaço.</strong> Você ocupa 3 quadrados de comprimento, 3 de largura e 3 de altura. Consegue golpear uma criatura voando a até 15 pés de altura (20 com arma de alcance).</li>" +
         "<li><strong>Alcance.</strong> O tamanho não aumenta o alcance. Ele continua sendo de 5 pés, contados da borda do seu espaço. Só talentos mudam isso.</li>" +
         "<li><strong>Cobertura.</strong> Você dá cobertura padrão, em vez de cobertura menor, a criaturas Médias ou menores.</li>" +
         "<li><strong>Lugares apertados.</strong> Uma passagem de 10 pés de largura conta como terreno difícil. Mais estreita que isso, só se espremendo, e numa passagem de 5 pés você não entra.</li>" +
         "<li><strong>Terreno perigoso.</strong> Você sofre o dano só uma vez a cada 5 pés que se move.</li>" +
-        "<li><strong>Manobras.</strong> Ninguém Agarra, Empurra, Derruba, Desarma nem Reposiciona uma criatura mais de um tamanho maior que a própria. Um inimigo Médio só consegue fazer isso com você se tiver o talento Titan Wrestler. Você, por sua vez, alcança até criaturas Imensas.</li>" +
+        "<li><strong>Manobras.</strong> Ninguém Agarra, Empurra, Derruba, Desarma nem Reposiciona uma criatura mais de um tamanho maior que a própria. Um inimigo Médio só consegue fazer isso com você se tiver o talento Lutador Titânico. Você, por sua vez, alcança até criaturas Imensas.</li>" +
         "<li><strong>Passar por cima.</strong> Você atravessa o espaço de criaturas Pequenas e Miúdas, mas não pode terminar o movimento nele.</li>" +
         "<li><strong>Volume.</strong> Seu limite de Volume é quatro vezes o normal, e o seu equipamento pesa na mesma proporção. O que muda é carregar o que é dos outros: um item de Volume 1 feito para um humano não pesa nada para você.</li>" +
         "<li><strong>Passageiros.</strong> Um aliado pelo menos dois tamanhos menor pode viajar no seu ombro. Os dois rolam iniciativa e usam o pior resultado, e cada um tem duas ações por turno em vez de três.</li>" +
@@ -158,7 +158,7 @@ const ancestralidades = [
     img: medalhao("gigante-gentil"),
     descricao: paragrafos(
       "<em>Saul, e os gigantes da Marinha, como John Giant.</em> Seu povo vive longe de Elbaf e não vê honra nenhuma em morrer de espada na mão. Ou então você cresceu entre gente pequena, num quartel da Marinha ou numa cidade de porto. Nos dois casos aprendeu o que um guerreiro de Elbaf nunca precisou aprender: dobrar os joelhos, medir a força e olhar onde pisa.",
-      "Em lugares apertados você segue as regras de um personagem <strong>Grande</strong>, e não as de um Enorme: uma passagem de 10 pés de largura não atrapalha, uma de 5 pés conta como terreno difícil, e só abaixo disso você precisa se espremer. Você também ganha o talento de perícia Quick Squeeze mesmo sem cumprir os pré-requisitos, e com ele avança 5 pés por rodada ao se espremer, ou 10 em um sucesso crítico.",
+      "Em lugares apertados você segue as regras de um personagem <strong>Grande</strong>, e não as de um Enorme: uma passagem de 10 pés de largura não atrapalha, uma de 5 pés conta como terreno difícil, e só abaixo disso você precisa se espremer. Você também ganha o talento de perícia Espremer-se Rapidamente mesmo sem cumprir os pré-requisitos, e com ele avança 5 pés por rodada ao se espremer, ou 10 em um sucesso crítico.",
       "Seu tamanho continua Enorme para todo o resto.",
     ),
     regras: [{ key: "GrantItem", uuid: oficial("feats-srd", "Quick Squeeze") }],
@@ -238,7 +238,6 @@ const talentos = [
       "system.description.value": paragrafos(
         "Cem anos dão tempo de fazer um pouco de tudo. Durante os preparativos diários, você repassa o que já viveu e fica treinado em uma perícia à sua escolha, até os próximos preparativos. Por ser temporária, essa proficiência não serve de pré-requisito para um aumento de perícia nem para uma opção permanente, como um talento.",
         "<em>No Foundry: escolha a perícia do dia na opção “Séculos de Estrada” da ficha.</em>",
-        "<em>Talento oficial: Ancestral Longevity.</em>",
       ),
     },
   }),
@@ -250,7 +249,7 @@ const talentos = [
     tracos: ["giant"],
     img: "icons/magic/control/fear-fright-monster-grin-green.webp",
     descricao: paragrafos(
-      "Você nem precisa abrir a boca: basta ficar de pé. Você fica treinado em Intimidação (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Intimidating Glare, que deixa você Desmoralizar só com o olhar.",
+      "Você nem precisa abrir a boca: basta ficar de pé. Você fica treinado em Intimidação (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Olhar Intimidante, que deixa você Desmoralizar só com o olhar.",
     ),
     regras: [
       { key: "ActiveEffectLike", mode: "upgrade", path: "system.skills.intimidation.rank", value: 1 },

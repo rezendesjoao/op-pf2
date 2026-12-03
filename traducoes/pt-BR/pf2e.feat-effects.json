@@ -268,10 +268,6 @@
    "name": "Efeito: Endureca!",
    "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Steel Yourself!]</p>\n<p>Você recebe Pontos de Vida temporários e um bônus de circunstância de +2 nos salvamentos de Fortitude.</p>"
   },
-  "zocU4IYIlWwRKUuE": {
-   "name": "Efeito: Energy Shot (Guns & Gears)",
-   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Energy Shot]</p>\n<p>Nos seus três primeiros Golpes deste encontro com uma arma de fogo ou besta, você causa 1 de dano adicional de ácido, frio, fogo ou eletricidade. Você escolhe qual tipo de dano causar como parte de cada Golpe.</p>"
-  },
   "nlMZCi8xi9YSvlYR": {
    "name": "Efeito: Engenho de Destruição",
    "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Engine of Destruction]</p>\n<p>Sua inovação constructo recebe +2 de bônus de circunstância em suas jogadas de ataque.</p>"
@@ -533,7 +529,7 @@
    "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Born to the Trees]</p>\n<p>Você recebe um Deslocamento de escalada igual ao seu Deslocamento e +1 de bônus de circunstância em testes de Acrobatismo para Equilibrar e em testes de Atletismo para Salto em Distância e Salto em Altura.</p>"
   },
   "1WqXbwhfT1f6OrPU": {
-   "name": "Efeito: Nimbus Termico",
+   "name": "Efeito: Nimbo Térmico",
    "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Thermal Nimbus]</p>\n<p>Você recebe resistência a frio ou a fogo.</p>"
   },
   "KqyxpiGpEuju3d4z": {
@@ -577,7 +573,7 @@
    "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Strategist Stance]</p>\n<p>A aura de marechal concede a você e aos aliados um bônus de estado de +1 nos salvamentos de Reflexos.</p>"
   },
   "kzEPq4aczYb6OD2h": {
-   "name": "Efeito: Postura Inspiradora de Marshal",
+   "name": "Efeito: Postura Inspiradora de Marechal",
    "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Inspiring Marshal Stance]</p>\n<p>Você recebe +1 de bônus de estado em jogadas de ataque e em salvamentos contra efeitos mentais.</p>"
   },
   "ZqEOsqnGFLI2ob9m": {
@@ -629,7 +625,7 @@
    "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Siegebreaker]</p>\n<p>Você fica imobilizado e recebe um bônus de circunstância de +1 na CA, ou um bônus de circunstância de +2 se a arma escolhida tiver o traço aparar.</p>"
   },
   "hfhdvgObjnGStW07": {
-   "name": "Efeito: Reaja! (Marshal)",
+   "name": "Efeito: Reaja! (Marechal)",
    "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Snap Out of It! (Marshal)]</p>\n<p>Você recebe um bônus de circunstância de +1 no seu salvamento de Vontade.</p>"
   },
   "OeZ0E1oUKyGPxPy0": {
@@ -680,13 +676,13 @@
    "name": "Efeito: Sobrecarga",
    "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Overdrive]</p>\n<p>Seus Golpes causam dano adicional igual ao seu modificador de Inteligência em um sucesso crítico, ou igual à metade do seu modificador de Inteligência em um sucesso. Em uma falha, seus Golpes causam 1 de dano de fogo adicional.</p>"
   },
-  "EEujvJ9UzzK7fvqG": {
-   "name": "Efeito: Sobrecarga em Aliado (Sobrecarga Compartilhado)",
-   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Shared Overdrive]</p>\n<p>Na primeira vez que você usar Sobrecarga em Aliado durante um determinado Sobrecarga, o efeito dura pelo restante da duração do seu Sobrecarga, em vez de apenas até o final do próximo turno do alvo.</p>"
-  },
   "a4C89wVlcwV6Uxx4": {
-   "name": "Efeito: Sobredrive em Aliado",
+   "name": "Efeito: Sobrecarga em Aliado",
    "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Overdrive Ally]</p>\n<p>Seus Golpes causam dano adicional igual à metade do seu modificador de Inteligência, ou igual ao seu modificador de Inteligência completo se você estava em overdrive crítico.</p>"
+  },
+  "EEujvJ9UzzK7fvqG": {
+   "name": "Efeito: Sobrecarga em Aliado (Sobrecarga Compartilhada)",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Shared Overdrive]</p>\n<p>Na primeira vez que você usar Sobrecarga em Aliado durante um determinado Sobrecarga, o efeito dura pelo restante da duração do seu Sobrecarga, em vez de apenas até o final do próximo turno do alvo.</p>"
   },
   "qSKVcw6brzrvfhUM": {
    "name": "Efeito: Superalimentar Olhos Protéticos",
@@ -711,6 +707,10 @@
   "zcJii1XyOne9EvMr": {
    "name": "Efeito: Tiro de Assistência",
    "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Assisting Shot]</p>\n<p>Você recebe um bônus de circunstância na sua jogada de ataque.</p>"
+  },
+  "zocU4IYIlWwRKUuE": {
+   "name": "Efeito: Tiro Energético",
+   "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Energy Shot]</p>\n<p>Nos seus três primeiros Golpes deste encontro com uma arma de fogo ou besta, você causa 1 de dano adicional de ácido, frio, fogo ou eletricidade. Você escolhe qual tipo de dano causar como parte de cada Golpe.</p>"
   },
   "21pCT4n3Aixyvp4h": {
    "name": "Efeito: Tiro Guiado",
@@ -910,7 +910,7 @@
    "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Cobra Stance]</p>\n<p>Os únicos Golpes que você pode fazer são ataques desarmados de presa de naja. Eles causam 1d4 de dano perfurante; pertencem ao grupo pugilato; e têm os traços ágil, mortal d10, acuidade, desarmado e venenoso.</p>\n<p>Você recebe um bônus de circunstância de +1 nos salvamentos de Fortitude e na sua CD de Fortitude, e recebe resistência a veneno igual à metade do seu nível.</p>"
   },
   "2EMak2C8x6pFwoUi": {
-   "name": "Postura: Nimbus Termico",
+   "name": "Postura: Nimbo Térmico",
    "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Thermal Nimbus]</p>\n<p>Escolha frio ou fogo. Você e os aliados na sua aura cinética recebem resistência igual ao seu nível a dano desse tipo.</p>"
   },
   "vjvcccAwdkOLA1Fc": {
@@ -950,7 +950,7 @@
    "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Ricochet Stance (Fighter)] ou @UUID[Compendium.pf2e.feats-srd.Item.Ricochet Stance (Rogue)]</p>\n<p>Enquanto estiver nesta postura, quaisquer armas de arremesso que você usar como parte de um Golpe à distância para causar dano contundente ou cortante retornam imediatamente à sua mão, permitindo que você as use para Golpes adicionais.</p>\n<p>Você precisa estar dentro do incremento de distância listado da arma e ter uma mão livre para pegar a arma. Se você fizer um Golpe à distância com uma arma de arremesso fora do seu incremento de distância listado, ela em vez disso voa de volta na sua direção por um número de pés igual ao seu incremento de distância listado e então cai no chão.</p>"
   },
   "er5tvDNvpbcnlbHQ": {
-   "name": "Postura: Postura Inspiradora de Marshal",
+   "name": "Postura: Postura Inspiradora de Marechal",
    "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Inspiring Marshal Stance].</p>\n<p>A aura de marechal concede a você e aos aliados um bônus de estado de +1 nas jogadas de ataque e nos salvamentos contra efeitos mentais.</p>"
   },
   "fo8kb5GW0OF3HPKK": {

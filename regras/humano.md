@@ -56,8 +56,6 @@ A imensa maioria da humanidade. Sem um corpo especializado, você compensa com v
 - **Versátil.** Você ganha um talento geral de 1º nível cujos pré-requisitos cumpra.
 - **Habilidoso.** Você fica treinado em uma perícia à sua escolha e, no 5º nível, torna-se especialista nela.
 
-*Base oficial: são as heranças Versatile Heritage e Skilled Heritage do [Humano](https://pf2.d20pfsrd.com/ancestry/human/), reunidas em uma só.*
-
 ### Meio-Gigante · incomum
 
 Você tem sangue de gigante: um pai ou uma mãe de Elbaf, ou um antepassado que ninguém mais lembra. Mede de três a seis metros, e o mundo foi construído pequeno demais para você.
@@ -65,8 +63,6 @@ Você tem sangue de gigante: um pai ou uma mãe de Elbaf, ou um antepassado que 
 Seu tamanho é **Grande** em vez de Médio, e você recebe **10 Pontos de Vida** da ancestralidade em vez de 8. Você ganha o traço gigante. Como todo personagem Grande, você ocupa 2 × 2 quadrados e **seu alcance continua sendo de 5 pés** (veja o quadro abaixo).
 
 Você pode escolher talentos da ancestralidade [Gigante](gigante.md) como se fossem de humano, do mesmo jeito que o meio-elfo oficial faz com os talentos de elfo. Ficam de fora os que pedem uma herança de gigante ou o tamanho Enorme.
-
-*Base oficial: a herança Towering Bugbear faz exatamente esta troca, de Médio para Grande, com a mesma ressalva de que o alcance não aumenta. As ancestralidades Grandes oficiais (Minotaur, Jotunborn) têm 10 PV, e o Awakened Animal ganha 10 PV quando é Grande. Great Kholo e [Unbreakable Goblin](https://pf2.d20pfsrd.com/ancestry/goblin/) mostram que uma herança pode trocar o PV da ancestralidade.*
 
 > **Personagens Grandes** (regras oficiais de *Howl of the Wild*, pág. 9)
 >
@@ -87,15 +83,11 @@ Você ganha o ataque desarmado **soco longo**: 1d6 de dano contundente, com os t
 
 Além disso, você consegue fazer ações muito simples de Interagir com objetos soltos a até 10 pés: abrir uma porta destrancada, puxar uma alavanca, pegar um objeto leve do chão. Nada que exija um teste ou destreza fina.
 
-*Base oficial: o soco longo equivale a empunhar uma arma marcial de uma mão com 1d6 e alcance, como a breaching pike. A conta do dado é a de [Grasping Reach](https://pf2.d20pfsrd.com/feat/grasping-reach/): um ataque desarmado de 1º nível causa 1d8 sem traços ([Sharp Fangs](https://pf2.d20pfsrd.com/feat/sharp-fangs/)), e o alcance custa um passo de dado. A manipulação à distância segue a herança Snaptongue Tripkee com o talento Long Tongue, que lá custa um talento de 5º nível. Aqui ela entra como detalhe da herança, limitada às ações mais simples.*
-
 ### Perna Longa · incomum
 
 Você nasceu na tribo das Pernas Longas. Suas pernas respondem por bem mais da metade da sua altura, e cada passo seu vale dois dos outros.
 
 Sua Velocidade é de **30 pés** em vez de 25. Com Velocidade 30, seu Salto horizontal já cobre 15 pés em vez de 10, pela regra normal de Saltar.
-
-*Base oficial: [Nimble Elf](https://pf2.d20pfsrd.com/feat/nimble-elf/) (elfo, talento 1), que dá os mesmos +5 pés de Velocidade.*
 
 ### Anão Tontatta · incomum
 
@@ -104,8 +96,6 @@ Você é um anão da tribo Tontatta, o povo que vive debaixo de Green Bit e que 
 - Seu tamanho é **Miúdo** em vez de Médio, e você recebe **6 Pontos de Vida** da ancestralidade em vez de 8. Veja o quadro abaixo.
 - Sua Velocidade continua sendo de 25 pés.
 - **Força de gente grande.** Você ganha o talento de perícia Titan Wrestler mesmo sem cumprir os pré-requisitos. Com ele você consegue Agarrar, Desarmar, Empurrar, Derrubar e Reposicionar criaturas até dois tamanhos maiores que você, ou seja, até o tamanho Médio. Além disso, seus limites de Volume são os de uma criatura Média, em vez de caírem pela metade.
-
-*Base oficial: a herança Toy Poppet troca o tamanho da ancestralidade por Miúdo. O animal desperto oficial recebe 6 PV quando é Miúdo, e o Sprite, a ancestralidade Miúda oficial, também tem 6. O talento é o [Titan Wrestler](https://pf2.d20pfsrd.com/feat/titan-wrestler/). Manter os limites de Volume é extensão deste homebrew, e os 2 PV a menos pagam por ela.*
 
 > **Personagens Miúdos** (regras oficiais de *Howl of the Wild*)
 >
@@ -124,8 +114,6 @@ Você é um anão da tribo Tontatta, o povo que vive debaixo de Green Bit e que 
 Você tem um terceiro olho no meio da testa, do tamanho dos outros dois. É o sinal de uma tribo que quase desapareceu: restam poucos descendentes, quase todos de sangue misturado. O mundo trata esse olho como defeito, e a maioria de vocês aprende cedo a deixar a franja crescer. Quem conhece as histórias antigas trata como chave: diz-se que um terceiro olho que desperta de verdade passa a ouvir a Voz de Todas as Coisas.
 
 Mesmo adormecido, o olho pega o que os outros dois deixam passar. Você recebe +1 de bônus de circunstância na sua CD de Percepção contra quem tenta Mentir para você, e em testes de Percepção para Sentir Motivação (Sense Motive) ou para notar que uma criatura está se fazendo passar por outra.
-
-*Base oficial: Community-Minded (athamaru, talento 1), igual. A obra não mostra o que o olho faz antes de despertar. Este é o benefício oficial mais discreto que combina com ouvir o que não foi dito.*
 
 ---
 
@@ -182,15 +170,11 @@ O Meio-Gigante também escolhe entre os talentos de [Gigante](gigante.md).
 
 Você agarra um pedaço do cenário ao seu alcance e o arremessa: um rochedo, um barril, um caixote, um bote, uma pilha de balas de canhão. O objeto precisa estar solto, ser do seu tamanho ou até dois tamanhos menor, e não ter Volume demais para você erguer. Faça um Golpe à distância com ele. Seja qual for o formato, ele conta como uma arma simples com o traço arremesso que causa 1d8 de dano contundente e tem incremento de distância de 20 pés. Acertando ou não, o objeto sofre o dano que causaria em um acerto. Como toda arma, o rochedo ganha os dados do Haki latente: 2d8 no 4º nível, 3d8 no 12º e 4d8 no 19º.
 
-*Base oficial: [Oversized Throw](https://pf2.d20pfsrd.com/feat/oversized-throw/) (bárbaro, talento 4), com um dado menor. Lá o dano é 1d10 e o talento exige estar em Fúria. A escala própria que este talento tinha (2d8 no 7º nível, 3d8 no 15º) saiu quando o Haki latente entrou no sistema, para os dados não somarem em dobro.*
-
 #### Atrás da Franja · Talento 1
 
 `HUMANO` · **Pré-requisito** herança Três Olhos
 
 Você passou a vida escondendo um olho, e quem esconde um olho aprende a esconder o resto. Você fica treinado em Enganação (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Lengthy Diversion: quando você obtém um sucesso crítico em Criar uma Distração, continua escondido depois do fim do turno.
-
-*Base oficial: Shrouded Mien (fetchling, talento 1), igual.*
 
 #### Dedo Verde · Talento 1
 
@@ -198,15 +182,11 @@ Você passou a vida escondendo um olho, e quem esconde um olho aprende a esconde
 
 Os Tontatta dizem que cultivam qualquer planta, e é verdade. Você fica treinado em Natureza (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Natural Medicine, que deixa você usar Natureza no lugar de Medicina para Tratar Ferimentos.
 
-*Base oficial: o molde de [Well-Met Traveler](https://pf2.d20pfsrd.com/feat/well-met-traveler/) (catfolk, talento 1): uma perícia treinada e um talento de perícia de 1º nível.*
-
 #### Empunhadura de Dois Cotovelos · Talento 1
 
 `HUMANO` · **Pré-requisito** herança Braço Longo
 
 Seus dois cotovelos deixam você segurar uma arma comprida pela ponta do cabo. Quando empunha uma arma corpo a corpo que exige duas mãos, não tem alcance e causa pelo menos 1d6 de dano, você pode usar uma ação de Interagir para alternar entre a empunhadura normal e a empunhadura estendida. Na empunhadura estendida, a arma ganha alcance de 10 pés e o dado de dano dela diminui um passo.
-
-*Base oficial: [Grasping Reach](https://pf2.d20pfsrd.com/feat/grasping-reach/) (leshy, talento 1), igual.*
 
 #### Fada de Dressrosa · Talento 1
 
@@ -214,15 +194,11 @@ Seus dois cotovelos deixam você segurar uma arma comprida pela ponta do cabo. Q
 
 Em Dressrosa, quando alguma coisa some, a culpa é das fadas. As fadas são vocês. Você fica treinado em Ladroagem (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Pickpocket, que deixa você Furtar o que está guardado em bolso sem a penalidade de −5.
 
-*Base oficial: o mesmo molde de Well-Met Traveler. Vanara Lore (vanara, talento 1) é um talento oficial que treina Ladroagem.*
-
 #### Jao Kun Do · Talento 1
 
 `HUMANO` · **Pré-requisito** herança Perna Longa
 
 Você treinou a arte marcial da sua tribo, feita para quem tem mais perna do que tronco. Você ganha o ataque desarmado **chute longo**: 1d6 de dano contundente, com o traço desarmado, no grupo briga. Durante o seu próprio turno, o chute longo tem alcance de 10 pés. Fora do seu turno ele alcança só 5 pés, porque esticar a perna inteira exige impulso.
-
-*Base oficial: a ação Raise Neck, da herança Whipfang Nagaji, dá alcance de 10 pés a um ataque natural de 1d6 só até o fim do próprio turno, ao custo de uma ação por turno. Aqui quem paga é o talento.*
 
 #### Lutador Colossal · Talento 1
 
@@ -230,23 +206,17 @@ Você treinou a arte marcial da sua tribo, feita para quem tem mais perna do que
 
 Você cresceu derrubando coisas maiores que você, e olha que isso é difícil de achar. Você fica treinado em Atletismo (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Titan Wrestler, que deixa você Agarrar, Desarmar, Empurrar, Derrubar e Reposicionar criaturas até dois tamanhos maiores. Para um personagem Grande, isso vai até o tamanho Imenso. Os Reis dos Mares que se cuidem.
 
-*Base oficial: Jotunborn Grappler (Jotunborn, talento 1), igual. O talento de perícia é o [Titan Wrestler](https://pf2.d20pfsrd.com/feat/titan-wrestler/).*
-
 #### Rápido Demais para Ver · Talento 1
 
 `HUMANO` · **Pré-requisito** herança Anão Tontatta
 
 Gente grande não olha para baixo, e quando olha você já passou. Você pode se mover 5 pés a mais ao Esgueirar-se (Sneak), até o limite da sua Velocidade. Além disso, enquanto continuar usando Esgueirar-se e tendo sucesso nos testes de Furtividade, você não passa a ser observado por terminar uma dessas ações sem cobertura nem ocultação, desde que tenha uma das duas no fim do seu turno.
 
-*Base oficial: [Very Sneaky](https://pf2.d20pfsrd.com/feat/very-sneaky/) (goblin, talento 1), igual.*
-
 #### Shippo Hammer · Talento 1
 
 `HUMANO` · **Pré-requisito** herança Anão Tontatta
 
 O Martelo de Cauda, o golpe mais conhecido do Combate Tontatta. Sua cauda parece um espanador e bate como um malho. Você ganha o ataque desarmado **cauda**: 1d6 de dano contundente, com o traço desarmado, no grupo briga. Como o seu alcance é 0, você precisa estar no espaço do alvo para acertar, de preferência chegando por cima.
-
-*Base oficial: [Hard Tail](https://pf2.d20pfsrd.com/feat/hard-tail/) (goblin, talento 1), igual.*
 
 ### 5º nível
 
@@ -256,15 +226,11 @@ O Martelo de Cauda, o golpe mais conhecido do Combate Tontatta. Sua cauda parece
 
 Você abre a base e solta os ombros, usando cada metro de braço que tem. Enquanto estiver nesta postura, quando você empunha uma arma corpo a corpo que exige duas mãos e não tem alcance, essa arma ganha alcance de 10 pés.
 
-*Base oficial: Jotun's Battle Stance (Jotunborn, talento 5) e Stretching Reach (Minotaur, talento 5), iguais. É assim que as ancestralidades Grandes oficiais ganham alcance.*
-
 #### Derruba-Gigante ◆ · Talento 5
 
 `HUMANO` · **Pré-requisito** herança Anão Tontatta · **Frequência** uma vez a cada 10 minutos
 
 Você passa correndo entre as pernas de alguém muito maior, e a pessoa cai sem saber por quê. Você Anda. Uma vez durante esse movimento, você pode tentar Derrubar uma criatura até três tamanhos maior que você, ou seja, até o tamanho Grande. Se você for lendário em Atletismo, o limite sobe para quatro tamanhos, até o Enorme.
-
-*Base oficial: Prompt Pratfall (sprite, talento 5), igual, com Atletismo no lugar de Atuação.*
 
 #### Passada Larga ◆◆ · Talento 5
 
@@ -272,23 +238,17 @@ Você passa correndo entre as pernas de alguém muito maior, e a pessoa cai sem 
 
 Entulho, corda no convés e água pelo joelho ficam abaixo da sua canela. Você Anda e depois dá um Passo, ou dá um Passo e depois Anda, ignorando terreno difícil durante todo esse movimento.
 
-*Base oficial: [Light Paws](https://pf2.d20pfsrd.com/feat/light-paws/) (catfolk, talento 5), igual.*
-
 #### Primeiro Sussurro · Talento 5
 
 `HUMANO` · **Pré-requisito** herança Três Olhos
 
 O olho começa a acordar. Você sente o estado emocional geral das criaturas a até 15 pés de você: alegria, raiva, medo, sem detalhes. Contra criaturas nessa distância, o bônus de circunstância da sua herança passa a ser +2.
 
-*Base oficial: Empathic Sense, a habilidade de base do Kashrishi, sem a parte que funciona como sentido impreciso. Localizar gente pela presença é trabalho do talento de Haki Kehai.*
-
 #### Soco Canhão ◆◆ · Talento 5
 
 `HUMANO` `FLOREIO` · **Pré-requisito** herança Braço Longo
 
 Você torce as duas juntas do braço como uma mola e solta tudo de uma vez. Faça um Golpe de soco longo. Ele conta como dois ataques para a penalidade por ataques múltiplos. Se acertar, o Golpe causa um dado de dano de arma adicional (dois dados a partir do 10º nível, três a partir do 18º) e empurra o alvo 5 pés para longe de você, ou 10 pés em um acerto crítico. O empurrão só funciona em criaturas no máximo um tamanho maiores que você.
-
-*Base oficial: [Power Attack](https://pf2.d20pfsrd.com/feat/power-attack/) (guerreiro, talento 1; chama-se Vicious Swing na versão atual das regras), com a mesma escala, restrito ao soco longo. O empurrão automático no acerto é o de [Brutish Shove](https://pf2.d20pfsrd.com/feat/brutish-shove/) (guerreiro, talento 2).*
 
 ### 9º nível
 
@@ -298,15 +258,11 @@ Você torce as duas juntas do braço como uma mola e solta tudo de uma vez. Faç
 
 Você pega um aliado voluntário adjacente e menor que você, e o arremessa para um espaço desocupado que você enxergue a até 25 pés. Se estiver com as duas mãos livres, a distância é de 30 pés. O movimento do aliado não ativa reações, e ele cai de pé, sem sofrer dano de queda. Se terminar ao alcance corpo a corpo de pelo menos um inimigo, o aliado pode usar a reação dele para fazer um Golpe corpo a corpo contra um inimigo ao alcance.
 
-*Base oficial: Jotun's Boost (Jotunborn, talento 9), igual. Ele é a versão de ancestralidade de Friendly Toss (bárbaro, talento 8).*
-
 #### Chute Varredor ◆◆ · Talento 9
 
 `HUMANO` `FLOREIO` · **Pré-requisito** Jao Kun Do
 
 Sua perna descreve um arco que pega tudo no caminho. Faça um único Golpe de chute longo e compare o resultado da jogada de ataque com a CA de até dois inimigos, que precisam estar dentro do seu alcance e adjacentes um ao outro. Role o dano uma vez só e aplique a cada criatura acertada. O Chute Varredor conta como dois ataques para a penalidade por ataques múltiplos.
-
-*Base oficial: [Swipe](https://pf2.d20pfsrd.com/feat/swipe/) (guerreiro e bárbaro, talento 4), restrito ao chute longo.*
 
 #### Envergadura Total · Talento 9
 
@@ -320,15 +276,11 @@ Você aprendeu a lutar com o braço inteiro. Seu alcance com os braços passa a 
 
 O alcance de armas empunhadas não muda.
 
-*Base oficial: a magia de foco Tentacular Limbs (feiticeiro) dá alcance de 10 pés aos ataques desarmados dos braços e aos toques, sem mexer nas armas. Tongue Tether (tripkee, talento 9) estende Desarmar, Reposicionar e Derrubar a 5 pés além do alcance normal. Empurrar com alcance já existe em armas como a boarding pike.*
-
 #### Passo Duplo ◆ · Talento 9
 
 `HUMANO` · **Pré-requisito** herança Perna Longa
 
 Você dá um Passo de 5 pés duas vezes.
-
-*Base oficial: [Elf Step](https://pf2.d20pfsrd.com/feat/elf-step/) (elfo, talento 9), igual.*
 
 #### Tontatta Swing ◆ · Talento 9
 
@@ -341,8 +293,6 @@ Você pega o adversário pelos pés e gira. Faça um teste de Atletismo contra a
 - **Falha.** Você não arremessa a criatura.
 - **Falha crítica.** Você não arremessa a criatura, e ela deixa de estar agarrada ou contida por você.
 
-*Base oficial: [Whirling Throw](https://pf2.d20pfsrd.com/feat/whirling-throw/) (monge, talento 6), três níveis depois e sem os ajustes por diferença de tamanho. O nome é o da obra.*
-
 #### Voz de Todas as Coisas · Talento 9
 
 `HUMANO` · **Pré-requisito** Primeiro Sussurro
@@ -352,8 +302,6 @@ O olho abre. Você passa a ouvir o que não tem boca para falar.
 - **Feras.** Você pode fazer perguntas, receber respostas e usar Diplomacia com animais e feras, até com um Rei dos Mares, se ele quiser responder. Não é fala de bicho: é a Voz. Ouvir não é mandar.
 - **Coisas.** Uma vez por dia, você encosta a mão em um objeto por 1 minuto e ouve o eco do acontecimento mais forte ligado a ele. O eco alcança mais longe no tempo conforme o seu nível: o último ano no 9º, a última década no 11º, o último século no 15º, e a história inteira do objeto no 17º. É o efeito da magia *object reading*, de um círculo igual à metade do seu nível.
 
-*Base oficial: Animal Speaker e Speak with the Sleeping (sprite, talentos 5), que dão exatamente a conversa com animais e a leitura de objetos uma vez por dia. Aqui os dois chegam juntos, quatro níveis depois, e sem magia: na obra, a Voz de Todas as Coisas é o dom que o terceiro olho promete.*
-
 ### 13º nível
 
 #### Derruba-Casa · Talento 13
@@ -362,15 +310,11 @@ O olho abre. Você passa a ouvir o que não tem boca para falar.
 
 Na obra, um anão sozinho põe um prédio abaixo. O dano dos seus Golpes corpo a corpo ignora os primeiros 5 pontos de Dureza de objetos, estruturas e veículos.
 
-*Base oficial: Shattering Blows (bárbaro, talento 16), que ignora 5 de Dureza durante a Fúria. É o mesmo talento que o [Gigante](gigante.md) recebe com o nome de Quebra-Navios, e fica marcado para a mesma revisão.*
-
 #### Empunhadura Aprimorada · Talento 13
 
 `HUMANO` · **Pré-requisito** Empunhadura de Dois Cotovelos
 
 A empunhadura estendida não reduz mais o dado de dano da arma.
-
-*Base oficial: é o que Jotun's Battle Stance entrega no 5º nível às ancestralidades Grandes. Um humano Médio chega lá mais tarde.*
 
 #### Ouvir o Que Não Foi Dito ◆◆ · Talento 13
 
@@ -382,8 +326,6 @@ Você escuta o pensamento de uma criatura que enxergue a até 30 pés, com o efe
 - **Sucesso.** Você não ouve nada.
 - **Falha.** Você ouve os pensamentos de superfície da criatura naquele instante.
 - **Falha crítica.** Como a falha, e você pode continuar ouvindo por até 1 minuto, gastando uma ação por rodada para manter a escuta.
-
-*Base oficial: Sense Thoughts (elfo, talento 9, incomum), que dá a mesma magia uma vez por dia.*
 
 ### 17º nível
 
@@ -397,8 +339,6 @@ A Voz deixa de ser sussurro.
 - **Eco.** Você pode usar o eco de objetos de Voz de Todas as Coisas uma vez por hora, em vez de uma vez por dia.
 - **Poneglyphs.** Diante de um texto na língua antiga, você entende do que ele trata e a quem ele se dirige, e o Mestre resume isso em poucas frases. Ler palavra por palavra continua sendo trabalho de arqueólogo.
 
-*Base oficial: a telepatia de Arcane Communication (automaton, talento 1) e da herança Draxie Sprite, com alcance maior, e a troca de uma vez por dia para uma vez por hora de [Incredible Ferocity](https://pf2.d20pfsrd.com/feat/incredible-ferocity/) (orc, talento 13). A parte dos Poneglyphs não tem base oficial: é o que Big Mom espera do terceiro olho, limitado ao que Roger conseguia, que era ouvir o sentido sem ler o texto.*
-
 #### Estatura de Lenda · Talento 17
 
 `HUMANO` · **Pré-requisito** Alcance de Gigante
@@ -406,8 +346,6 @@ A Voz deixa de ser sussurro.
 O sangue de Elbaf termina de despertar, e você passa a ter o porte das lendas dos mares. Seu tamanho passa a ser **Enorme**, e seu alcance passa a ser de 10 pés. Seu equipamento se ajusta ao novo tamanho. Seus Pontos de Vida máximos aumentam em um valor igual ao seu nível.
 
 **Especial** Alcance de Gigante deixa de se limitar a armas de duas mãos sem alcance: enquanto você estiver na postura, o alcance de qualquer arma que você empunhe, e o do seu punho, aumenta em 5 pés.
-
-*Base oficial: Jotun's Heart (Jotunborn, talento 17), igual.*
 
 ---
 

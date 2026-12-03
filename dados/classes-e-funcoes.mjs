@@ -29,25 +29,25 @@ const classe = (chave, nomeOficial, nome, fantasia, naObra, momento, extra = "")
         `<strong>Na obra:</strong> ${naObra}.`,
         `<strong>O momento One Piece:</strong> ${momento}`,
         extra,
-        `<em>Classe oficial: ${nomeOficial}. As regras, as características e os talentos de classe são os do Pathfinder; a classe diz como você luta, e isso inclui o seu estilo.</em>`,
+        `<em>A classe diz como você luta, e isso inclui o seu estilo.</em>`,
       ),
     },
   });
 
 const classes = [
-  classe("guerreiro", "Fighter", "Guerreiro", "Mestre de armas: espada, lança, clava.", "Zoro, Mihawk, Vista, Oden", "a proficiência superior em ataques vale para as formas de Zoan e para o Golpe da Fruta. Nitoryu é o talento Double Slice."),
+  classe("guerreiro", "Fighter", "Guerreiro", "Mestre de armas: espada, lança, clava.", "Zoro, Mihawk, Vista, Oden", "a proficiência superior em ataques vale para as formas de Zoan e para o Golpe da Fruta. Nitoryu é o talento Corte Duplo."),
   classe("lutador", "Monk", "Lutador", "Artes marciais e posturas.", "Sanji, Luffy, Sabo, Lucci", "trocar de estilo no meio da luta: posturas, cada uma com um ataque próprio, e a Rajada de Golpes.", "As magias de qi continuam, com o nome de técnicas de fôlego, e usam a mesma reserva de pontos que o Haki. O Golpe da Fruta entra na Rajada de Golpes."),
   classe("fanfarrao", "Swashbuckler", "Fanfarrão", "Esgrima, bravata e estilo.", "Brook, Cavendish, Buggy", "provocar o inimigo, e só então dar o golpe bonito: ganha <em>panache</em> com bravatas e gasta em finalizadores."),
   classe("brutamontes", "Barbarian", "Brutamontes", "Fúria e força bruta.", "Urouge, Jack, Dorry e Brogy", "perder a cabeça quando machucam um companheiro: PV temporários, dano extra, menos defesa.", "O Instinto Animal combina com Zoan, e o Instinto do Dragão com a Zoan do Seiryu. O Instinto Gigante combina com o Meio-Gigante. O Instinto da Superstição vira o do caçador de usuários de fruta."),
-  classe("atirador", "Gunslinger", "Atirador", "Franco-atirador, pistoleiro.", "Usopp, Yasopp, Izo, Van Augur", "o tiro impossível de Usopp; as duas pistolas de Izo. Caminhos: Sniper, Pistolero, Drifter."),
-  classe("cacador", "Ranger", "Caçador", "Caçador de recompensas, rastreador.", "Zoro no East Blue, Johnny e Yosaku", "“esse é o meu oponente”: Hunt Prey marca uma presa."),
+  classe("atirador", "Gunslinger", "Atirador", "Franco-atirador, pistoleiro.", "Usopp, Yasopp, Izo, Van Augur", "o tiro impossível de Usopp; as duas pistolas de Izo. Vias: Atirador de Elite, Pistolero, Andarilho."),
+  classe("cacador", "Ranger", "Caçador", "Caçador de recompensas, rastreador.", "Zoro no East Blue, Johnny e Yosaku", "“esse é o meu oponente”: Caçar Presa marca uma presa."),
   classe("trapaceiro", "Rogue", "Trapaceiro", "Ladra, espiã, assassino.", "Nami, agentes da Baroque Works e da CP9", "achar a brecha e bater onde dói."),
-  classe("estudioso", "Investigator", "Estudioso", "Plano, dedução, conhecimento.", "Robin, Law", "lutar com o plano pronto: Devise a Stratagem rola o ataque antes de decidir, e vale para o Golpe da Fruta."),
+  classe("estudioso", "Investigator", "Estudioso", "Plano, dedução, conhecimento.", "Robin, Law", "lutar com o plano pronto: Conceber um Estratagema rola o ataque antes de decidir, e vale para o Golpe da Fruta."),
   classe("cientista", "Alchemist", "Cientista", "Remédios, drogas, venenos, bombas.", "Chopper, Caesar, Queen", "Rumble Ball e esteroides de energia: mutagênicos com benefício e preço."),
-  classe("inventor", "Inventor", "Inventor", "Ciborgue, armeiro, engenheiro.", "Franky, Germa 66", "“SUPER!”, até a cola acabar: Overdrive e ações instáveis, que podem falhar."),
+  classe("inventor", "Inventor", "Inventor", "Ciborgue, armeiro, engenheiro.", "Franky, Germa 66", "“SUPER!”, até a cola acabar: Sobrecarga e ações instáveis, que podem falhar."),
   classe("comandante", "Commander", "Comandante", "Bandeira, ordens e táticas.", "Smoker, Bege, Tsuru", "a bandeira pirata: se ela cai, o moral cai junto. Um estandarte com aura e táticas que movem os aliados."),
-  classe("guardiao", "Guardian", "Guardião", "Apanha no lugar dos companheiros.", "Jinbe", "entrar na frente do golpe: Taunt e Intercept Attack."),
-  classe("portador", "Kineticist", "Portador", "A fruta é o estilo de luta.", "Ace, Crocodile, Enel, Barba Branca", "lutar só com o poder: técnicas à vontade, com grandes golpes de esforço.", "O Portador é o Kineticist oficial com a fruta no lugar do elemento: Constituição como atributo-chave, 8 PV por nível, a Presença (a aura cinética) e os passos do portal. Ele começa a campanha já com a fruta, e o espaço de Poder dele é a trilha dela. Escolha o elemento oficial que corresponde à sua fruta (fogo para a Mera Mera, terra para a Gura Gura) e não abra um segundo elemento: ninguém come duas frutas. Zoans não têm versão Portador."),
+  classe("guardiao", "Guardian", "Guardião", "Apanha no lugar dos companheiros.", "Jinbe", "entrar na frente do golpe: Provocar e Interceptar Ataque."),
+  classe("portador", "Kineticist", "Portador", "A fruta é o estilo de luta.", "Ace, Crocodile, Enel, Barba Branca", "lutar só com o poder: técnicas à vontade, com grandes golpes de esforço.", "O Portador luta com a fruta no lugar do elemento: Constituição como atributo-chave, 8 PV por nível, a Presença (a aura cinética) e os passos do portal. Ele começa a campanha já com a fruta, e o espaço de Poder dele é a trilha dela. Escolha o elemento que corresponde à sua fruta (fogo para a Mera Mera, terra para a Gura Gura) e não abra um segundo elemento: ninguém come duas frutas. Zoans não têm versão Portador."),
 ];
 
 /* -------------------------------------------- */
@@ -71,7 +71,7 @@ const funcoes = [
     regras: [saberQueSobe("saber-de-guerra", "Saber de Guerra")],
     descricao: descricaoFuncao(
       "Você dá o rumo, fala pela tripulação e é o primeiro a comprar a briga dela.",
-      "<strong>Melhorias:</strong> Carisma ou Constituição, e uma livre. <strong>Perícia:</strong> Diplomacia. <strong>Saber:</strong> Guerra. <strong>Talento de perícia:</strong> Group Impression.",
+      "<strong>Melhorias:</strong> Carisma ou Constituição, e uma livre. <strong>Perícia:</strong> Diplomacia. <strong>Saber:</strong> Guerra. <strong>Talento de perícia:</strong> Impressionar Grupo.",
       "A bandeira da tripulação funciona como o estandarte do Comandante: enquanto ela está hasteada e à vista, você e os aliados a até 30 pés dela recebem +1 de bônus de estado em salvamentos de Vontade e contra medo; se ela for destruída ou roubada, quem estava sob ela fica amedrontado 1.",
     ),
   }),
@@ -89,7 +89,7 @@ const funcoes = [
     ],
     descricao: descricaoFuncao(
       "Você é quem a tripulação manda na frente quando a conversa acaba.",
-      "<strong>Melhorias:</strong> Força ou Constituição, e uma livre. <strong>Perícia:</strong> Atletismo. <strong>Saber:</strong> Guerra. <strong>Talento de perícia:</strong> Titan Wrestler.",
+      "<strong>Melhorias:</strong> Força ou Constituição, e uma livre. <strong>Perícia:</strong> Atletismo. <strong>Saber:</strong> Guerra. <strong>Talento de perícia:</strong> Lutador Titânico.",
       "+2 de bônus de circunstância na iniciativa quando a luta começa a bordo do próprio navio. <em>No Foundry: ligue a opção “Combatente: a luta começa a bordo do próprio navio” antes de rolar.</em>",
     ),
   }),
@@ -103,7 +103,7 @@ const funcoes = [
     regras: [saberQueSobe("saber-de-navegacao", "Saber de Navegação")],
     descricao: descricaoFuncao(
       "Você lê o céu, o vento e as correntes, e é por sua causa que o navio chega.",
-      "<strong>Melhorias:</strong> Sabedoria ou Inteligência, e uma livre. <strong>Perícia:</strong> Natureza. <strong>Saber:</strong> Navegação. <strong>Talento de perícia:</strong> Assurance.",
+      "<strong>Melhorias:</strong> Sabedoria ou Inteligência, e uma livre. <strong>Perícia:</strong> Natureza. <strong>Saber:</strong> Navegação. <strong>Talento de perícia:</strong> Certeza.",
       "Você prevê o clima e os perigos do mar com horas de antecedência.",
     ),
   }),
@@ -120,7 +120,7 @@ const funcoes = [
     ],
     descricao: descricaoFuncao(
       "O leme é seu. Em tempestade, perseguição ou abordagem, o navio faz o que as suas mãos mandam.",
-      "<strong>Melhorias:</strong> Destreza ou Sabedoria, e uma livre. <strong>Perícia:</strong> Acrobatismo. <strong>Saber:</strong> Pilotagem. <strong>Talento de perícia:</strong> Steady Balance.",
+      "<strong>Melhorias:</strong> Destreza ou Sabedoria, e uma livre. <strong>Perícia:</strong> Acrobatismo. <strong>Saber:</strong> Pilotagem. <strong>Talento de perícia:</strong> Equilíbrio Estável.",
       "Você rola pilotagem na iniciativa quando está ao leme e recebe +1 de bônus de circunstância nos testes de pilotagem.",
     ),
   }),
@@ -134,7 +134,7 @@ const funcoes = [
     regras: [saberQueSobe("saber-de-guerra", "Saber de Guerra")],
     descricao: descricaoFuncao(
       "Do cesto da gávea você vê primeiro, e dos canhões você acerta primeiro.",
-      "<strong>Melhorias:</strong> Destreza ou Sabedoria, e uma livre. <strong>Perícia:</strong> Sobrevivência. <strong>Saber:</strong> Guerra. <strong>Talento de perícia:</strong> Experienced Tracker.",
+      "<strong>Melhorias:</strong> Destreza ou Sabedoria, e uma livre. <strong>Perícia:</strong> Sobrevivência. <strong>Saber:</strong> Guerra. <strong>Talento de perícia:</strong> Rastreador Experiente.",
       "Você opera canhões sem penalidade.",
     ),
   }),
@@ -148,7 +148,7 @@ const funcoes = [
     regras: [saberQueSobe("saber-de-culinaria", "Saber de Culinária")],
     descricao: descricaoFuncao(
       "Ninguém passa fome no seu navio, e ninguém luta de barriga vazia.",
-      "<strong>Melhorias:</strong> Constituição ou Inteligência, e uma livre. <strong>Perícia:</strong> Sobrevivência. <strong>Saber:</strong> Culinária. <strong>Talento de perícia:</strong> Seasoned.",
+      "<strong>Melhorias:</strong> Constituição ou Inteligência, e uma livre. <strong>Perícia:</strong> Sobrevivência. <strong>Saber:</strong> Culinária. <strong>Talento de perícia:</strong> Habilidoso.",
       "Uma vez por dia, uma refeição sua dá a cada aliado Pontos de Vida temporários iguais ao seu nível.",
     ),
   }),
@@ -162,8 +162,8 @@ const funcoes = [
     regras: [saberQueSobe("saber-de-guerra", "Saber de Guerra")],
     descricao: descricaoFuncao(
       "Você mantém a tripulação de pé, costurando no meio do tiroteio se for preciso.",
-      "<strong>Melhorias:</strong> Constituição ou Sabedoria, e uma livre. <strong>Perícia:</strong> Medicina. <strong>Saber:</strong> Guerra. <strong>Talento de perícia:</strong> Battle Medicine.",
-      "Uma vez por dia, você usa Battle Medicine em quem já estaria imune a ela naquele dia.",
+      "<strong>Melhorias:</strong> Constituição ou Sabedoria, e uma livre. <strong>Perícia:</strong> Medicina. <strong>Saber:</strong> Guerra. <strong>Talento de perícia:</strong> Medicina de Batalha.",
+      "Uma vez por dia, você usa Medicina de Batalha em quem já estaria imune a ela naquele dia.",
     ),
   }),
   funcao({
@@ -176,7 +176,7 @@ const funcoes = [
     regras: [saberQueSobe("saber-de-engenharia", "Saber de Engenharia")],
     descricao: descricaoFuncao(
       "O navio é um companheiro, e é você quem cuida dele.",
-      "<strong>Melhorias:</strong> Força ou Inteligência, e uma livre. <strong>Perícia:</strong> Ofícios. <strong>Saber:</strong> Engenharia. <strong>Talento de perícia:</strong> Quick Repair.",
+      "<strong>Melhorias:</strong> Força ou Inteligência, e uma livre. <strong>Perícia:</strong> Ofícios. <strong>Saber:</strong> Engenharia. <strong>Talento de perícia:</strong> Reparo Rápido.",
       "Você conserta o navio em metade do tempo.",
     ),
   }),
@@ -190,7 +190,7 @@ const funcoes = [
     regras: [saberQueSobe("saber-de-teatro", "Saber de Teatro")],
     descricao: descricaoFuncao(
       "Toda tripulação de respeito tem um músico. Sem ele, a viagem é só trabalho.",
-      "<strong>Melhorias:</strong> Destreza ou Carisma, e uma livre. <strong>Perícia:</strong> Atuação. <strong>Saber:</strong> Teatro. <strong>Talento de perícia:</strong> Fascinating Performance.",
+      "<strong>Melhorias:</strong> Destreza ou Carisma, e uma livre. <strong>Perícia:</strong> Atuação. <strong>Saber:</strong> Teatro. <strong>Talento de perícia:</strong> Performance Fascinante.",
       "Uma canção de trabalho sua dá à tripulação bônus em tarefas longas, a critério do Mestre.",
     ),
   }),
@@ -208,7 +208,7 @@ const funcoes = [
     ],
     descricao: descricaoFuncao(
       "Você procura o que o mundo quis esquecer, e sabe ler o que encontra.",
-      "<strong>Melhorias:</strong> Inteligência ou Sabedoria, e uma livre. <strong>Perícia:</strong> Sociedade. <strong>Saber:</strong> História. <strong>Talento de perícia:</strong> Multilingual.",
+      "<strong>Melhorias:</strong> Inteligência ou Sabedoria, e uma livre. <strong>Perícia:</strong> Sociedade. <strong>Saber:</strong> História. <strong>Talento de perícia:</strong> Poliglota.",
       "+1 de bônus de circunstância para Recordar Conhecimento sobre história e povos antigos.",
     ),
   }),

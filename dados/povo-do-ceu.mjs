@@ -207,7 +207,7 @@ const ancestralidades = [
     ancestralidade: POVO_DO_CEU,
     img: medalhao("shandia"),
     descricao: paragrafos(
-      "<em>Wyper, Laki, Kamakiri, Aisa, Kalgara.</em> Cada tatuagem sua é uma história de guerra, e a sua gente não sabe o que é parar. Você recebe <strong>10 Pontos de Vida</strong> da ancestralidade em vez de 8, e ganha o talento geral Diehard: você só morre ao chegar a morrendo 5, em vez de morrendo 4.",
+      "<em>Wyper, Laki, Kamakiri, Aisa, Kalgara.</em> Cada tatuagem sua é uma história de guerra, e a sua gente não sabe o que é parar. Você recebe <strong>10 Pontos de Vida</strong> da ancestralidade em vez de 8, e ganha o talento geral Duro de Matar: você só morre ao chegar a morrendo 5, em vez de morrendo 4.",
     ),
     regras: [
       { key: "ActiveEffectLike", mode: "override", path: "system.attributes.ancestryhp", value: 10 },
@@ -271,7 +271,7 @@ const talentos = [
     tracos: ["povo-do-ceu"],
     img: "icons/magic/perception/silhouette-stealth-shadow.webp",
     descricao: paragrafos(
-      "Você aprendeu a guerra do jeito shandia, na mata fechada e sem ser visto. Você fica treinado em Furtividade (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Terrain Stalker para vegetação rasteira.",
+      "Você aprendeu a guerra do jeito shandia, na mata fechada e sem ser visto. Você fica treinado em Furtividade (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Esgueirador de Terreno para vegetação rasteira.",
     ),
     regras: [
       { key: "ActiveEffectLike", mode: "upgrade", path: "system.skills.stealth.rank", value: 1 },

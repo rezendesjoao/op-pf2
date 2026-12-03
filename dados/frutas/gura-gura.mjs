@@ -217,7 +217,6 @@ const doPortador = [
     img: "icons/magic/earth/orb-stone-smoke-teal.webp",
     descricao: paragrafos(
       "<em>A veia da terra.</em> Você sente tudo o que toca o chão dentro da sua Presença.",
-      "<em>Base oficial: o impulso Geologic Attunement.</em>",
     ),
   }),
   tecnicaDoPortador(GURA, {
@@ -229,7 +228,6 @@ const doPortador = [
     img: "icons/magic/earth/projectile-stone-landslide.webp",
     descricao: paragrafos(
       `<em>A queda do céu.</em> Um cilindro de 60 pés de largura e 80 de altura, a até 360 pés: cada criatura nele sofre @Damage[${dados(4, 6)}d12[bludgeoning]|options:area-damage]{4d12 de dano contundente} (+1d12 a cada 2 níveis), com salvamento básico de @Check[fortitude|against:class|basic|options:area-effect]{Fortitude}, e quem falhar é jogado 40 pés para baixo.`,
-      "<em>Base oficial: o impulso Weight of Stone.</em>",
     ),
   }),
   tecnicaDoPortador(GURA, {
@@ -241,7 +239,6 @@ const doPortador = [
     img: "icons/magic/earth/barrier-stone-brown-green.webp",
     descricao: paragrafos(
       "<em>O paredão de rocha.</em> Você ergue uma muralha de pedra de até 120 pés de comprimento.",
-      "<em>Base oficial: o impulso Rock Rampart.</em>",
     ),
   }),
 ];

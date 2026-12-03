@@ -84,7 +84,7 @@ const ancestralidades = [
     img: medalhao("tritao"),
     descricao: paragrafos(
       "<em>Jinbe, Arlong, Hatchan, Fisher Tiger, Hody.</em> Você é o que a superfície chama de homem-peixe. Nasceu com dez vezes a força de um humano, e desde criança levanta o que eles só movem em grupo.",
-      "Você fica treinado em Atletismo (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Hefty Hauler, que aumenta em 2 os seus limites de Volume.",
+      "Você fica treinado em Atletismo (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Carregador Robusto, que aumenta em 2 os seus limites de Volume.",
       "Suas Velocidades são as da ancestralidade: 20 pés em terra e 25 pés nadando.",
     ),
     regras: [
@@ -189,7 +189,7 @@ const talentos = [
     tracos: ["povo-do-mar"],
     img: "icons/skills/trades/music-singing-voice-blue.webp",
     descricao: paragrafos(
-      "O som viaja longe debaixo d'água, e o seu povo sempre cantou. Você fica treinado em Atuação (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Virtuosic Performer para canto. Sua voz se propaga igual dentro e fora d'água.",
+      "O som viaja longe debaixo d'água, e o seu povo sempre cantou. Você fica treinado em Atuação (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Artista Virtuoso para canto. Sua voz se propaga igual dentro e fora d'água.",
     ),
     regras: [
       { key: "ActiveEffectLike", mode: "upgrade", path: "system.skills.performance.rank", value: 1 },

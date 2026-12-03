@@ -186,7 +186,7 @@ const ancestralidades = [
     descricao: paragrafos(
       "Você tem sangue de gigante: um pai ou uma mãe de Elbaf, ou um antepassado que ninguém mais lembra. Mede de três a seis metros, e o mundo foi construído pequeno demais para você.",
       "Seu tamanho é <strong>Grande</strong> em vez de Médio, e você recebe <strong>10 Pontos de Vida</strong> da ancestralidade em vez de 8. Você ganha o traço gigante. Como todo personagem Grande, você ocupa 2 × 2 quadrados e <strong>seu alcance continua sendo de 5 pés</strong>.",
-      "Você pode escolher talentos da ancestralidade Gigante como se fossem de humano, do mesmo jeito que o meio-elfo oficial faz com os talentos de elfo. Ficam de fora os que pedem uma herança de gigante ou o tamanho Enorme.",
+      "Você pode escolher talentos da ancestralidade Gigante como se fossem de humano. Ficam de fora os que pedem uma herança de gigante ou o tamanho Enorme.",
       "<strong>Personagens Grandes.</strong> Ser Grande não aumenta o alcance: só talentos fazem isso. Você dá cobertura padrão, em vez de cobertura menor, a criaturas Pequenas ou menores. Em uma passagem de 5 pés de largura você consegue se mover, mas cada quadrado conta como terreno difícil; mais estreito que isso, só se espremendo. Num navio isso pesa: corredores e cabines costumam ter 5 pés. Armas e armaduras do seu tamanho não custam mais caro.",
       "<em>No Foundry: o navegador de talentos do espaço de ancestralidade passa a mostrar também os talentos de Gigante.</em>",
     ),
@@ -245,7 +245,7 @@ const ancestralidades = [
     descricao: paragrafos(
       "Você é um anão da tribo Tontatta, o povo que vive debaixo de Green Bit e que Dressrosa inteira conhece como “as fadas”. Mede um palmo. Para a sua gente, todo o resto do mundo é feito de “humanos grandes”, e é por isso que os anões entram aqui como uma tribo humana. Você tem uma cauda felpuda com miolo de osso, corre mais do que o olho acompanha e é muito mais forte do que parece.",
       "Seu tamanho é <strong>Miúdo</strong> em vez de Médio, e você recebe <strong>6 Pontos de Vida</strong> da ancestralidade em vez de 8. Sua Velocidade continua sendo de 25 pés.",
-      "<strong>Força de gente grande.</strong> Você ganha o talento de perícia Titan Wrestler mesmo sem cumprir os pré-requisitos. Com ele você consegue Agarrar, Desarmar, Empurrar, Derrubar e Reposicionar criaturas até dois tamanhos maiores que você, ou seja, até o tamanho Médio. Além disso, seus limites de Volume são os de uma criatura Média, em vez de caírem pela metade.",
+      "<strong>Força de gente grande.</strong> Você ganha o talento de perícia Lutador Titânico mesmo sem cumprir os pré-requisitos. Com ele você consegue Agarrar, Desarmar, Empurrar, Derrubar e Reposicionar criaturas até dois tamanhos maiores que você, ou seja, até o tamanho Médio. Além disso, seus limites de Volume são os de uma criatura Média, em vez de caírem pela metade.",
       "<strong>Personagens Miúdos.</strong> Você ocupa menos de um quadrado: pode entrar no espaço de outra criatura e terminar o movimento nele, e as outras criaturas podem fazer o mesmo com o seu. Seu alcance é 0, então para golpear corpo a corpo você precisa estar dentro do espaço do alvo; uma arma com o traço alcance dá a você 5 pés, e é por isso que a arma tradicional dos Tontatta é a lança. Estar no espaço de uma criatura maior não dá cobertura sozinho. Armas, armaduras e itens do seu tamanho têm as mesmas estatísticas e o mesmo preço.",
       "<strong>Carona.</strong> Você pode viajar no ombro, no chapéu ou na mochila de um aliado pelo menos dois tamanhos maior, o que inclui qualquer personagem Médio. Os dois usam a pior iniciativa, e cada um tem duas ações por turno em vez de três.",
       "<strong>Crédulo (regra opcional).</strong> Um Tontatta acredita no que lhe dizem. Isso não dá penalidade nenhuma. Quando você engole uma mentira descarada de um personagem do Mestre e isso complica a vida do grupo, o Mestre pode dar a você 1 Ponto de Vontade, no máximo uma vez por sessão.",
@@ -335,7 +335,7 @@ const ancestralidades = [
     ancestralidade: MINK,
     img: "modules/op-pf2/assets/ancestralidades/mink-saltador.webp",
     descricao: paragrafos(
-      "<em>Coelhos, lebres, cangurus, gazelas.</em> Suas pernas são molas. Você ganha o talento de perícia Powerful Leap mesmo sem cumprir os pré-requisitos: quando Salta, você pode subir 5 pés em um salto vertical, e a distância do seu salto horizontal aumenta em 5 pés.",
+      "<em>Coelhos, lebres, cangurus, gazelas.</em> Suas pernas são molas. Você ganha o talento de perícia Salto Poderoso mesmo sem cumprir os pré-requisitos: quando Salta, você pode subir 5 pés em um salto vertical, e a distância do seu salto horizontal aumenta em 5 pés.",
       "Além disso, para calcular a distância dos seus Saltos, sua Velocidade conta como 30 pés se for menor que isso. Na prática, você salta 20 pés na horizontal ou 5 pés para cima com uma ação.",
     ),
     regras: [{ key: "GrantItem", uuid: oficial("feats-srd", "Powerful Leap") }],
@@ -368,7 +368,7 @@ const ancestralidades = [
     ancestralidade: MINK,
     img: "modules/op-pf2/assets/ancestralidades/mink-escalador.webp",
     descricao: paragrafos(
-      "<em>Macacos, esquilos, cabras, ovelhas.</em> Você cresceu nos galhos, nos mastros ou nas encostas, e suas patas traseiras agarram tão bem quanto as mãos. Você ganha o talento de perícia Combat Climber. Você consegue Escalar usando só os pés e a cauda, com as duas mãos livres, desde que esteja descalço. E quando obtém um sucesso em um teste de Atletismo para Escalar, você obtém um sucesso crítico.",
+      "<em>Macacos, esquilos, cabras, ovelhas.</em> Você cresceu nos galhos, nos mastros ou nas encostas, e suas patas traseiras agarram tão bem quanto as mãos. Você ganha o talento de perícia Escalador de Combate. Você consegue Escalar usando só os pés e a cauda, com as duas mãos livres, desde que esteja descalço. E quando obtém um sucesso em um teste de Atletismo para Escalar, você obtém um sucesso crítico.",
     ),
     regras: [
       { key: "GrantItem", uuid: oficial("feats-srd", "Combat Climber") },
@@ -502,7 +502,7 @@ const talentosHumanos = [
     prerequisitos: ["herança Meio-Gigante"],
     img: "icons/magic/control/buff-strength-muscle-damage.webp",
     descricao: paragrafos(
-      "Você cresceu derrubando coisas maiores que você, e olha que isso é difícil de achar. Você fica treinado em Atletismo (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Titan Wrestler, que deixa você Agarrar, Desarmar, Empurrar, Derrubar e Reposicionar criaturas até dois tamanhos maiores. Para um personagem Grande, isso vai até o tamanho Imenso. Os Reis dos Mares que se cuidem.",
+      "Você cresceu derrubando coisas maiores que você, e olha que isso é difícil de achar. Você fica treinado em Atletismo (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Lutador Titânico, que deixa você Agarrar, Desarmar, Empurrar, Derrubar e Reposicionar criaturas até dois tamanhos maiores. Para um personagem Grande, isso vai até o tamanho Imenso. Os Reis dos Mares que se cuidem.",
     ),
     regras: [
       { key: "ActiveEffectLike", mode: "upgrade", path: "system.skills.athletics.rank", value: 1 },
@@ -682,7 +682,7 @@ const talentosDasTribosNovas = [
     prerequisitos: ["herança Três Olhos"],
     img: "icons/equipment/head/mask-carved-wood-white.webp",
     descricao: paragrafos(
-      "Você passou a vida escondendo um olho, e quem esconde um olho aprende a esconder o resto. Você fica treinado em Enganação (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Lengthy Diversion: quando você obtém um sucesso crítico em Criar uma Distração, continua escondido depois do fim do turno.",
+      "Você passou a vida escondendo um olho, e quem esconde um olho aprende a esconder o resto. Você fica treinado em Enganação (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Distração Prolongada: quando você obtém um sucesso crítico em Criar uma Distração, continua escondido depois do fim do turno.",
     ),
     regras: [
       { key: "ActiveEffectLike", mode: "upgrade", path: "system.skills.deception.rank", value: 1 },
@@ -698,7 +698,7 @@ const talentosDasTribosNovas = [
     prerequisitos: ["herança Anão Tontatta"],
     img: "icons/skills/trades/farming-plant-seedling-gray.webp",
     descricao: paragrafos(
-      "Os Tontatta dizem que cultivam qualquer planta, e é verdade. Você fica treinado em Natureza (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Natural Medicine, que deixa você usar Natureza no lugar de Medicina para Tratar Ferimentos.",
+      "Os Tontatta dizem que cultivam qualquer planta, e é verdade. Você fica treinado em Natureza (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Medicina Natural, que deixa você usar Natureza no lugar de Medicina para Tratar Ferimentos.",
     ),
     regras: [
       { key: "ActiveEffectLike", mode: "upgrade", path: "system.skills.nature.rank", value: 1 },
@@ -714,7 +714,7 @@ const talentosDasTribosNovas = [
     prerequisitos: ["herança Anão Tontatta"],
     img: "icons/containers/bags/coinpouch-simple-leather-brown.webp",
     descricao: paragrafos(
-      "Em Dressrosa, quando alguma coisa some, a culpa é das fadas. As fadas são vocês. Você fica treinado em Ladroagem (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Pickpocket, que deixa você Furtar o que está guardado em bolso sem a penalidade de −5.",
+      "Em Dressrosa, quando alguma coisa some, a culpa é das fadas. As fadas são vocês. Você fica treinado em Ladroagem (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Punga, que deixa você Furtar o que está guardado em bolso sem a penalidade de −5.",
     ),
     regras: [
       { key: "ActiveEffectLike", mode: "upgrade", path: "system.skills.thievery.rank", value: 1 },
@@ -887,7 +887,7 @@ const renomeado = (chave, nomeOficial, nome, texto, extras = {}) =>
     oficial: nomeOficial,
     alteracoes: {
       name: nome,
-      "system.description.value": paragrafos(texto, `<em>Talento oficial: ${nomeOficial}.</em>`),
+      "system.description.value": paragrafos(texto),
       ...extras,
     },
   });
@@ -899,7 +899,7 @@ const talentosHumanosOficiais = [
   renomeado("estilo-excentrico", "Unconventional Weaponry", "Estilo Excêntrico", "Você aprendeu a usar uma arma de outra cultura. Escolha uma arma incomum simples ou marcial, ou uma arma comum de outra ancestralidade: você ganha acesso a ela, e para fins de proficiência a arma marcial conta como simples e a avançada como marcial."),
   renomeado("treino-geral", "General Training", "Treino Geral", "Você ganha um talento geral de 1º nível. Você precisa cumprir os pré-requisitos dele, mas pode escolhê-lo mais tarde na criação do personagem para decidir quais pré-requisitos cumpre."),
   renomeado("jeito-pra-coisa", "Natural Skill", "Jeito pra Coisa", "Você fica treinado em duas perícias à sua escolha."),
-  renomeado("improviso-de-marujo", "Clever Improviser", "Improviso de Marujo", "Você aprendeu a resolver situações para as quais não se preparou. Você ganha o talento geral Untrained Improvisation e pode tentar ações de perícia que normalmente exigem treino, mesmo destreinado."),
+  renomeado("improviso-de-marujo", "Clever Improviser", "Improviso de Marujo", "Você aprendeu a resolver situações para as quais não se preparou. Você ganha o talento geral Improvisação Destreinada e pode tentar ações de perícia que normalmente exigem treino, mesmo destreinado."),
   renomeado("faro-de-tripulacao", "Sense Allies", "Faro de Tripulação", "Você sempre sabe por onde anda a sua tripulação. Aliados voluntários a até 60 pés que estariam não detectados por você ficam apenas escondidos, e o teste simples para mirar em um aliado escondido é CD 5 em vez de 11."),
   renomeado("alma-de-tripulacao", "Cooperative Soul", "Alma de Tripulação", "Se você é pelo menos especialista na perícia usada para Prestar Auxílio, todo resultado do teste abaixo de um sucesso crítico vira um sucesso.", { "system.prerequisites.value": [{ value: "Laços de Nakama" }] }),
   renomeado("um-por-todos", "Group Aid", "Um por Todos", "Depois de Prestar Auxílio a um aliado em um teste de perícia, você pode auxiliar os outros aliados no mesmo teste como ação livre."),
@@ -995,7 +995,7 @@ const talentosMink = [
     tracos: ["mink"],
     img: "icons/skills/social/diplomacy-handshake-yellow.webp",
     descricao: paragrafos(
-      "Você faz amizade encostando o rosto, e funciona mais do que deveria. Você fica treinado em Diplomacia (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Hobnobber, que reduz à metade o tempo para reunir informações.",
+      "Você faz amizade encostando o rosto, e funciona mais do que deveria. Você fica treinado em Diplomacia (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Camarada, que reduz à metade o tempo para reunir informações.",
     ),
     regras: [
       { key: "ActiveEffectLike", mode: "upgrade", path: "system.skills.diplomacy.rank", value: 1 },

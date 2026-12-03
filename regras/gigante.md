@@ -26,8 +26,6 @@ Como em qualquer ancestralidade do Pathfinder, você pode trocar as melhorias e 
 
 **Rara** aqui quer dizer o mesmo que no Pathfinder: a opção só entra na mesa se o Mestre topar. Um gigante muda os mapas, o navio e o jeito de montar os encontros.
 
-*Base oficial: o bloco é o do Jotunborn (*Battlecry!*), a ancestralidade oficial de gigantes, que também é rara: 10 PV, 25 pés de Velocidade, melhoria em Força e nenhuma habilidade de combate na base. O Minotaur (*Howl of the Wild*) usa o mesmo chassi com Força e Constituição. Mudam três coisas. O tamanho sobe um degrau, de Grande para Enorme. A falha vai para Destreza em vez de Carisma, como no Poppet oficial. E não há visão na penumbra.*
-
 > **Personagens Enormes** (extensão deste homebrew)
 >
 > As regras oficiais de personagens grandes param no tamanho Grande (*Howl of the Wild*, pág. 9), e o único caminho oficial até o tamanho Enorme é um talento de 17º nível. Aqui a mesma lógica sobe um degrau. O que já é regra geral do Pathfinder está marcado.
@@ -105,8 +103,6 @@ Você cresceu ouvindo que um guerreiro que morre de espada na mão é recebido p
 
 Quando você obtém um sucesso em um salvamento contra um efeito de medo, obtém um sucesso crítico. Você recebe +1 de bônus de circunstância em salvamentos de Vontade contra efeitos de medo, e +2 de bônus de circunstância na sua CD de Vontade contra tentativas de Desmoralizar você.
 
-*Base oficial: Goloma Courage (goloma, talento 1), igual. Uma herança oficial vale um talento de 1º nível.*
-
 ### Gigante de Sangue Antigo
 
 Os gigantes antigos, os primeiros conquistadores do Novo Mundo, já não existem de sangue puro. O sangue deles ainda aparece de vez em quando, sem aviso, até entre irmãos: um par de chifres, dentes de fera, pele vermelha, verde ou azul, e um corpo que passa a cabeça dos outros gigantes.
@@ -115,8 +111,6 @@ Você ganha o ataque desarmado **chifres**: 1d8 de dano perfurante, com o traço
 
 Ser maior que os outros gigantes não muda a sua categoria de tamanho.
 
-*Base oficial: os chifres do Minotaur, que são 1d8 perfurante sem outros traços. É o mesmo ataque do talento Chifres do [Mink](mink.md).*
-
 ### Gigante Gentil
 
 Seu povo vive longe de Elbaf e não vê honra nenhuma em morrer de espada na mão. Ou então você cresceu entre gente pequena, num quartel da Marinha ou numa cidade de porto. Nos dois casos aprendeu o que um guerreiro de Elbaf nunca precisou aprender: dobrar os joelhos, medir a força e olhar onde pisa.
@@ -124,8 +118,6 @@ Seu povo vive longe de Elbaf e não vê honra nenhuma em morrer de espada na mã
 Em lugares apertados você segue as regras de um personagem **Grande**, e não as de um Enorme: uma passagem de 10 pés de largura não atrapalha, uma de 5 pés conta como terreno difícil, e só abaixo disso você precisa se espremer (Squeeze). Você também ganha o talento de perícia Quick Squeeze mesmo sem cumprir os pré-requisitos, e com ele avança 5 pés por rodada ao se espremer, ou 10 em um sucesso crítico.
 
 Seu tamanho continua Enorme para todo o resto.
-
-*Base oficial: as três ancestralidades Grandes oficiais têm uma herança que desce um tamanho (Plane-Hopper Jotunborn, Littlehorn Minotaur, Ponygait Centaur). O Gigante Gentil não muda de tamanho. Ele fica só com a parte prática da troca, mais o talento de perícia [Quick Squeeze](https://pf2.d20pfsrd.com/feat/quick-squeeze/).*
 
 ---
 
@@ -165,8 +157,6 @@ O caminho contrário também vale. O Meio-Gigante pode escolher os talentos da l
 
 Cada passo seu vale quatro dos outros. Sua Velocidade aumenta em 5 pés.
 
-*Base oficial: [Nimble Elf](https://pf2.d20pfsrd.com/feat/nimble-elf/) (elfo, talento 1), igual.*
-
 #### Pelagem de Yeti · Talento 1
 
 `GIGANTE`
@@ -175,15 +165,11 @@ Você descende de uma das tribos das neves, como os irmãos Yeti Cool: pelo bran
 
 **Especial** Você só pode escolher este talento no 1º nível.
 
-*Base oficial: a herança Glacier Cavern Minotaur, igual. Aqui ela vira talento para que qualquer herança possa ter pelo, do mesmo jeito que qualquer mink pode ter chifres.*
-
 #### Punho de Elbaf · Talento 1
 
 `GIGANTE`
 
 Você treinou o punho como os outros treinam o machado. O dado de dano do seu punho aumenta para 1d6, e você não sofre penalidade ao fazer um ataque letal com ele.
-
-*Base oficial: a herança Warrior Jotunborn, igual.*
 
 #### Saber de Elbaf · Talento 1
 
@@ -191,23 +177,17 @@ Você treinou o punho como os outros treinam o machado. O dado de dano do seu pu
 
 Você aprendeu o que todo filho de Elbaf aprende: caçar, lutar e contar a história dos heróis. Você fica treinado em Atletismo e em Sobrevivência. Se já ficaria treinado em uma delas pela biografia ou pela classe, escolhe outra perícia no lugar. Você também fica treinado em Saber de Elbaf.
 
-*Base oficial: Jotunborn Lore (Jotunborn, talento 1), com as perícias trocadas.*
-
 #### Séculos de Estrada · Talento 1
 
 `GIGANTE` · **Pré-requisito** você tem pelo menos 100 anos de idade
 
 Cem anos dão tempo de fazer um pouco de tudo. Durante os preparativos diários, você repassa o que já viveu e fica treinado em uma perícia à sua escolha, até os próximos preparativos. Por ser temporária, essa proficiência não serve de pré-requisito para um aumento de perícia nem para uma opção permanente, como um talento.
 
-*Base oficial: [Ancestral Longevity](https://pf2.d20pfsrd.com/feat/ancestral-longevity/) (elfo, talento 1), igual, inclusive na idade mínima.*
-
 #### Sombra de Gigante · Talento 1
 
 `GIGANTE`
 
 Você nem precisa abrir a boca: basta ficar de pé. Você fica treinado em Intimidação (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Intimidating Glare, que deixa você Desmoralizar só com o olhar.
-
-*Base oficial: a herança Battle-Ready Orc, igual. Skull Creeper (ratfolk, talento 1) entrega o mesmo par por um talento.*
 
 ### 5º nível
 
@@ -217,15 +197,11 @@ Você nem precisa abrir a boca: basta ficar de pé. Você fica treinado em Intim
 
 Você fecha a distância com um passo e já chega com a mão aberta. Você dá um Passo e tenta Agarrar uma criatura com um teste de Atletismo.
 
-*Base oficial: Jotun's Grasp (Jotunborn, talento 5), igual.*
-
 #### Derruba-Portão ◆◆ · Talento 5
 
 `FLOREIO` `GIGANTE` · **Pré-requisito** treinado em Atletismo
 
 Porta é sugestão. Você Anda duas vezes. Uma vez durante esse movimento, se passar por uma porta, janela, cerca, parede ou obstáculo parecido, ou terminar adjacente a um, você pode tentar Arrombar (Force Open) o obstáculo com Atletismo, com +1 de bônus de circunstância. Se falhar, seu movimento termina no obstáculo.
-
-*Base oficial: Bashing Charge (bárbaro, talento 2), igual, três níveis depois.*
 
 ### 9º nível
 
@@ -235,15 +211,11 @@ Porta é sugestão. Você Anda duas vezes. Uma vez durante esse movimento, se pa
 
 Você aprendeu a andar, correr e brigar com gente pendurada. Quando um aliado viaja no seu ombro pela regra de passageiros (veja o quadro Personagens Enormes), só ele gasta a ação por turno para se segurar: você continua com as suas três. Você leva até dois passageiros desse jeito, um em cada ombro.
 
-*Base oficial: a regra Riding PCs (*Howl of the Wild*) cobra uma ação de cada um, e a habilidade Mount do Centaur é o exemplo oficial de ancestralidade feita para carregar aliados. Tirar a ação do carregador é extensão deste homebrew.*
-
 #### Investida de Chifres ◆◆ · Talento 9
 
 `GIGANTE` · **Pré-requisito** herança Gigante de Sangue Antigo
 
 Você baixa a cabeça e não para. Você Anda duas vezes e faz um Golpe de chifres. Se terminar a pelo menos 20 pés de onde começou, o Golpe também causa 1d6 de dano persistente de sangramento.
-
-*Base oficial: Goring Charge (Minotaur, talento 9), igual.*
 
 ### 13º nível
 
@@ -255,23 +227,17 @@ A Lança de Elbaf. Você gira a arma com o corpo inteiro e solta o golpe no ar, 
 
 **Especial** O Hakoku de verdade é dado por dois. Se um aliado adjacente que também tenha este talento gastar a reação para golpear junto, a linha passa a ter 120 pés e o dano aumenta em 2d6. O uso diário dos dois é gasto.
 
-*Base oficial: Pummeling Whirlpool (merfolk, talento 13), com os mesmos números (duas ações, uma vez por dia, 8d6 que viram 11d6 no 17º nível, salvamento básico de Reflexos), trocando a emanação por uma linha. O golpe em dupla é próprio deste homebrew: na obra, Hakoku é o golpe que Dorry e Brogy dão juntos.*
-
 #### Passar por Cima ◆◆◆ · Talento 13
 
 `FLOREIO` `GIGANTE`
 
 Você simplesmente atravessa. Você Anda até o dobro da sua Velocidade e pode cruzar o espaço de criaturas pelo menos dois tamanhos menores que você. Cada criatura cujo espaço você cruza sofre 3d8 de dano contundente mais o seu modificador de Força, com um salvamento básico de Reflexos contra a sua CD de classe. Em uma falha crítica, ela também fica desprevenida até o fim do seu próximo turno. Cada criatura só sofre o dano uma vez, e você precisa terminar o movimento em um espaço livre. O dano aumenta para 4d8 no 19º nível.
 
-*Base oficial: Trampling Charge (arquétipo Cavalier, talento 10) e Eidolon's Trample (Summoner, talento 16), que fazem exatamente isso com a montaria e com o eidolon. É a habilidade Trample dos monstros grandes. O dado do pisão foi fixado em d8 para não depender da arma.*
-
 #### Quebra-Navios · Talento 13
 
 `GIGANTE`
 
 Casco, muralha e portão são feitos para aguentar gente pequena. O dano dos seus Golpes corpo a corpo ignora os primeiros 5 pontos de Dureza de objetos, estruturas e veículos. A partir do 17º nível, ignora 10.
-
-*Base oficial: Shattering Blows (bárbaro, talento 16), que ignora 5 de Dureza durante a Fúria, ou 10 com Devastator. Aqui o talento chega três níveis antes do original e sem depender de Fúria. Fica marcado para revisão quando o combate naval existir.*
 
 ### 17º nível
 
@@ -282,8 +248,6 @@ Casco, muralha e portão são feitos para aguentar gente pequena. O dano dos seu
 Você termina de crescer, e o mundo fica menor ainda. Seu tamanho passa a ser **Imenso**, e seu alcance passa a ser de 10 pés. Seu equipamento se ajusta ao novo tamanho. Seus Pontos de Vida máximos aumentam em um valor igual ao seu nível.
 
 **Especial** Alcance de Gigante deixa de se limitar a armas de duas mãos sem alcance: enquanto você estiver na postura, o alcance de qualquer arma que você empunhe, e o do seu punho, aumenta em 5 pés.
-
-*Base oficial: Jotun's Heart (Jotunborn, talento 17), igual, um tamanho acima. É o mesmo talento que o Meio-Gigante recebe com o nome de Estatura de Lenda.*
 
 ---
 

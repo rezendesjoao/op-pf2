@@ -38,13 +38,9 @@ O dano adicional aumenta para 2d4 no 9º nível e para 3d4 no 17º.
 
 Eletro não é magia. É eletricidade do próprio corpo, como a de uma enguia, e você pode usá-lo à vontade.
 
-*Base oficial: o molde é a ação Envenom do Vishkanya, uma ação que prepara o próximo ataque, dura até o fim do próximo turno e se perde em falha crítica. Os equivalentes oficiais têm frequência limitada: Envenom e Elemental Assault (suli, talento 1) são de uma vez por dia, e [Envenom Fangs](https://pf2.d20pfsrd.com/feat/envenom-fangs/) (lizardfolk, talento 5) tem usos diários iguais ao nível. Aqui a frequência foi aumentada de propósito, porque todo mink da obra usa Eletro o tempo todo, e o dano foi cortado para compensar: 1d4 que cresce devagar, contra 1d6 nesses talentos.*
-
 ### Pelagem
 
 Seu pelo protege do frio e cobra o preço no calor. Você trata efeitos de frio ambiental como se fossem um passo menos extremos (frio incrível vira extremo, extremo vira severo, e assim por diante), mas trata efeitos de calor ambiental como se fossem um passo mais extremos, a menos que esteja protegido do calor.
-
-*Base oficial: é a troca das heranças Desert Rat ([ratfolk](https://pf2.d20pfsrd.com/ancestry/ratfolk/)) e Sandstrider ([lizardfolk](https://pf2.d20pfsrd.com/ancestry/lizardfolk/)), com os sinais invertidos.*
 
 > **A lua cheia** (regra opcional do Mestre)
 >
@@ -56,7 +52,6 @@ Seu pelo protege do frio e cobra o preço no calor. Você trata efeitos de frio 
 >
 > Tirar a lua da vista dele encerra o Sulong selvagem na hora: fechar uma escotilha, puxar uma lona ou cobrir os olhos dele. Cobrir os olhos é uma ação de Interagir de alguém adjacente, e só funciona se o mink estiver agarrado ou imobilizado.
 >
-> *Base oficial: a dedicação Werecreature (Howl of the Wild) força a transformação sob a lua cheia até o amanhecer. A confusão é a condição oficial que descreve quem deixa de distinguir amigo de inimigo.*
 
 ## Você pode…
 
@@ -102,27 +97,19 @@ Você descende de caçadores e nasceu armado. Escolha uma arma natural:
 - **Garras.** Ataque desarmado de 1d6 de dano cortante, com os traços ágil, acuidade e desarmado, no grupo briga (brawling).
 - **Presas.** Ataque desarmado de 1d8 de dano perfurante, com o traço desarmado, no grupo briga.
 
-*Base oficial: as garras são as da herança Clawed Catfolk ([catfolk](https://pf2.d20pfsrd.com/ancestry/catfolk/)); as presas são as do talento [Sharp Fangs](https://pf2.d20pfsrd.com/feat/sharp-fangs/) (lizardfolk, talento 1).*
-
 ### Mink Saltador
 
 Suas pernas são molas. Você ganha o talento de perícia Powerful Leap mesmo sem cumprir os pré-requisitos: quando Salta, você pode subir 5 pés em um salto vertical, e a distância do seu salto horizontal aumenta em 5 pés. Além disso, para calcular a distância dos seus Saltos, sua Velocidade conta como 30 pés se for menor que isso.
 
 Na prática, você salta 20 pés na horizontal ou 5 pés para cima com uma ação.
 
-*Base oficial: [Powerful Leap](https://pf2.d20pfsrd.com/feat/powerful-leap/) (talento de perícia 2). O formato de um talento de perícia com um detalhe a mais é o da herança Cliffscale Lizardfolk.*
-
 ### Mink Colosso
 
 Você é uma parede de músculo e pelo. Você recebe **10 Pontos de Vida** da ancestralidade em vez de 8 e ganha +1 de bônus de circunstância em testes de Atletismo para Empurrar, Derrubar e Reposicionar.
 
-*Base oficial: a herança Great Kholo (Kholo, Player Core 2), igual.*
-
 ### Mink Escalador
 
 Você cresceu nos galhos, nos mastros ou nas encostas, e suas patas traseiras agarram tão bem quanto as mãos. Você ganha o talento de perícia Combat Climber. Você consegue Escalar usando só os pés e a cauda, com as duas mãos livres, desde que esteja descalço. E quando obtém um sucesso em um teste de Atletismo para Escalar, você obtém um sucesso crítico.
-
-*Base oficial: a herança Cliffscale Lizardfolk ([lizardfolk](https://pf2.d20pfsrd.com/ancestry/lizardfolk/)), igual.*
 
 ---
 
@@ -146,15 +133,11 @@ Você ganha um talento de ancestralidade no 1º nível e outro nos níveis 5, 9,
 
 Touro, cabra, cervo ou rinoceronte, você nasceu com a cabeça armada. Você ganha o ataque desarmado **chifres**: 1d8 de dano perfurante, com o traço desarmado, no grupo briga.
 
-*Base oficial: os chifres do Minotaur e o talento [Sharp Fangs](https://pf2.d20pfsrd.com/feat/sharp-fangs/), ambos de 1d8 perfurante sem outros traços.*
-
 #### Faísca de Eletro · Talento 1
 
 `ELETRICIDADE` `MINK`
 
 Você aprendeu a fazer a corrente saltar no ar. Você ganha um ataque desarmado à distância, com distância máxima de 20 pés, que causa 1d4 de dano de eletricidade. Você não soma modificador de atributo ao dano. O ataque pertence ao grupo funda para efeitos de especialização em crítico. Itens que melhoram ataques desarmados, como as *handwraps of mighty blows*, valem para a Faísca. A carga da ação Eletro não vale: ela só se gasta em Golpes corpo a corpo.
-
-*Base oficial: Foxfire (kitsune, talento 1), que oferece a mesma faísca de 1d4 a 20 pés, inclusive em eletricidade.*
 
 #### Faro Aguçado · Talento 1
 
@@ -162,15 +145,11 @@ Você aprendeu a fazer a corrente saltar no ar. Você ganha um ataque desarmado 
 
 Você ganha faro (scent) como sentido impreciso com distância de 30 pés. Você também recebe +2 de bônus de circunstância em testes para Rastrear uma criatura ou um objeto cujo cheiro você já sentiu.
 
-*Base oficial: a herança Hunting Catfolk ([catfolk](https://pf2.d20pfsrd.com/ancestry/catfolk/)), igual. Keen Nose (Minotaur, talento 1) dá o mesmo faro por um talento.*
-
 #### Garchu! · Talento 1
 
 `MINK`
 
 Você faz amizade encostando o rosto, e funciona mais do que deveria. Você fica treinado em Diplomacia (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Hobnobber, que reduz à metade o tempo para reunir informações.
-
-*Base oficial: [Well-Met Traveler](https://pf2.d20pfsrd.com/feat/well-met-traveler/) (catfolk, talento 1), igual.*
 
 #### Guardião da Noite · Talento 1
 
@@ -178,15 +157,11 @@ Você faz amizade encostando o rosto, e funciona mais do que deveria. Você fica
 
 Você é do turno de Mestre Nekomamushi, e a noite é o seu horário de trabalho. Você ganha visão no escuro.
 
-*Base oficial: Jotun's Eyes (Jotunborn, talento 1), igual.*
-
 #### Lealdade Inquebrável · Talento 1
 
 `MINK`
 
 Um mink não entrega um companheiro. Quando você obtém um sucesso em um salvamento contra um efeito mental que tente controlar diretamente as suas ações, você obtém um sucesso crítico. Se uma criatura falhar em um teste para Coagir você usando Intimidação, ela obtém uma falha crítica, e não pode tentar Coagir você de novo por 1 semana.
-
-*Base oficial: [Haughty Obstinacy](https://pf2.d20pfsrd.com/feat/haughty-obstinacy/) (humano, talento 1), igual.*
 
 #### Patas Velozes · Talento 1
 
@@ -194,15 +169,11 @@ Um mink não entrega um companheiro. Quando você obtém um sucesso em um salvam
 
 Sua Velocidade aumenta em 5 pés.
 
-*Base oficial: [Nimble Elf](https://pf2.d20pfsrd.com/feat/nimble-elf/) (elfo, talento 1), igual.*
-
 #### Saber dos Minks · Talento 1
 
 `MINK`
 
 Você cresceu ouvindo as histórias do Ducado. Você fica treinado em Acrobatismo e em Natureza. Se já ficaria treinado em uma delas pela biografia ou pela classe, escolhe outra perícia no lugar. Você também fica treinado em Saber de Zou.
-
-*Base oficial: [Catfolk Lore](https://pf2.d20pfsrd.com/feat/catfolk-lore/) (catfolk, talento 1), trocando Sobrevivência por Natureza.*
 
 ### 5º nível
 
@@ -216,15 +187,11 @@ Sua descarga deixa os músculos do alvo dormentes. Quando um Golpe seu gasta a c
 - **Falha.** O alvo fica desajeitado 1 até o início do próximo turno do mink.
 - **Falha crítica.** Como a falha, e o alvo também fica atordoado 1.
 
-*Base oficial: ficar desajeitado 1 até o início do próximo turno do atacante é o efeito de especialização em crítico do grupo lança. [Snagging Strike](https://pf2.d20pfsrd.com/feat/snagging-strike/) (guerreiro, talento 1) impõe uma penalidade maior em qualquer acerto, sem salvamento. A CD segue a regra de Kobold Breath.*
-
 #### Garras de Escalada · Talento 5
 
 `MINK`
 
 Você ganha uma Velocidade de escalada de 10 pés. Se a sua herança for Mink Escalador, ela é de 15 pés.
-
-*Base oficial: [Climbing Claws](https://pf2.d20pfsrd.com/feat/climbing-claws/) (catfolk, talento 5) dá 10 pés. [Gecko's Grip](https://pf2.d20pfsrd.com/feat/geckos-grip/) (lizardfolk, talento 5) dá 15 pés para quem tem a herança de escalada.*
 
 #### Salto Lunar · Talento 5
 
@@ -234,8 +201,6 @@ Você pula como se a lua puxasse. Você pode Saltar como uma atividade de duas a
 
 Com a herança Mink Saltador, isso significa subir 10 ou 15 pés num pulo só.
 
-*Base oficial: [Springing Leaper](https://pf2.d20pfsrd.com/feat/springing-leaper/) (catfolk, talento 5), igual.*
-
 ### 9º nível
 
 #### Lua Elétrica ◆◆ · Talento 9
@@ -243,8 +208,6 @@ Com a herança Mink Saltador, isso significa subir 10 ou 15 pés num pulo só.
 `ELETRICIDADE` `MINK` · **Frequência** uma vez por hora
 
 Você salta e, no ar, solta toda a carga do corpo de uma vez. Você pode Saltar. Em seguida, cada criatura em uma emanação de 10 pés ao seu redor, menos você, sofre 5d6 de dano de eletricidade, com um salvamento básico de Reflexos contra a sua CD de classe (ou a sua CD de técnica, se for maior). A descarga não escolhe lado: aliados na área também são atingidos. O dano aumenta em 1d6 no 11º nível e a cada 2 níveis depois dele.
-
-*Base oficial: Fleeing Shriek (kobold, talento 9, Player Core 2), com os mesmos números: duas ações, uma vez por hora, emanação de 10 pés, 5d6 que crescem do mesmo jeito, mesma CD, e um deslocamento embutido. Lá o dano é sônico e o deslocamento vem depois.*
 
 #### Sulong ◆ · Talento 9
 
@@ -260,8 +223,6 @@ Você pode Dispensar o Sulong. Quando ele termina, você perde os PV temporário
 
 **Lua cheia.** Se você estiver enxergando a lua cheia quando usar Sulong, o uso não conta para a frequência, e a duração passa a ser de 10 minutos ou até você perder a lua de vista. Quem tem este talento nunca entra em Sulong selvagem.
 
-*Base oficial: a magia Moon Frenzy (PV temporários, +10 pés de Velocidade, 1 minuto, efeito extra sob a lua cheia). Os PV temporários iguais ao nível vêm de [Undying Ferocity](https://pf2.d20pfsrd.com/feat/undying-ferocity/) (orc, talento 9). A fadiga até descansar 10 minutos vem de Second Wind (bárbaro, talento 2), e o requisito de não estar fatigado vem da própria Fúria.*
-
 ### 13º nível
 
 #### Eletro em Cadeia · Talento 13
@@ -270,15 +231,11 @@ Você pode Dispensar o Sulong. Quando ele termina, você perde os PV temporário
 
 Quando um Golpe seu gasta a carga de Eletro, a corrente salta para até duas outras criaturas à sua escolha a até 10 pés do alvo. Cada uma sofre dano de eletricidade igual ao dano adicional de Eletro que você rolou. Esse dano não dobra em acerto crítico.
 
-*Base oficial: o efeito de crítico da runa [shock](https://pf2.d20pfsrd.com/rune/shock/) (item de 8º nível), que faz a eletricidade saltar para até duas criaturas a 10 pés. Na runa isso só acontece em acerto crítico. Aqui acontece em todo Golpe carregado, que custou a ação do Eletro.*
-
 #### Sulong Dominado · Talento 13
 
 `MINK` · **Pré-requisito** Sulong
 
 Você pode usar Sulong uma vez por hora em vez de uma vez por dia, e não fica mais fatigado quando ele termina.
-
-*Base oficial: [Incredible Ferocity](https://pf2.d20pfsrd.com/feat/incredible-ferocity/) (orc, talento 13) e Continuous Assault (suli, talento 13) fazem exatamente essa troca de uma vez por dia para uma vez por hora.*
 
 ### 17º nível
 
@@ -289,8 +246,6 @@ Você pode usar Sulong uma vez por hora em vez de uma vez por dia, e não fica m
 Seu Sulong é o das lendas. Ao entrar em Sulong, você pode crescer: seu tamanho passa a ser Grande e seu alcance aumenta em 5 pés até o Sulong terminar. Seu equipamento cresce com você. Se não houver espaço para o tamanho Grande, você não cresce.
 
 Além disso, enquanto estiver em Sulong, você fica acelerado, e só pode usar a ação extra para Andar, Saltar ou fazer um Golpe.
-
-*Base oficial: [Great Tengu Form](https://pf2.d20pfsrd.com/feat/great-tengu-form/) (tengu, talento 17) faz a transformação crescer e ganhar um modo de movimento. Moon Frenzy aumenta um tamanho sob a lua cheia. A ação extra limitada é a da magia haste, com Saltar a mais.*
 
 ---
 
