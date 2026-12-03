@@ -1,0 +1,210 @@
+{
+  "id": "op-pf2",
+  "title": "One Piece PF2e",
+  "description": "Homebrew de One Piece para Pathfinder 2e, em portuguÃªs: as ancestralidades Humano e Mink, as 13 classes do cenÃ¡rio, as FunÃ§Ãµes da tripulaÃ§Ã£o, Akuma no Mi, Haki e as regras do cenÃ¡rio. Restringe as opÃ§Ãµes de criaÃ§Ã£o de personagem ao que existe no homebrew.",
+  "version": "0.1.0",
+  "url": "https://github.com/rezendesjoao/op-pf2",
+  "manifest": "https://github.com/rezendesjoao/op-pf2/releases/latest/download/module.json",
+  "download": "https://github.com/rezendesjoao/op-pf2/releases/download/v0.1.0/module.zip",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "8.7.0",
+          "verified": "8.7.2"
+        }
+      }
+    ]
+  },
+  "esmodules": ["scripts/main.mjs"],
+  "styles": ["estilos/op-pf2.css"],
+  "packs": [
+    {
+      "name": "ancestralidades",
+      "label": "Ancestralidades e HeranÃ§as",
+      "path": "packs/ancestralidades",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "name": "talentos-ancestralidade",
+      "label": "Talentos de Ancestralidade",
+      "path": "packs/talentos-ancestralidade",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "name": "classes",
+      "label": "Classes",
+      "path": "packs/classes",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "name": "funcoes",
+      "label": "FunÃ§Ãµes na TripulaÃ§Ã£o",
+      "path": "packs/funcoes",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "name": "akuma-no-mi",
+      "label": "Akuma no Mi",
+      "path": "packs/akuma-no-mi",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "name": "haki",
+      "label": "Haki e Caminhos do Poder",
+      "path": "packs/haki",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "name": "dadivas",
+      "label": "DÃ¡divas do Mestre",
+      "path": "packs/dadivas",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "OWNER" }
+    },
+    {
+      "name": "efeitos",
+      "label": "Efeitos",
+      "path": "packs/efeitos",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "name": "regras",
+      "label": "Regras do CenÃ¡rio",
+      "path": "packs/regras",
+      "type": "JournalEntry",
+      "system": "pf2e",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "name": "macros",
+      "label": "Macros do Mestre",
+      "path": "packs/macros",
+      "type": "Macro",
+      "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "OWNER" }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "One Piece PF2e",
+      "sorting": "m",
+      "color": "#7b1e1e",
+      "packs": [
+        "regras",
+        "ancestralidades",
+        "talentos-ancestralidade",
+        "classes",
+        "funcoes",
+        "akuma-no-mi",
+        "haki",
+        "dadivas",
+        "efeitos",
+        "macros"
+      ]
+    }
+  ],
+  "flags": {
+    "op-pf2": {
+      "pf2e-homebrew": {
+        "creatureTraits": {
+          "mink": {
+            "label": "Mink",
+            "description": "Um povo de pelo, garra e presa que vive nas costas do elefante Zunesha. Todo mink solta Eletro."
+          },
+          "haki": {
+            "label": "Haki",
+            "description": "Uma criatura com este traÃ§o tem o Haki desperto: os Golpes dela contam como Golpes com Matoi, atravessam a intangibilidade de um Logia e ignoram as imunidades de corpo de uma Akuma no Mi."
+          }
+        },
+        "featTraits": {
+          "mink": {
+            "label": "Mink",
+            "description": "Um talento ou habilidade da ancestralidade Mink."
+          },
+          "poder": {
+            "label": "Poder",
+            "description": "A entrada de um dos trÃªs caminhos do Poder: Akuma no Mi, Haki, ou TÃ©cnica e CiÃªncia. Ocupa o espaÃ§o de Poder de 1Âº nÃ­vel."
+          },
+          "akuma": {
+            "label": "Akuma",
+            "description": "Vem de uma Akuma no Mi. NÃ£o Ã© magia e nÃ£o pertence a nenhuma tradiÃ§Ã£o. NÃ£o funciona enquanto o usuÃ¡rio estÃ¡ sem forÃ§as, no mar ou em contato com kairoseki."
+          },
+          "logia": {
+            "label": "Logia",
+            "description": "Uma Akuma no Mi de elemento. O usuÃ¡rio Ã© intangÃ­vel: imune a todo dano fÃ­sico de quem nÃ£o tem Haki, e imune ao prÃ³prio elemento."
+          },
+          "paramecia": {
+            "label": "Paramecia",
+            "description": "Uma Akuma no Mi que muda o corpo do usuÃ¡rio, produz uma substÃ¢ncia ou uma forÃ§a, ou muda uma regra do mundo."
+          },
+          "zoan": {
+            "label": "Zoan",
+            "description": "Uma Akuma no Mi de transformaÃ§Ã£o, com forma animal e forma hÃ­brida."
+          },
+          "esforco": {
+            "label": "EsforÃ§o",
+            "description": "Um golpe grande. VocÃª sÃ³ usa uma tÃ©cnica de esforÃ§o por rodada, e depois dela precisa gastar uma aÃ§Ã£o para Concentrar antes de usar outra tÃ©cnica de Akuma no Mi. O Golpe da Fruta continua disponÃ­vel."
+          },
+          "haki": {
+            "label": "Haki",
+            "description": "Um talento de Haki. As tÃ©cnicas com custo gastam pontos da Reserva de Haki, que usa as regras de pontos de foco."
+          },
+          "haki-avancado": {
+            "label": "Haki avanÃ§ado",
+            "description": "Um talento de Haki que sÃ³ quem segue o caminho do Haki pode aprender."
+          },
+          "garra": {
+            "label": "Garra",
+            "description": "Um talento de garra: corpo e teimosia, o que o especialista em Haki tem antes de despertar."
+          },
+          "mera-mera": {
+            "label": "Mera Mera",
+            "description": "Uma tÃ©cnica da Mera Mera no Mi."
+          },
+          "gura-gura": {
+            "label": "Gura Gura",
+            "description": "Uma tÃ©cnica da Gura Gura no Mi."
+          },
+          "uo-uo-seiryu": {
+            "label": "Uo Uo: Seiryu",
+            "description": "Uma tÃ©cnica da Uo Uo no Mi, Modelo Seiryu."
+          }
+        },
+        "weaponTraits": {
+          "kairoseki": {
+            "label": "Kairoseki",
+            "description": "Feita de kairoseki, a pedra do mar. Um Golpe com esta arma ignora a intangibilidade de um Logia e ativa a fraqueza a kairoseki de todo usuÃ¡rio de Akuma no Mi."
+          }
+        },
+        "damageTypes": {
+          "magma": {
+            "label": "magma",
+            "category": "energy",
+            "icon": "fa-volcano"
+          }
+        }
+      }
+    }
+  }
+}

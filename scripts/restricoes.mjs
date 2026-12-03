@@ -1,0 +1,222 @@
+/**
+ * Restrições do cenário: o que o jogador deixa de ver na criação e na evolução do personagem.
+ *
+ * 1. Seletor de ancestralidade, herança, biografia e classe: usa a marca "skipABC" que o próprio PF2e
+ *    lê nos compêndios, então só os compêndios do módulo aparecem.
+ * 2. Navegador de talentos: tira os talentos oficiais que não existem no cenário.
+ * 3. Seções Poder e Haki por personagem: o filtro do espaço de Poder acompanha o caminho escolhido,
+ *    e quem segue o Caminho do Haki desperta no 5º nível.
+ */
+
+import { MODULO } from "./constantes.mjs";
+import { COMPENDIOS_OFICIAIS_OCULTOS, ID_SECAO_HAKI, ID_SECAO_PODER } from "./configuracao.mjs";
+
+/** Classes do cenário, pelo traço oficial de cada uma. */
+const CLASSES_PERMITIDAS = new Set([
+  "alchemist",
+  "barbarian",
+  "commander",
+  "fighter",
+  "guardian",
+  "gunslinger",
+  "inventor",
+  "investigator",
+  "kineticist",
+  "monk",
+  "ranger",
+  "rogue",
+  "swashbuckler",
+]);
+
+/**
+ * Arquétipos oficiais do cenário: os do caminho de Técnica e Ciência, os das Funções, os dos estilos
+ * e a segunda arte (multiclasse) das classes do cenário. Para liberar outro, basta pôr a dedicação aqui.
+ */
+const DEDICACOES_PERMITIDAS = [
+  "Marshal Dedication",
+  "Medic Dedication",
+  "Wrestler Dedication",
+  "Martial Artist Dedication",
+  "Sterling Dynamo Dedication",
+  "Unexpected Sharpshooter Dedication",
+  "Pirate Dedication",
+  "Spirit Warrior Dedication",
+  "Bounty Hunter Dedication",
+  "Scout Dedication",
+  "Trick Driver Dedication",
+  "Artillerist Dedication",
+  "Wandering Chef Dedication",
+  "Vehicle Mechanic Dedication",
+  "Celebrity Dedication",
+  "Archaeologist Dedication",
+  "Alchemist Dedication",
+  "Barbarian Dedication",
+  "Commander Dedication",
+  "Fighter Dedication",
+  "Guardian Dedication",
+  "Gunslinger Dedication",
+  "Inventor Dedication",
+  "Investigator Dedication",
+  "Kineticist Dedication",
+  "Monk Dedication",
+  "Ranger Dedication",
+  "Rogue Dedication",
+  "Swashbuckler Dedication",
+];
+
+const CATEGORIAS_FORA_DO_CENARIO = ["category:ancestry", "category:pfsboon", "category:deityboon", "category:curse", "category:calling"];
+
+/* -------------------------------------------- */
+/*  1. Seletor de ancestralidade, classe etc.   */
+/* -------------------------------------------- */
+
+export function ocultarOficiaisDoSeletor() {
+  for (const id of COMPENDIOS_OFICIAIS_OCULTOS) {
+    const pack = game.packs.get(id);
+    if (!pack) continue;
+    pack.metadata.flags ??= {};
+    pack.metadata.flags.pf2e = { ...(pack.metadata.flags.pf2e ?? {}), skipABC: true };
+  }
+}
+
+/* -------------------------------------------- */
+/*  2. Navegador de talentos                    */
+/* -------------------------------------------- */
+
+let cacheDeArquetipos = null;
+
+/**
+ * UUIDs dos talentos de arquétipo liberados: as dedicações da lista e tudo o que depende delas.
+ * A dependência é lida dos pré-requisitos: um talento entra se cita uma dedicação ou um talento já liberado.
+ */
+async function talentosDeArquetipoPermitidos() {
+  if (cacheDeArquetipos) return cacheDeArquetipos;
+  const pack = game.packs.get("pf2e.feats-srd");
+  const permitidos = new Set();
+  if (!pack) return permitidos;
+
+  const indice = await pack.getIndex({ fields: ["system.prerequisites.value", "system.traits.value"] });
+  const candidatos = indice
+    .filter((entrada) => entrada.type === "feat" && entrada.system?.traits?.value?.includes("archetype"))
+    .map((entrada) => ({
+      uuid: entrada.uuid,
+      nome: entrada.name.toLowerCase(),
+      requisitos: (entrada.system.prerequisites?.value ?? []).map((r) => String(r?.value ?? "").toLowerCase()),
+    }));
+
+  const nomesLiberados = new Set(DEDICACOES_PERMITIDAS.map((nome) => nome.toLowerCase()));
+  const novos = [...nomesLiberados];
+  for (const candidato of candidatos) if (nomesLiberados.has(candidato.nome)) permitidos.add(candidato.uuid);
+
+  while (novos.length > 0) {
+    const nome = novos.pop();
+    if (nome.length < 8) continue; // nomes curtos demais dariam falsos positivos
+    for (const candidato of candidatos) {
+      if (permitidos.has(candidato.uuid)) continue;
+      if (!candidato.requisitos.some((requisito) => requisito.includes(nome))) continue;
+      permitidos.add(candidato.uuid);
+      if (!nomesLiberados.has(candidato.nome)) {
+        nomesLiberados.add(candidato.nome);
+        novos.push(candidato.nome);
+      }
+    }
+  }
+
+  cacheDeArquetipos = permitidos;
+  return permitidos;
+}
+
+function talentoPermitido(entrada, arquetipos, tracosDeClasse) {
+  if (!entrada.uuid.startsWith("Compendium.pf2e.")) return true; // do módulo, do mundo ou de outro módulo
+  const opcoes = entrada.options;
+  if (CATEGORIAS_FORA_DO_CENARIO.some((categoria) => opcoes.has(categoria))) return false;
+  if (opcoes.has("trait:mythic")) return false;
+  if (opcoes.has("trait:archetype")) return arquetipos.has(entrada.uuid);
+  if (opcoes.has("category:class")) {
+    const classes = tracosDeClasse.filter((traco) => opcoes.has(`trait:${traco}`));
+    return classes.length === 0 || classes.some((classe) => CLASSES_PERMITIDAS.has(classe));
+  }
+  return true;
+}
+
+export function filtrarNavegadorDeTalentos() {
+  const aba = game.pf2e?.compendiumBrowser?.tabs?.feat;
+  if (!aba || typeof aba.loadData !== "function" || aba.opPf2Filtrado) return;
+  const original = aba.loadData.bind(aba);
+  aba.loadData = async function () {
+    await original();
+    try {
+      const arquetipos = await talentosDeArquetipoPermitidos();
+      const tracosDeClasse = Object.keys(CONFIG.PF2E.classTraits);
+      this.indexData = this.indexData.filter((entrada) => talentoPermitido(entrada, arquetipos, tracosDeClasse));
+    } catch (erro) {
+      console.error(`${MODULO} | não foi possível filtrar o navegador de talentos`, erro);
+    }
+  };
+  aba.opPf2Filtrado = true;
+}
+
+/* -------------------------------------------- */
+/*  3. Seções Poder e Haki por personagem       */
+/* -------------------------------------------- */
+
+const TRACOS_DE_FRUTA = ["mera-mera", "gura-gura", "uo-uo-seiryu"];
+
+/** Ajusta as seções do cenário ao caminho de Poder que o personagem escolheu. */
+function secoesParaPersonagem(ator, secoes) {
+  const entrada = ator.itemTypes.feat.find((talento) => talento.system.traits.value.includes("poder"));
+  if (!entrada) return secoes;
+
+  const tracos = entrada.system.traits.value;
+  const slug = entrada.slug ?? "";
+  const fruta = tracos.includes("akuma") ? TRACOS_DE_FRUTA.find((traco) => tracos.includes(traco)) : null;
+
+  return secoes.map((secao) => {
+    if (secao.id === ID_SECAO_PODER) {
+      const copia = foundry.utils.deepClone(secao);
+      if (fruta) copia.filter = { traits: [fruta] };
+      else if (tracos.includes("akuma")) copia.filter = { traits: ["akuma"] };
+      else if (slug === "caminho-do-haki") copia.filter = { traits: ["haki", "garra"], conjunction: "or" };
+      else if (slug === "tecnica-e-ciencia") copia.filter = { traits: ["archetype"] };
+      return copia;
+    }
+    if (secao.id === ID_SECAO_HAKI && slug === "caminho-do-haki") {
+      // O especialista desperta no 5º nível e recebe os outros talentos pelo espaço de Poder.
+      const copia = foundry.utils.deepClone(secao);
+      copia.filter = { traits: ["haki"] };
+      copia.slots = [{ id: `${ID_SECAO_HAKI}-5`, level: 5, label: "5", placeholder: "Despertar precoce: Matoi ou Kehai" }];
+      return copia;
+    }
+    return secao;
+  });
+}
+
+/**
+ * O PF2e monta os grupos de talentos lendo uma lista única de seções. Aqui a lista é trocada, só durante
+ * a montagem dos grupos de cada personagem, por uma versão ajustada a ele. Se o PF2e mudar essa parte,
+ * o ajuste simplesmente deixa de acontecer e a ficha usa as seções gerais.
+ */
+export function instalarSecoesPorPersonagem() {
+  const Personagem = CONFIG.PF2E?.Actor?.documentClasses?.character;
+  const original = Personagem?.prototype?.prepareFeats;
+  if (typeof original !== "function") {
+    console.warn(`${MODULO} | prepareFeats não encontrado; as seções Poder e Haki ficam iguais para todos.`);
+    return;
+  }
+  Personagem.prototype.prepareFeats = function () {
+    const campanha = game.pf2e?.settings?.campaign?.feats;
+    if (!campanha || !Array.isArray(campanha.sections) || campanha.sections.length === 0) return original.call(this);
+    const gerais = campanha.sections;
+    try {
+      campanha.sections = secoesParaPersonagem(this, gerais);
+    } catch (erro) {
+      console.error(`${MODULO} | não foi possível ajustar as seções de ${this.name}`, erro);
+      campanha.sections = gerais;
+    }
+    try {
+      return original.call(this);
+    } finally {
+      campanha.sections = gerais;
+    }
+  };
+}
