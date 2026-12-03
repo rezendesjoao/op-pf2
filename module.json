@@ -1,11 +1,11 @@
 {
   "id": "op-pf2",
   "title": "One Piece PF2e",
-  "description": "Homebrew de One Piece para Pathfinder 2e, em português: as ancestralidades Humano e Mink, as 13 classes do cenário, as Funções da tripulação, Akuma no Mi, Haki e as regras do cenário. Restringe as opções de criação de personagem ao que existe no homebrew.",
-  "version": "0.2.1",
+  "description": "Homebrew de One Piece para Pathfinder 2e, em português: as ancestralidades Humano, Mink, Povo do Mar, Gigante e Povo do Céu, as 13 classes do cenário, as Funções da tripulação, Akuma no Mi, Haki e as regras do cenário. Restringe as opções de criação de personagem ao que existe no homebrew.",
+  "version": "0.3.0",
   "url": "https://github.com/rezendesjoao/op-pf2",
   "manifest": "https://github.com/rezendesjoao/op-pf2/releases/latest/download/module.json",
-  "download": "https://github.com/rezendesjoao/op-pf2/releases/download/v0.2.1/module.zip",
+  "download": "https://github.com/rezendesjoao/op-pf2/releases/download/v0.3.0/module.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371"
@@ -192,6 +192,14 @@
             "label": "Mink",
             "description": "Um povo de pelo, garra e presa que vive nas costas do elefante Zunesha. Todo mink solta Eletro."
           },
+          "povo-do-mar": {
+            "label": "Povo do Mar",
+            "description": "Tritões, que a superfície chama de homens-peixe, e sirenos, o povo de cauda das sereias. Respiram na água e no ar e têm Velocidade de natação."
+          },
+          "povo-do-ceu": {
+            "label": "Povo do Céu",
+            "description": "As três tribos das ilhas do céu: skypieanos, shandias e birkanos. Têm um par de asas pequenas que não voa e cresceram entre dials."
+          },
           "haki": {
             "label": "Haki",
             "description": "Uma criatura com este traço tem o Haki desperto: os Golpes dela contam como Golpes com Matoi, atravessam a intangibilidade de um Logia e ignoram as imunidades de corpo de uma Akuma no Mi."
@@ -201,6 +209,22 @@
           "mink": {
             "label": "Mink",
             "description": "Um talento ou habilidade da ancestralidade Mink."
+          },
+          "povo-do-mar": {
+            "label": "Povo do Mar",
+            "description": "Um talento ou habilidade da ancestralidade Povo do Mar."
+          },
+          "giant": {
+            "label": "Gigante",
+            "description": "Gigantes são humanoides enormes, de força descomunal. Em um talento, este traço marca um talento da ancestralidade Gigante, que o Meio-Gigante também pode escolher."
+          },
+          "povo-do-ceu": {
+            "label": "Povo do Céu",
+            "description": "Um talento ou habilidade da ancestralidade Povo do Céu."
+          },
+          "dial": {
+            "label": "Dial",
+            "description": "Vem de um dial, uma concha das ilhas do céu que guarda e devolve fogo, vento, luz ou impacto. Não é magia nem Haki, e o mar e o kairoseki não fazem nada contra ele."
           },
           "poder": {
             "label": "Poder",

@@ -35,25 +35,25 @@ const ancestralidades = [
     chave: "humano",
     slug: "human",
     nome: "Humano",
-    img: "systems/pf2e/icons/ancestries/human.webp",
+    img: "modules/op-pf2/assets/ancestralidades/humano.webp",
     pv: 8,
     melhorias: ["livre", "livre"],
     tracos: ["human", "humanoid"],
     descricao: paragrafos(
       "<em>Do East Blue ao Novo Mundo, não existe mar sem humanos.</em> São o povo mais numeroso do mundo e o que mais se espalhou por ele: fundaram a maior parte dos reinos, enchem as fileiras da Marinha e também a maioria dos navios piratas. Não respiram debaixo d'água como os homens-peixe, não soltam faíscas como os minks e não vivem trezentos anos como os gigantes. O que um humano tem é vontade: um sonho absurdo, a teimosia de não largá-lo e uma tripulação para carregá-lo junto.",
-      "O corpo humano neste mundo é uma caixa de surpresas. Gente de um metro e meio divide a taverna com gente de três, e ninguém estranha. Algumas tribos levaram isso ao extremo: a dos Braços Longos, com duas articulações em cada braço; a das Pernas Longas, que passa a vida olhando os outros de cima; e os que carregam sangue de gigante.",
+      "O corpo humano neste mundo é uma caixa de surpresas. Gente de um metro e meio divide a taverna com gente de três, e ninguém estranha. Algumas tribos levaram isso ao extremo: a dos Braços Longos, com duas articulações em cada braço; a das Pernas Longas, que passa a vida olhando os outros de cima; os que carregam sangue de gigante; os anões Tontatta, que cabem na palma da mão e derrubam uma casa; e os últimos da tribo dos Três Olhos.",
       "<strong>Se você quer um personagem que pode ser qualquer coisa</strong>, do espadachim ao cozinheiro, do atirador mentiroso ao capitão que vai ser o rei dos piratas, jogue de humano.",
       "<strong>Você pode…</strong> perseguir um sonho que todo mundo chama de impossível, e falar dele em voz alta; tratar a tripulação como família e comprar briga com o mundo por ela; resolver com improviso e teimosia o que outros povos resolvem com dom de nascença.",
       "<strong>Os outros provavelmente…</strong> subestimam você até a hora em que você se recusa a cair; lembram que foram humanos que caçaram e escravizaram outros povos, e demoram a confiar; acham que você se mete em tudo, e geralmente têm razão.",
       "<strong>Descrição física.</strong> Um humano adulto mede de 1,5 a 3 metros, e proporções exageradas são normais: troncos de barril, queixos de bigorna, pescoços compridos, narizes que chegam antes do dono. Em termos de regra, tudo isso é tamanho Médio.",
-      "<strong>Heranças.</strong> Humano Comum, Meio-Gigante, Braço Longo e Perna Longa.",
+      "<strong>Heranças.</strong> Humano Comum, Meio-Gigante, Braço Longo, Perna Longa, Anão Tontatta e Três Olhos.",
     ),
   }),
 
   ancestralidade({
     chave: "mink",
     nome: "Mink",
-    img: "icons/creatures/mammals/humanoid-fox-cat-archer.webp",
+    img: "modules/op-pf2/assets/ancestralidades/mink.webp",
     raridade: "uncommon",
     pv: 8,
     visao: "low-light-vision",
@@ -129,7 +129,7 @@ const ancestralidades = [
     chave: "humano-comum",
     nome: "Humano Comum",
     ancestralidade: HUMANO,
-    img: "icons/environment/people/group.webp",
+    img: "modules/op-pf2/assets/ancestralidades/humano-comum.webp",
     descricao: paragrafos(
       "A imensa maioria da humanidade. Sem um corpo especializado, você compensa com versatilidade. Escolha uma opção:",
       "<strong>Versátil.</strong> Você ganha um talento geral de 1º nível cujos pré-requisitos cumpra.",
@@ -182,16 +182,19 @@ const ancestralidades = [
     nome: "Meio-Gigante",
     ancestralidade: HUMANO,
     raridade: "uncommon",
-    img: "icons/magic/control/silhouette-grow-shrink-tan.webp",
+    img: "modules/op-pf2/assets/ancestralidades/meio-gigante.webp",
     descricao: paragrafos(
       "Você tem sangue de gigante: um pai ou uma mãe de Elbaf, ou um antepassado que ninguém mais lembra. Mede de três a seis metros, e o mundo foi construído pequeno demais para você.",
       "Seu tamanho é <strong>Grande</strong> em vez de Médio, e você recebe <strong>10 Pontos de Vida</strong> da ancestralidade em vez de 8. Você ganha o traço gigante. Como todo personagem Grande, você ocupa 2 × 2 quadrados e <strong>seu alcance continua sendo de 5 pés</strong>.",
+      "Você pode escolher talentos da ancestralidade Gigante como se fossem de humano, do mesmo jeito que o meio-elfo oficial faz com os talentos de elfo. Ficam de fora os que pedem uma herança de gigante ou o tamanho Enorme.",
       "<strong>Personagens Grandes.</strong> Ser Grande não aumenta o alcance: só talentos fazem isso. Você dá cobertura padrão, em vez de cobertura menor, a criaturas Pequenas ou menores. Em uma passagem de 5 pés de largura você consegue se mover, mas cada quadrado conta como terreno difícil; mais estreito que isso, só se espremendo. Num navio isso pesa: corredores e cabines costumam ter 5 pés. Armas e armaduras do seu tamanho não custam mais caro.",
+      "<em>No Foundry: o navegador de talentos do espaço de ancestralidade passa a mostrar também os talentos de Gigante.</em>",
     ),
     regras: [
       { key: "CreatureSize", value: "large", reach: { override: 5 }, resizeEquipment: true },
       { key: "ActiveEffectLike", mode: "override", path: "system.attributes.ancestryhp", value: 10 },
       { key: "ActorTraits", add: ["giant"] },
+      { key: "ActiveEffectLike", mode: "add", path: "system.details.ancestry.countsAs", value: "giant" },
     ],
   }),
 
@@ -200,7 +203,7 @@ const ancestralidades = [
     nome: "Braço Longo",
     ancestralidade: HUMANO,
     raridade: "uncommon",
-    img: "icons/skills/melee/unarmed-punch-fist.webp",
+    img: "modules/op-pf2/assets/ancestralidades/braco-longo.webp",
     descricao: paragrafos(
       "Você nasceu na tribo dos Braços Longos. Cada braço seu tem dois cotovelos e quase o dobro do comprimento normal, e a sua gente transformou isso em boxe.",
       "Você ganha o ataque desarmado <strong>soco longo</strong>: 1d6 de dano contundente, com os traços desarmado e alcance 10 pés, no grupo briga. Você precisa de uma mão livre para usá-lo.",
@@ -225,12 +228,56 @@ const ancestralidades = [
     nome: "Perna Longa",
     ancestralidade: HUMANO,
     raridade: "uncommon",
-    img: "icons/skills/movement/figure-running-gray.webp",
+    img: "modules/op-pf2/assets/ancestralidades/perna-longa.webp",
     descricao: paragrafos(
       "Você nasceu na tribo das Pernas Longas. Suas pernas respondem por bem mais da metade da sua altura, e cada passo seu vale dois dos outros.",
       "Sua Velocidade é de <strong>30 pés</strong> em vez de 25. Com Velocidade 30, seu Salto horizontal já cobre 15 pés em vez de 10, pela regra normal de Saltar.",
     ),
     regras: [{ key: "FlatModifier", selector: "land-speed", value: 5, label: "Perna Longa" }],
+  }),
+
+  heranca({
+    chave: "anao-tontatta",
+    nome: "Anão Tontatta",
+    ancestralidade: HUMANO,
+    raridade: "uncommon",
+    img: "modules/op-pf2/assets/ancestralidades/anao-tontatta.webp",
+    descricao: paragrafos(
+      "Você é um anão da tribo Tontatta, o povo que vive debaixo de Green Bit e que Dressrosa inteira conhece como “as fadas”. Mede um palmo. Para a sua gente, todo o resto do mundo é feito de “humanos grandes”, e é por isso que os anões entram aqui como uma tribo humana. Você tem uma cauda felpuda com miolo de osso, corre mais do que o olho acompanha e é muito mais forte do que parece.",
+      "Seu tamanho é <strong>Miúdo</strong> em vez de Médio, e você recebe <strong>6 Pontos de Vida</strong> da ancestralidade em vez de 8. Sua Velocidade continua sendo de 25 pés.",
+      "<strong>Força de gente grande.</strong> Você ganha o talento de perícia Titan Wrestler mesmo sem cumprir os pré-requisitos. Com ele você consegue Agarrar, Desarmar, Empurrar, Derrubar e Reposicionar criaturas até dois tamanhos maiores que você, ou seja, até o tamanho Médio. Além disso, seus limites de Volume são os de uma criatura Média, em vez de caírem pela metade.",
+      "<strong>Personagens Miúdos.</strong> Você ocupa menos de um quadrado: pode entrar no espaço de outra criatura e terminar o movimento nele, e as outras criaturas podem fazer o mesmo com o seu. Seu alcance é 0, então para golpear corpo a corpo você precisa estar dentro do espaço do alvo; uma arma com o traço alcance dá a você 5 pés, e é por isso que a arma tradicional dos Tontatta é a lança. Estar no espaço de uma criatura maior não dá cobertura sozinho. Armas, armaduras e itens do seu tamanho têm as mesmas estatísticas e o mesmo preço.",
+      "<strong>Carona.</strong> Você pode viajar no ombro, no chapéu ou na mochila de um aliado pelo menos dois tamanhos maior, o que inclui qualquer personagem Médio. Os dois usam a pior iniciativa, e cada um tem duas ações por turno em vez de três.",
+      "<strong>Crédulo (regra opcional).</strong> Um Tontatta acredita no que lhe dizem. Isso não dá penalidade nenhuma. Quando você engole uma mentira descarada de um personagem do Mestre e isso complica a vida do grupo, o Mestre pode dar a você 1 Ponto de Vontade, no máximo uma vez por sessão.",
+      "<em>No Foundry: a ficha passa ao tamanho Miúdo com alcance 0. O limite de Volume da ficha não muda com o tamanho.</em>",
+    ),
+    regras: [
+      { key: "CreatureSize", value: "tiny", resizeEquipment: true },
+      { key: "ActiveEffectLike", mode: "override", path: "system.attributes.ancestryhp", value: 6 },
+      { key: "GrantItem", uuid: oficial("feats-srd", "Titan Wrestler") },
+    ],
+  }),
+
+  heranca({
+    chave: "tres-olhos",
+    nome: "Três Olhos",
+    ancestralidade: HUMANO,
+    raridade: "rare",
+    img: "modules/op-pf2/assets/ancestralidades/tres-olhos.webp",
+    descricao: paragrafos(
+      "Você tem um terceiro olho no meio da testa, do tamanho dos outros dois. É o sinal de uma tribo que quase desapareceu: restam poucos descendentes, quase todos de sangue misturado. O mundo trata esse olho como defeito, e a maioria de vocês aprende cedo a deixar a franja crescer. Quem conhece as histórias antigas trata como chave: diz-se que um terceiro olho que desperta de verdade passa a ouvir a Voz de Todas as Coisas.",
+      "Mesmo adormecido, o olho pega o que os outros dois deixam passar. Você recebe +1 de bônus de circunstância na sua CD de Percepção contra quem tenta Mentir para você, e em testes de Percepção para Sentir Motivação ou para notar que uma criatura está se fazendo passar por outra.",
+    ),
+    regras: [
+      {
+        key: "FlatModifier",
+        selector: "perception",
+        type: "circumstance",
+        value: 1,
+        label: "Três Olhos",
+        predicate: [{ or: ["action:lie", "action:sense-motive", "action:impersonate"] }],
+      },
+    ],
   }),
 
   /* ----- Heranças de Mink ----- */
@@ -239,7 +286,7 @@ const ancestralidades = [
     chave: "mink-predador",
     nome: "Mink Predador",
     ancestralidade: MINK,
-    img: "icons/creatures/abilities/fangs-teeth-bite.webp",
+    img: "modules/op-pf2/assets/ancestralidades/mink-predador.webp",
     descricao: paragrafos(
       "<em>Cães, lobos, raposas, gatos, leões, onças.</em> Você descende de caçadores e nasceu armado. Escolha uma arma natural:",
       "<strong>Garras.</strong> Ataque desarmado de 1d6 de dano cortante, com os traços ágil, acuidade e desarmado, no grupo briga.",
@@ -286,7 +333,7 @@ const ancestralidades = [
     chave: "mink-saltador",
     nome: "Mink Saltador",
     ancestralidade: MINK,
-    img: "icons/creatures/mammals/rabbit-movement-glowing-green.webp",
+    img: "modules/op-pf2/assets/ancestralidades/mink-saltador.webp",
     descricao: paragrafos(
       "<em>Coelhos, lebres, cangurus, gazelas.</em> Suas pernas são molas. Você ganha o talento de perícia Powerful Leap mesmo sem cumprir os pré-requisitos: quando Salta, você pode subir 5 pés em um salto vertical, e a distância do seu salto horizontal aumenta em 5 pés.",
       "Além disso, para calcular a distância dos seus Saltos, sua Velocidade conta como 30 pés se for menor que isso. Na prática, você salta 20 pés na horizontal ou 5 pés para cima com uma ação.",
@@ -298,7 +345,7 @@ const ancestralidades = [
     chave: "mink-colosso",
     nome: "Mink Colosso",
     ancestralidade: MINK,
-    img: "icons/creatures/abilities/bear-roar-bite-brown.webp",
+    img: "modules/op-pf2/assets/ancestralidades/mink-colosso.webp",
     descricao: paragrafos(
       "<em>Ursos, gorilas, touros, vacas, girafas.</em> Você é uma parede de músculo e pelo. Você recebe <strong>10 Pontos de Vida</strong> da ancestralidade em vez de 8 e ganha +1 de bônus de circunstância em testes de Atletismo para Empurrar, Derrubar e Reposicionar.",
     ),
@@ -319,7 +366,7 @@ const ancestralidades = [
     chave: "mink-escalador",
     nome: "Mink Escalador",
     ancestralidade: MINK,
-    img: "icons/creatures/abilities/paw-print-yellow.webp",
+    img: "modules/op-pf2/assets/ancestralidades/mink-escalador.webp",
     descricao: paragrafos(
       "<em>Macacos, esquilos, cabras, ovelhas.</em> Você cresceu nos galhos, nos mastros ou nas encostas, e suas patas traseiras agarram tão bem quanto as mãos. Você ganha o talento de perícia Combat Climber. Você consegue Escalar usando só os pés e a cauda, com as duas mãos livres, desde que esteja descalço. E quando obtém um sucesso em um teste de Atletismo para Escalar, você obtém um sucesso crítico.",
     ),
@@ -345,8 +392,8 @@ const talentosHumanos = [
     nome: "Arremesso de Rochedo",
     nivel: 1,
     acoes: 2,
-    tracos: ["human"],
-    prerequisitos: ["herança Meio-Gigante"],
+    tracos: ["giant", "human"],
+    prerequisitos: ["herança Meio-Gigante ou ancestralidade Gigante"],
     img: "icons/magic/earth/projectile-boulder-debris.webp",
     descricao: paragrafos(
       "<strong>Requisitos</strong> você tem pelo menos uma mão livre",
@@ -468,8 +515,8 @@ const talentosHumanos = [
     nome: "Alcance de Gigante",
     nivel: 5,
     acoes: 1,
-    tracos: ["human", "stance"],
-    prerequisitos: ["herança Meio-Gigante"],
+    tracos: ["giant", "human", "stance"],
+    prerequisitos: ["herança Meio-Gigante ou ancestralidade Gigante"],
     img: "icons/skills/melee/strike-flail-destructive-yellow.webp",
     efeitoProprio: { uuid: uuid(EFE, "alcance-de-gigante"), name: "Postura: Alcance de Gigante" },
     descricao: paragrafos(
@@ -519,8 +566,8 @@ const talentosHumanos = [
     nome: "Arremesso de Nakama",
     nivel: 9,
     acoes: 2,
-    tracos: ["human", "manipulate"],
-    prerequisitos: ["herança Meio-Gigante"],
+    tracos: ["giant", "human", "manipulate"],
+    prerequisitos: ["herança Meio-Gigante ou ancestralidade Gigante"],
     img: "icons/skills/movement/arrow-upward-yellow.webp",
     descricao: paragrafos(
       "<strong>Requisitos</strong> você tem pelo menos uma mão livre e está adjacente a um aliado",
@@ -619,6 +666,213 @@ const talentosHumanos = [
         predicate: ["estatura-de-lenda-alcance"],
       },
     ],
+  }),
+];
+
+/* -------------------------------------------- */
+/*  Talentos do Anão Tontatta e do Três Olhos   */
+/* -------------------------------------------- */
+
+const talentosDasTribosNovas = [
+  talento({
+    chave: "atras-da-franja",
+    nome: "Atrás da Franja",
+    nivel: 1,
+    tracos: ["human"],
+    prerequisitos: ["herança Três Olhos"],
+    img: "icons/equipment/head/mask-carved-wood-white.webp",
+    descricao: paragrafos(
+      "Você passou a vida escondendo um olho, e quem esconde um olho aprende a esconder o resto. Você fica treinado em Enganação (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Lengthy Diversion: quando você obtém um sucesso crítico em Criar uma Distração, continua escondido depois do fim do turno.",
+    ),
+    regras: [
+      { key: "ActiveEffectLike", mode: "upgrade", path: "system.skills.deception.rank", value: 1 },
+      { key: "GrantItem", uuid: oficial("feats-srd", "Lengthy Diversion") },
+    ],
+  }),
+
+  talento({
+    chave: "dedo-verde",
+    nome: "Dedo Verde",
+    nivel: 1,
+    tracos: ["human"],
+    prerequisitos: ["herança Anão Tontatta"],
+    img: "icons/skills/trades/farming-plant-seedling-gray.webp",
+    descricao: paragrafos(
+      "Os Tontatta dizem que cultivam qualquer planta, e é verdade. Você fica treinado em Natureza (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Natural Medicine, que deixa você usar Natureza no lugar de Medicina para Tratar Ferimentos.",
+    ),
+    regras: [
+      { key: "ActiveEffectLike", mode: "upgrade", path: "system.skills.nature.rank", value: 1 },
+      { key: "GrantItem", uuid: oficial("feats-srd", "Natural Medicine") },
+    ],
+  }),
+
+  talento({
+    chave: "fada-de-dressrosa",
+    nome: "Fada de Dressrosa",
+    nivel: 1,
+    tracos: ["human"],
+    prerequisitos: ["herança Anão Tontatta"],
+    img: "icons/containers/bags/coinpouch-simple-leather-brown.webp",
+    descricao: paragrafos(
+      "Em Dressrosa, quando alguma coisa some, a culpa é das fadas. As fadas são vocês. Você fica treinado em Ladroagem (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Pickpocket, que deixa você Furtar o que está guardado em bolso sem a penalidade de −5.",
+    ),
+    regras: [
+      { key: "ActiveEffectLike", mode: "upgrade", path: "system.skills.thievery.rank", value: 1 },
+      { key: "GrantItem", uuid: oficial("feats-srd", "Pickpocket") },
+    ],
+  }),
+
+  talento({
+    chave: "rapido-demais-para-ver",
+    nome: "Rápido Demais para Ver",
+    nivel: 1,
+    tracos: ["human"],
+    prerequisitos: ["herança Anão Tontatta"],
+    img: "icons/skills/movement/figure-running-gray.webp",
+    descricao: paragrafos(
+      "Gente grande não olha para baixo, e quando olha você já passou. Você pode se mover 5 pés a mais ao Esgueirar-se, até o limite da sua Velocidade. Além disso, enquanto continuar usando Esgueirar-se e tendo sucesso nos testes de Furtividade, você não passa a ser observado por terminar uma dessas ações sem cobertura nem ocultação, desde que tenha uma das duas no fim do seu turno.",
+    ),
+  }),
+
+  talento({
+    chave: "shippo-hammer",
+    nome: "Shippo Hammer",
+    nivel: 1,
+    tracos: ["human"],
+    prerequisitos: ["herança Anão Tontatta"],
+    img: "icons/creatures/abilities/tail-swipe-green.webp",
+    descricao: paragrafos(
+      "O Martelo de Cauda, o golpe mais conhecido do Combate Tontatta. Sua cauda parece um espanador e bate como um malho. Você ganha o ataque desarmado <strong>cauda</strong>: 1d6 de dano contundente, com o traço desarmado, no grupo briga. Como o seu alcance é 0, você precisa estar no espaço do alvo para acertar, de preferência chegando por cima.",
+    ),
+    regras: [
+      {
+        key: "Strike",
+        slug: "cauda",
+        label: "Cauda",
+        category: "unarmed",
+        group: "brawling",
+        img: "icons/creatures/abilities/tail-swipe-green.webp",
+        damage: { base: { damageType: "bludgeoning", dice: 1, die: "d6" } },
+        traits: ["unarmed"],
+      },
+    ],
+  }),
+
+  talento({
+    chave: "derruba-gigante",
+    nome: "Derruba-Gigante",
+    nivel: 5,
+    acoes: 1,
+    tracos: ["human"],
+    prerequisitos: ["herança Anão Tontatta"],
+    frequencia: { max: 1, per: "PT10M" },
+    img: "icons/skills/movement/arrow-down-pink.webp",
+    descricao: paragrafos(
+      "Você passa correndo entre as pernas de alguém muito maior, e a pessoa cai sem saber por quê. Você Anda. Uma vez durante esse movimento, você pode tentar Derrubar uma criatura até três tamanhos maior que você, ou seja, até o tamanho Grande. Se você for lendário em Atletismo, o limite sobe para quatro tamanhos, até o Enorme.",
+    ),
+  }),
+
+  talento({
+    chave: "primeiro-sussurro",
+    nome: "Primeiro Sussurro",
+    nivel: 5,
+    tracos: ["human"],
+    prerequisitos: ["herança Três Olhos"],
+    img: "icons/creatures/eyes/humanoid-single-purple-blue.webp",
+    descricao: paragrafos(
+      "O olho começa a acordar. Você sente o estado emocional geral das criaturas a até 15 pés de você: alegria, raiva, medo, sem detalhes. Contra criaturas nessa distância, o bônus de circunstância da sua herança passa a ser +2.",
+    ),
+    regras: [
+      {
+        key: "FlatModifier",
+        selector: "perception",
+        type: "circumstance",
+        value: 2,
+        label: "Primeiro Sussurro",
+        predicate: [
+          { or: ["action:lie", "action:sense-motive", "action:impersonate"] },
+          { lte: ["target:distance", 15] },
+        ],
+      },
+    ],
+  }),
+
+  talento({
+    chave: "tontatta-swing",
+    nome: "Tontatta Swing",
+    nivel: 9,
+    acoes: 1,
+    tracos: ["attack", "human"],
+    prerequisitos: ["herança Anão Tontatta"],
+    img: "icons/skills/movement/ball-spinning-blue.webp",
+    descricao: paragrafos(
+      `<strong>Requisitos</strong> você tem uma criatura ${C.agarrada} ou ${C.contida}`,
+      "Você pega o adversário pelos pés e gira. Faça um teste de @Check[athletics|against:fortitude]{Atletismo} contra a CD de Fortitude da criatura. Você não sofre penalidade por ela ser maior que você.",
+      `<strong>Sucesso crítico</strong> Você arremessa a criatura a até 10 pés, mais 5 pés por ponto do seu modificador de Força. Ela sofre dano contundente igual ao seu modificador de Força mais 1d6 para cada 10 pés de arremesso (@Damage[((floor((10+(5*@actor.abilities.str.mod))/10))d6+@actor.abilities.str.mod)[bludgeoning]]{o dano na distância máxima}), e fica ${C.caida}.`,
+      "<strong>Sucesso</strong> Como o sucesso crítico, mas a criatura não fica caída.",
+      "<strong>Falha</strong> Você não arremessa a criatura.",
+      "<strong>Falha crítica</strong> Você não arremessa a criatura, e ela deixa de estar agarrada ou contida por você.",
+    ),
+  }),
+
+  talento({
+    chave: "voz-de-todas-as-coisas",
+    nome: "Voz de Todas as Coisas",
+    nivel: 9,
+    tracos: ["human"],
+    prerequisitos: ["Primeiro Sussurro"],
+    img: "icons/magic/sonic/projectile-sound-rings-wave.webp",
+    descricao: paragrafos(
+      "O olho abre. Você passa a ouvir o que não tem boca para falar.",
+      "<strong>Feras.</strong> Você pode fazer perguntas, receber respostas e usar Diplomacia com animais e feras, até com um Rei dos Mares, se ele quiser responder. Não é fala de bicho: é a Voz. Ouvir não é mandar.",
+      "<strong>Coisas.</strong> Uma vez por dia, você encosta a mão em um objeto por 1 minuto e ouve o eco do acontecimento mais forte ligado a ele. O eco alcança mais longe no tempo conforme o seu nível: o último ano no 9º, a última década no 11º, o último século no 15º, e a história inteira do objeto no 17º.",
+    ),
+  }),
+
+  talento({
+    chave: "derruba-casa",
+    nome: "Derruba-Casa",
+    nivel: 13,
+    tracos: ["human"],
+    prerequisitos: ["herança Anão Tontatta"],
+    img: "icons/magic/earth/barrier-stone-explosion-red.webp",
+    descricao: paragrafos(
+      "Na obra, um anão sozinho põe um prédio abaixo. O dano dos seus Golpes corpo a corpo ignora os primeiros 5 pontos de Dureza de objetos, estruturas e veículos.",
+      "<em>No Foundry: a Dureza de objetos é descontada à mão pelo Mestre.</em>",
+    ),
+  }),
+
+  talento({
+    chave: "ouvir-o-que-nao-foi-dito",
+    nome: "Ouvir o Que Não Foi Dito",
+    nivel: 13,
+    acoes: 2,
+    tracos: ["human", "mental"],
+    prerequisitos: ["Voz de Todas as Coisas"],
+    frequencia: { max: 1, per: "day" },
+    img: "icons/magic/control/hypnosis-mesmerism-eye.webp",
+    descricao: paragrafos(
+      "Você escuta o pensamento de uma criatura que enxergue a até 30 pés. A criatura faz um salvamento de @Check[will|against:class-spell]{Vontade} contra a sua CD de classe (ou a sua CD de técnica, se for maior), e depois fica imune a este talento por 1 hora.",
+      "<strong>Sucesso crítico</strong> A criatura percebe por um instante os seus pensamentos.",
+      "<strong>Sucesso</strong> Você não ouve nada.",
+      "<strong>Falha</strong> Você ouve os pensamentos de superfície da criatura naquele instante.",
+      "<strong>Falha crítica</strong> Como a falha, e você pode continuar ouvindo por até 1 minuto, gastando uma ação por rodada para manter a escuta.",
+    ),
+  }),
+
+  talento({
+    chave: "despertar-verdadeiro",
+    nome: "Despertar Verdadeiro",
+    nivel: 17,
+    tracos: ["human"],
+    prerequisitos: ["Voz de Todas as Coisas"],
+    img: "icons/creatures/eyes/humanoid-single-yellow.webp",
+    descricao: paragrafos(
+      "A Voz deixa de ser sussurro.",
+      "<strong>Pensamento.</strong> Você se comunica em silêncio com qualquer criatura que enxergue a até 30 pés: ela ouve você na própria cabeça e pode responder do mesmo jeito.",
+      "<strong>Eco.</strong> Você pode usar o eco de objetos de Voz de Todas as Coisas uma vez por hora, em vez de uma vez por dia.",
+      "<strong>Poneglyphs.</strong> Diante de um texto na língua antiga, você entende do que ele trata e a quem ele se dirige, e o Mestre resume isso em poucas frases. Ler palavra por palavra continua sendo trabalho de arqueólogo.",
+    ),
   }),
 ];
 
@@ -999,7 +1253,7 @@ const efeitos = [
     duracao: DURACAO.postura,
     nivel: 5,
     descricao: paragrafos(
-      "Enquanto estiver nesta postura, quando você empunha uma arma corpo a corpo que exige duas mãos e não tem alcance, essa arma ganha alcance de 10 pés. Com Estatura de Lenda, a postura passa a aumentar em 5 pés o alcance de qualquer arma e do seu punho.",
+      "Enquanto estiver nesta postura, quando você empunha uma arma corpo a corpo que exige duas mãos e não tem alcance, essa arma ganha alcance de 10 pés. Com Estatura de Lenda ou Estatura de Elbaf, a postura passa a aumentar em 5 pés o alcance de qualquer arma e do seu punho.",
     ),
     regras: [
       {
@@ -1008,7 +1262,13 @@ const efeitos = [
         mode: "add",
         property: "traits",
         value: "reach",
-        predicate: ["item:equipped", "item:melee", "item:usage:hands:2", { not: "feat:estatura-de-lenda" }],
+        predicate: [
+          "item:equipped",
+          "item:melee",
+          "item:usage:hands:2",
+          { not: "feat:estatura-de-lenda" },
+          { not: "feat:estatura-de-elbaf" },
+        ],
       },
     ],
   }),
@@ -1045,7 +1305,7 @@ const efeitos = [
 
 export const pacotes = {
   [ANC]: ancestralidades,
-  [TAL]: [...talentosHumanos, ...talentosHumanosOficiais, ...talentosMink],
+  [TAL]: [...talentosHumanos, ...talentosDasTribosNovas, ...talentosHumanosOficiais, ...talentosMink],
   [EFE]: efeitos,
 };
 

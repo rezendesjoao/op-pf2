@@ -16,8 +16,8 @@ Nas configurações do módulo há três opções. **Restringir as opções ao c
 
 | Passo | Onde | O que escolher |
 |---|---|---|
-| Ancestralidade | campo Ancestry da ficha | Humano ou Mink |
-| Herança | campo Heritage | uma das quatro de cada ancestralidade |
+| Ancestralidade | campo Ancestry da ficha | Humano, Mink, Povo do Mar, Gigante ou Povo do Céu |
+| Herança | campo Heritage | uma das heranças da ancestralidade escolhida |
 | Função | campo Background | uma das dez Funções na tripulação |
 | Classe | campo Class | uma das treze classes do cenário |
 | Poder | seção Poder, espaço 1 | uma Akuma no Mi, o Caminho do Haki, ou Técnica e Ciência |
@@ -47,6 +47,11 @@ Quem não segue o Caminho do Haki usa a seção **Haki**: três espaços, nos n�
 - **Belly.** O inventário mostra um valor só, em Belly (฿), e os botões de mais e de menos somam e tiram Belly. Todo preço do sistema aparece em Belly: com a taxa padrão, 1 peça de ouro vale ฿ 10.000, 1 de prata vale ฿ 1.000 e 1 de cobre vale ฿ 100. Para mudar o preço de um item, escreva o valor em Belly.
 - **Saber da Função.** Sobe sozinho: especialista no 3º nível, mestre no 7º, lendário no 15º.
 - **Eletro e Sulong.** Usar a ação aplica o efeito na ficha. O efeito de Eletro soma o dano ao próximo Golpe corpo a corpo.
+- **Povo do Mar.** A Velocidade de natação aparece na ficha, e cada herança ajusta as duas Velocidades. A penalidade do Sireno em terra some enquanto o efeito Anel de Bolha está ativo, ou depois do talento Cauda Bipartida. O Meio-Tritão vê os talentos de Humano no navegador.
+- **Gigante.** A ficha usa o tamanho Enorme com alcance de 5 pés. Estatura de Elbaf muda o tamanho para Imenso, o alcance para 10 pés e soma os Pontos de Vida. O Meio-Gigante vê os talentos de Gigante no navegador.
+- **Anão Tontatta.** A herança muda o tamanho para Miúdo, o alcance para 0 e os Pontos de Vida de ancestralidade para 6.
+- **Dials.** O tipo do dial é escolhido ao pôr o talento na ficha e entra no nome dele, como Dial de Combate (Impact). Cada dial tem um uso a cada 10 minutos: o uso gasto é o dial vazio.
+- **Ataques de nascença.** Mandíbula, nadadeira, uchimizu, chifres e cauda aparecem como ataques na ficha.
 
 As técnicas de área trazem botões de dano, de salvamento e de molde no próprio texto. A CD é a CD de classe do personagem.
 
@@ -59,6 +64,8 @@ As técnicas de área trazem botões de dano, de salvamento e de molde no própr
 - **Magma** existe como tipo de dano, para a fraqueza da Mera Mera.
 - **Rank e Peso** das frutas são contas do Mestre e não aparecem na ficha.
 - **Agarrar, Empurrar e Derrubar um Logia** sem Haki não funciona. O sistema não bloqueia isso sozinho.
+- **Regras de tamanho.** O que um personagem Enorme, Imenso ou Miúdo pode e não pode fazer (lugares apertados, manobras, passageiros no ombro) está no texto da ancestralidade e é aplicado na mesa.
+- **Efeitos secundários dos talentos novos.** O coice do Reject, o Absorver do Impact, a Dureza ignorada por Quebra-Navios e Derruba-Casa e as mãos ativas de Braços a Mais são aplicados à mão.
 
 ## O que é oficial
 

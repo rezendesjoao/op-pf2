@@ -13,6 +13,9 @@ import { MODULO, PACOTES, idDe } from "./constantes.mjs";
 
 const ARQUIVOS_DE_DADOS = [
   "ancestralidades",
+  "povo-do-mar",
+  "gigante",
+  "povo-do-ceu",
   "classes-e-funcoes",
   "haki",
   "frutas/comum",
@@ -31,6 +34,9 @@ const PAGINAS_DE_REGRAS = [
   { arquivo: "haki", nome: "Haki" },
   { arquivo: "humano", nome: "Ancestralidade: Humano" },
   { arquivo: "mink", nome: "Ancestralidade: Mink" },
+  { arquivo: "povo-do-mar", nome: "Ancestralidade: Povo do Mar" },
+  { arquivo: "gigante", nome: "Ancestralidade: Gigante" },
+  { arquivo: "povo-do-ceu", nome: "Ancestralidade: Povo do Céu" },
   { arquivo: "mera-mera-no-mi", nome: "Fruta: Mera Mera no Mi" },
   { arquivo: "gura-gura-no-mi", nome: "Fruta: Gura Gura no Mi" },
   { arquivo: "uo-uo-no-mi-seiryu", nome: "Fruta: Uo Uo no Mi, Modelo Seiryu" },

@@ -34,6 +34,13 @@ export const C = {
   cego: cond("XgEqL1kFApUbl5Z2", "cego"),
   cega: cond("XgEqL1kFApUbl5Z2", "cega"),
   ofuscada: cond("TkIyaNPgTZFBCCuh", "ofuscada"),
+  enjoada: (n) => cond("fesd1n5eVhpCSS18", `enjoada ${n}`),
+  agarrado: cond("kWc1fhmv9LBiTuei", "agarrado"),
+  agarrada: cond("kWc1fhmv9LBiTuei", "agarrada"),
+  contido: cond("VcDeM8A5oI6VqhbM", "contido"),
+  contida: cond("VcDeM8A5oI6VqhbM", "contida"),
+  imobilizado: cond("eIcWbB5o3pP6OIMe", "imobilizado"),
+  desprevenida: cond("AJh5ex99aV6VTggg", "desprevenida"),
   desajeitado: (n) => cond("i3OJZU2nk64Df3xm", `desajeitado ${n}`),
   atordoado: (n) => cond("dfCMdR4wnpbYNTix", `atordoado ${n}`),
   atordoada: (n) => cond("dfCMdR4wnpbYNTix", `atordoada ${n}`),
@@ -85,6 +92,7 @@ function tipoDeAcao(acoes) {
  * Talento, característica ou técnica (item do tipo "feat").
  * acoes: 1, 2, 3, "reacao", "livre" ou nada (passivo).
  * categoria: ancestry, ancestryfeature, class, classfeature, skill, general ou bonus.
+ * soNoPrimeiroNivel: o talento só pode ser escolhido no 1º nível (corpo de nascença, como braços extras).
  */
 export function talento(d) {
   const system = {
@@ -98,7 +106,7 @@ export function talento(d) {
     description: { value: d.descricao, gm: "" },
     rules: d.regras ?? [],
     publication: PUBLICACAO,
-    onlyLevel1: false,
+    onlyLevel1: d.soNoPrimeiroNivel ?? false,
     maxTakable: 1,
     subfeatures: { proficiencies: {}, senses: {}, suppressedFeatures: [] },
     location: null,

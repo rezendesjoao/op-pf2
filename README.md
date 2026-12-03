@@ -1,20 +1,20 @@
 # Módulo de Foundry: One Piece PF2e
 
-O módulo `op-pf2` põe o homebrew dentro do sistema Pathfinder 2e do Foundry VTT. Versão 0.2.1, testada no Foundry 14.371 com o PF2e 8.7.2.
+O módulo `op-pf2` põe o homebrew dentro do sistema Pathfinder 2e do Foundry VTT. Versão 0.3.0, testada no Foundry 14.371 com o PF2e 8.7.2.
 
 ## O que ele entrega
 
 | Compêndio | Conteúdo |
 |---|---|
-| Regras do Cenário | um diário com 11 páginas: como usar o módulo e todos os documentos do homebrew |
-| Ancestralidades e Heranças | Humano e Mink, as 8 heranças, Eletro e Pelagem |
-| Talentos de Ancestralidade | 13 talentos novos de Humano, 18 oficiais com nome novo, 16 de Mink |
+| Regras do Cenário | um diário com 14 páginas: como usar o módulo e todos os documentos do homebrew |
+| Ancestralidades e Heranças | Humano, Mink, Povo do Mar, Gigante e Povo do Céu, as 19 heranças e as características de cada povo (Eletro, Pelagem, Anfíbio, Porte de Gigante, Pulmões do Céu e Cria dos Dials) |
+| Talentos de Ancestralidade | 25 talentos novos de Humano, 18 oficiais com nome novo, 16 de Mink, 23 do Povo do Mar, 14 de Gigante e 10 do Povo do Céu |
 | Classes | as 13 classes do cenário, copiadas das oficiais com nome e apresentação em português |
 | Funções na Tripulação | as 10 Funções, como biografias |
 | Akuma no Mi | Mera Mera, Gura Gura e Uo Uo Modelo Seiryu: a entrada de cada fruta, as 30 técnicas das trilhas, as 8 técnicas do Portador, a Maldição do Mar e a ação Concentrar |
 | Haki e Caminhos do Poder | Caminho do Haki, Técnica e Ciência, 6 talentos de garra, 13 talentos de Haki e o Lampejo de Haki |
 | Dádivas do Mestre | os três estágios da Vontade de Rei (os jogadores não veem este compêndio) |
-| Efeitos | Carga de Eletro, Sulong, posturas e o Lampejo de Haki |
+| Efeitos | Carga de Eletro, Sulong, Anel de Bolha, Samehada Shotei, Arrancada de Jato, posturas e o Lampejo de Haki |
 | Macros do Mestre | aplicar e desfazer a configuração do cenário, e refazer os compêndios |
 
 Além dos compêndios, o módulo:
@@ -37,11 +37,12 @@ A pasta do módulo é esta pasta. As ferramentas citadas como `foundry/...` (var
 | Pasta | O que tem |
 |---|---|
 | `op-pf2/module.json` | o manifesto: compêndios, traços e tipo de dano do cenário |
-| `op-pf2/dados` | o conteúdo, em arquivos de dados: ancestralidades, classes e Funções, Haki e frutas |
+| `op-pf2/dados` | o conteúdo, em arquivos de dados: ancestralidades (Humano e Mink em `ancestralidades.mjs`, e um arquivo para cada uma das outras), classes e Funções, Haki e frutas |
 | `op-pf2/regras` | os documentos em Markdown que viram o diário |
 | `op-pf2/scripts` | o código: construtor dos compêndios, configuração do cenário, restrições, ficha (`ficha.mjs`) e Belly (`belly.mjs`) |
 | `op-pf2/packs` | os compêndios já montados |
 | `op-pf2/assets/classes` | os ícones de Guardião, Comandante e Portador, que o PF2e não tem |
+| `op-pf2/assets/ancestralidades` | os 24 medalhões das cinco ancestralidades e das 19 heranças |
 | `op-pf2/traducoes/pt-BR` | traduções dos compêndios oficiais, lidas pelo Babele |
 | `op-pf2/lang/pt-BR.json` | textos da interface que a tradução da comunidade não tem |
 | `varredura` | lotes da tradução: o original (`lotes`), o traduzido (`saida`) e o glossário |
@@ -109,6 +110,7 @@ node foundry/criar-compendios-vazios.cjs
 
 - Agarrar, Empurrar e Derrubar um Logia sem Haki ainda não são bloqueados pelo sistema.
 - As técnicas de área têm botão de dano, de salvamento e de molde, mas os efeitos secundários (empurrar, derrubar, cegar) são aplicados à mão.
+- Nas ancestralidades novas, parte da regra é só texto: o que um personagem Enorme, Imenso ou Miúdo pode fazer, as mãos ativas de Braços a Mais, o coice do Reject, o Absorver do Impact e a Dureza ignorada por Quebra-Navios e Derruba-Casa.
 - Equipamento e magias oficiais continuam visíveis. O cenário não tem itens mágicos nem conjuradores, e esconder isso é o próximo passo natural.
 - O equipamento oficial está quase todo em inglês: a tradução da comunidade cobre cerca de 500 dos 6.000 itens. Do equipamento comum, sem magia, faltam uns 450 itens.
 - Os textos traduzidos usam os nomes oficiais das classes (monge, bárbaro), e não os nomes do cenário (Lutador, Brutamontes).

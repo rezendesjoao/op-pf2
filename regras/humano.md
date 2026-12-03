@@ -4,7 +4,7 @@
 
 Do East Blue ao Novo Mundo, não existe mar sem humanos. São o povo mais numeroso do mundo e o que mais se espalhou por ele: fundaram a maior parte dos reinos, enchem as fileiras da Marinha e também a maioria dos navios piratas. Não respiram debaixo d'água como os homens-peixe, não soltam faíscas como os minks e não vivem trezentos anos como os gigantes. O que um humano tem é vontade: um sonho absurdo, a teimosia de não largá-lo e uma tripulação para carregá-lo junto.
 
-O corpo humano neste mundo é uma caixa de surpresas. Gente de um metro e meio divide a taverna com gente de três, e ninguém estranha. Algumas tribos levaram isso ao extremo: a dos Braços Longos, com duas articulações em cada braço; a das Pernas Longas, que passa a vida olhando os outros de cima; e os que carregam sangue de gigante.
+O corpo humano neste mundo é uma caixa de surpresas. Gente de um metro e meio divide a taverna com gente de três, e ninguém estranha. Algumas tribos levaram isso ao extremo: a dos Braços Longos, com duas articulações em cada braço; a das Pernas Longas, que passa a vida olhando os outros de cima; os que carregam sangue de gigante; os anões Tontatta, que cabem na palma da mão e derrubam uma casa; e os últimos da tribo dos Três Olhos.
 
 **Se você quer um personagem que pode ser qualquer coisa**, do espadachim ao cozinheiro, do atirador mentiroso ao capitão que vai ser o rei dos piratas, jogue de humano.
 
@@ -37,11 +37,11 @@ Este bloco é idêntico ao do [Humano oficial](https://pf2.d20pfsrd.com/ancestry
 
 ## Descrição física
 
-Um humano adulto mede de 1,5 a 3 metros, e proporções exageradas são normais: troncos de barril, queixos de bigorna, pescoços compridos, narizes que chegam antes do dono. Em termos de regra, tudo isso é tamanho Médio. Humanos costumam passar bem dos setenta anos, e não são raros os que chegam aos cem em plena forma.
+Um humano adulto mede de 1,5 a 3 metros, e proporções exageradas são normais: troncos de barril, queixos de bigorna, pescoços compridos, narizes que chegam antes do dono. Em termos de regra, tudo isso é tamanho Médio. Humanos costumam passar bem dos setenta anos, e não são raros os que chegam aos cem em plena forma. As duas pontas da régua têm herança própria: o meio-gigante, de três a seis metros, e o anão Tontatta, de um palmo, que vive até uns 150 anos.
 
 ## Sociedade
 
-Há reinos humanos de todo tipo, de vilas de pescadores a impérios, e a maioria é filiada ao Governo Mundial. A mesma espécie fornece os almirantes da Marinha, os reis, os revolucionários e os piratas mais procurados. Entre as tribos, a dos Braços Longos e a das Pernas Longas mantêm uma rixa de mil anos sobre qual dos dois membros compridos é o melhor, e nenhuma das duas pretende ceder. Os gigantes de Elbaf vivem à parte, mas de vez em quando um deles tem filhos com um humano.
+Há reinos humanos de todo tipo, de vilas de pescadores a impérios, e a maioria é filiada ao Governo Mundial. A mesma espécie fornece os almirantes da Marinha, os reis, os revolucionários e os piratas mais procurados. Entre as tribos, a dos Braços Longos e a das Pernas Longas mantêm uma rixa de mil anos sobre qual dos dois membros compridos é o melhor, e nenhuma das duas pretende ceder. Os gigantes de Elbaf vivem à parte, mas de vez em quando um deles tem filhos com um humano. Os anões Tontatta moram escondidos debaixo de Green Bit, ao lado de Dressrosa, onde o povo os chama de fadas. Da tribo dos Três Olhos sobraram tão poucos que a maioria das pessoas nunca viu um.
 
 ---
 
@@ -64,7 +64,7 @@ Você tem sangue de gigante: um pai ou uma mãe de Elbaf, ou um antepassado que 
 
 Seu tamanho é **Grande** em vez de Médio, e você recebe **10 Pontos de Vida** da ancestralidade em vez de 8. Você ganha o traço gigante. Como todo personagem Grande, você ocupa 2 × 2 quadrados e **seu alcance continua sendo de 5 pés** (veja o quadro abaixo).
 
-Quando a ancestralidade Gigante existir neste homebrew, você poderá escolher talentos dela como se fossem de humano, do mesmo jeito que o meio-elfo oficial faz com os talentos de elfo.
+Você pode escolher talentos da ancestralidade [Gigante](gigante.md) como se fossem de humano, do mesmo jeito que o meio-elfo oficial faz com os talentos de elfo. Ficam de fora os que pedem uma herança de gigante ou o tamanho Enorme.
 
 *Base oficial: a herança Towering Bugbear faz exatamente esta troca, de Médio para Grande, com a mesma ressalva de que o alcance não aumenta. As ancestralidades Grandes oficiais (Minotaur, Jotunborn) têm 10 PV, e o Awakened Animal ganha 10 PV quando é Grande. Great Kholo e [Unbreakable Goblin](https://pf2.d20pfsrd.com/ancestry/goblin/) mostram que uma herança pode trocar o PV da ancestralidade.*
 
@@ -96,6 +96,36 @@ Você nasceu na tribo das Pernas Longas. Suas pernas respondem por bem mais da m
 Sua Velocidade é de **30 pés** em vez de 25. Com Velocidade 30, seu Salto horizontal já cobre 15 pés em vez de 10, pela regra normal de Saltar.
 
 *Base oficial: [Nimble Elf](https://pf2.d20pfsrd.com/feat/nimble-elf/) (elfo, talento 1), que dá os mesmos +5 pés de Velocidade.*
+
+### Anão Tontatta · incomum
+
+Você é um anão da tribo Tontatta, o povo que vive debaixo de Green Bit e que Dressrosa inteira conhece como "as fadas". Mede um palmo. Para a sua gente, todo o resto do mundo é feito de "humanos grandes", e é por isso que os anões entram aqui como uma tribo humana. Você tem uma cauda felpuda com miolo de osso, corre mais do que o olho acompanha e é muito mais forte do que parece.
+
+- Seu tamanho é **Miúdo** em vez de Médio, e você recebe **6 Pontos de Vida** da ancestralidade em vez de 8. Veja o quadro abaixo.
+- Sua Velocidade continua sendo de 25 pés.
+- **Força de gente grande.** Você ganha o talento de perícia Titan Wrestler mesmo sem cumprir os pré-requisitos. Com ele você consegue Agarrar, Desarmar, Empurrar, Derrubar e Reposicionar criaturas até dois tamanhos maiores que você, ou seja, até o tamanho Médio. Além disso, seus limites de Volume são os de uma criatura Média, em vez de caírem pela metade.
+
+*Base oficial: a herança Toy Poppet troca o tamanho da ancestralidade por Miúdo. O animal desperto oficial recebe 6 PV quando é Miúdo, e o Sprite, a ancestralidade Miúda oficial, também tem 6. O talento é o [Titan Wrestler](https://pf2.d20pfsrd.com/feat/titan-wrestler/). Manter os limites de Volume é extensão deste homebrew, e os 2 PV a menos pagam por ela.*
+
+> **Personagens Miúdos** (regras oficiais de *Howl of the Wild*)
+>
+> - **Espaço.** Você ocupa menos de um quadrado. Pode entrar no espaço de outra criatura e terminar o movimento nele, e as outras criaturas podem fazer o mesmo com o seu. Quatro criaturas Miúdas cabem em um quadrado.
+> - **Alcance.** Seu alcance é 0: para golpear corpo a corpo, você precisa estar dentro do espaço do alvo. Uma arma com o traço alcance dá a você 5 pés. É por isso que a arma tradicional dos Tontatta é a lança.
+> - **Cobertura.** Estar no espaço de uma criatura maior não dá cobertura sozinho, mas as circunstâncias podem deixar você Buscar Cobertura (Take Cover).
+> - **Equipamento.** Armas, armaduras e itens do seu tamanho têm as mesmas estatísticas e o mesmo preço.
+> - **Carona** (regra *Riding PCs*). Você pode viajar no ombro, no chapéu ou na mochila de um aliado pelo menos dois tamanhos maior, o que inclui qualquer personagem Médio. Os dois usam a pior iniciativa, e cada um tem duas ações por turno em vez de três: um gasta a ação equilibrando o passageiro, e o outro, se segurando.
+
+> **Crédulo** (regra opcional)
+>
+> Um Tontatta acredita no que lhe dizem. Não é burrice, é criação: na tribo ninguém mente. Isso não dá penalidade nenhuma. Quando você engole uma mentira descarada de um personagem do Mestre e isso complica a vida do grupo, o Mestre pode dar a você 1 Ponto de Vontade, no máximo uma vez por sessão.
+
+### Três Olhos · rara
+
+Você tem um terceiro olho no meio da testa, do tamanho dos outros dois. É o sinal de uma tribo que quase desapareceu: restam poucos descendentes, quase todos de sangue misturado. O mundo trata esse olho como defeito, e a maioria de vocês aprende cedo a deixar a franja crescer. Quem conhece as histórias antigas trata como chave: diz-se que um terceiro olho que desperta de verdade passa a ouvir a Voz de Todas as Coisas.
+
+Mesmo adormecido, o olho pega o que os outros dois deixam passar. Você recebe +1 de bônus de circunstância na sua CD de Percepção contra quem tenta Mentir para você, e em testes de Percepção para Sentir Motivação (Sense Motive) ou para notar que uma criatura está se fazendo passar por outra.
+
+*Base oficial: Community-Minded (athamaru, talento 1), igual. A obra não mostra o que o olho faz antes de despertar. Este é o benefício oficial mais discreto que combina com ouvir o que não foi dito.*
 
 ---
 
@@ -132,13 +162,15 @@ Ficam de fora por enquanto os talentos que dependem de magia (Adapted Cantrip, A
 
 ### Talentos novos: resumo
 
-| Nível | Meio-Gigante | Braço Longo | Perna Longa |
-|---|---|---|---|
-| 1 | Arremesso de Rochedo, Lutador Colossal | Empunhadura de Dois Cotovelos | Jao Kun Do |
-| 5 | Alcance de Gigante | Soco Canhão | Passada Larga |
-| 9 | Arremesso de Nakama | Envergadura Total | Chute Varredor, Passo Duplo |
-| 13 | (talentos oficiais) | Empunhadura Aprimorada | (talentos oficiais) |
-| 17 | Estatura de Lenda | (talentos oficiais) | (talentos oficiais) |
+| Nível | Meio-Gigante | Braço Longo | Perna Longa | Anão Tontatta | Três Olhos |
+|---|---|---|---|---|---|
+| 1 | Arremesso de Rochedo, Lutador Colossal | Empunhadura de Dois Cotovelos | Jao Kun Do | Dedo Verde, Fada de Dressrosa, Rápido Demais para Ver, Shippo Hammer | Atrás da Franja |
+| 5 | Alcance de Gigante | Soco Canhão | Passada Larga | Derruba-Gigante | Primeiro Sussurro |
+| 9 | Arremesso de Nakama | Envergadura Total | Chute Varredor, Passo Duplo | Tontatta Swing | Voz de Todas as Coisas |
+| 13 | (talentos oficiais) | Empunhadura Aprimorada | (talentos oficiais) | Derruba-Casa | Ouvir o Que Não Foi Dito |
+| 17 | Estatura de Lenda | (talentos oficiais) | (talentos oficiais) | (talentos oficiais) | Despertar Verdadeiro |
+
+O Meio-Gigante também escolhe entre os talentos de [Gigante](gigante.md).
 
 ---
 
@@ -152,6 +184,22 @@ Você agarra um pedaço do cenário ao seu alcance e o arremessa: um rochedo, um
 
 *Base oficial: [Oversized Throw](https://pf2.d20pfsrd.com/feat/oversized-throw/) (bárbaro, talento 4), com um dado menor. Lá o dano é 1d10 e o talento exige estar em Fúria. A escala própria que este talento tinha (2d8 no 7º nível, 3d8 no 15º) saiu quando o Haki latente entrou no sistema, para os dados não somarem em dobro.*
 
+#### Atrás da Franja · Talento 1
+
+`HUMANO` · **Pré-requisito** herança Três Olhos
+
+Você passou a vida escondendo um olho, e quem esconde um olho aprende a esconder o resto. Você fica treinado em Enganação (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Lengthy Diversion: quando você obtém um sucesso crítico em Criar uma Distração, continua escondido depois do fim do turno.
+
+*Base oficial: Shrouded Mien (fetchling, talento 1), igual.*
+
+#### Dedo Verde · Talento 1
+
+`HUMANO` · **Pré-requisito** herança Anão Tontatta
+
+Os Tontatta dizem que cultivam qualquer planta, e é verdade. Você fica treinado em Natureza (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Natural Medicine, que deixa você usar Natureza no lugar de Medicina para Tratar Ferimentos.
+
+*Base oficial: o molde de [Well-Met Traveler](https://pf2.d20pfsrd.com/feat/well-met-traveler/) (catfolk, talento 1): uma perícia treinada e um talento de perícia de 1º nível.*
+
 #### Empunhadura de Dois Cotovelos · Talento 1
 
 `HUMANO` · **Pré-requisito** herança Braço Longo
@@ -159,6 +207,14 @@ Você agarra um pedaço do cenário ao seu alcance e o arremessa: um rochedo, um
 Seus dois cotovelos deixam você segurar uma arma comprida pela ponta do cabo. Quando empunha uma arma corpo a corpo que exige duas mãos, não tem alcance e causa pelo menos 1d6 de dano, você pode usar uma ação de Interagir para alternar entre a empunhadura normal e a empunhadura estendida. Na empunhadura estendida, a arma ganha alcance de 10 pés e o dado de dano dela diminui um passo.
 
 *Base oficial: [Grasping Reach](https://pf2.d20pfsrd.com/feat/grasping-reach/) (leshy, talento 1), igual.*
+
+#### Fada de Dressrosa · Talento 1
+
+`HUMANO` · **Pré-requisito** herança Anão Tontatta
+
+Em Dressrosa, quando alguma coisa some, a culpa é das fadas. As fadas são vocês. Você fica treinado em Ladroagem (se já for treinado, escolhe outra perícia) e ganha o talento de perícia Pickpocket, que deixa você Furtar o que está guardado em bolso sem a penalidade de −5.
+
+*Base oficial: o mesmo molde de Well-Met Traveler. Vanara Lore (vanara, talento 1) é um talento oficial que treina Ladroagem.*
 
 #### Jao Kun Do · Talento 1
 
@@ -176,6 +232,22 @@ Você cresceu derrubando coisas maiores que você, e olha que isso é difícil d
 
 *Base oficial: Jotunborn Grappler (Jotunborn, talento 1), igual. O talento de perícia é o [Titan Wrestler](https://pf2.d20pfsrd.com/feat/titan-wrestler/).*
 
+#### Rápido Demais para Ver · Talento 1
+
+`HUMANO` · **Pré-requisito** herança Anão Tontatta
+
+Gente grande não olha para baixo, e quando olha você já passou. Você pode se mover 5 pés a mais ao Esgueirar-se (Sneak), até o limite da sua Velocidade. Além disso, enquanto continuar usando Esgueirar-se e tendo sucesso nos testes de Furtividade, você não passa a ser observado por terminar uma dessas ações sem cobertura nem ocultação, desde que tenha uma das duas no fim do seu turno.
+
+*Base oficial: [Very Sneaky](https://pf2.d20pfsrd.com/feat/very-sneaky/) (goblin, talento 1), igual.*
+
+#### Shippo Hammer · Talento 1
+
+`HUMANO` · **Pré-requisito** herança Anão Tontatta
+
+O Martelo de Cauda, o golpe mais conhecido do Combate Tontatta. Sua cauda parece um espanador e bate como um malho. Você ganha o ataque desarmado **cauda**: 1d6 de dano contundente, com o traço desarmado, no grupo briga. Como o seu alcance é 0, você precisa estar no espaço do alvo para acertar, de preferência chegando por cima.
+
+*Base oficial: [Hard Tail](https://pf2.d20pfsrd.com/feat/hard-tail/) (goblin, talento 1), igual.*
+
 ### 5º nível
 
 #### Alcance de Gigante ◆ · Talento 5
@@ -186,6 +258,14 @@ Você abre a base e solta os ombros, usando cada metro de braço que tem. Enquan
 
 *Base oficial: Jotun's Battle Stance (Jotunborn, talento 5) e Stretching Reach (Minotaur, talento 5), iguais. É assim que as ancestralidades Grandes oficiais ganham alcance.*
 
+#### Derruba-Gigante ◆ · Talento 5
+
+`HUMANO` · **Pré-requisito** herança Anão Tontatta · **Frequência** uma vez a cada 10 minutos
+
+Você passa correndo entre as pernas de alguém muito maior, e a pessoa cai sem saber por quê. Você Anda. Uma vez durante esse movimento, você pode tentar Derrubar uma criatura até três tamanhos maior que você, ou seja, até o tamanho Grande. Se você for lendário em Atletismo, o limite sobe para quatro tamanhos, até o Enorme.
+
+*Base oficial: Prompt Pratfall (sprite, talento 5), igual, com Atletismo no lugar de Atuação.*
+
 #### Passada Larga ◆◆ · Talento 5
 
 `HUMANO` · **Pré-requisito** herança Perna Longa
@@ -193,6 +273,14 @@ Você abre a base e solta os ombros, usando cada metro de braço que tem. Enquan
 Entulho, corda no convés e água pelo joelho ficam abaixo da sua canela. Você Anda e depois dá um Passo, ou dá um Passo e depois Anda, ignorando terreno difícil durante todo esse movimento.
 
 *Base oficial: [Light Paws](https://pf2.d20pfsrd.com/feat/light-paws/) (catfolk, talento 5), igual.*
+
+#### Primeiro Sussurro · Talento 5
+
+`HUMANO` · **Pré-requisito** herança Três Olhos
+
+O olho começa a acordar. Você sente o estado emocional geral das criaturas a até 15 pés de você: alegria, raiva, medo, sem detalhes. Contra criaturas nessa distância, o bônus de circunstância da sua herança passa a ser +2.
+
+*Base oficial: Empathic Sense, a habilidade de base do Kashrishi, sem a parte que funciona como sentido impreciso. Localizar gente pela presença é trabalho do talento de Haki Kehai.*
 
 #### Soco Canhão ◆◆ · Talento 5
 
@@ -242,7 +330,39 @@ Você dá um Passo de 5 pés duas vezes.
 
 *Base oficial: [Elf Step](https://pf2.d20pfsrd.com/feat/elf-step/) (elfo, talento 9), igual.*
 
+#### Tontatta Swing ◆ · Talento 9
+
+`ATAQUE` `HUMANO` · **Pré-requisito** herança Anão Tontatta · **Requisitos** você tem uma criatura agarrada ou contida
+
+Você pega o adversário pelos pés e gira. Faça um teste de Atletismo contra a CD de Fortitude da criatura. Você não sofre penalidade por ela ser maior que você.
+
+- **Sucesso crítico.** Você arremessa a criatura a até 10 pés, mais 5 pés por ponto do seu modificador de Força. Ela sofre dano contundente igual ao seu modificador de Força mais 1d6 para cada 10 pés de arremesso, e fica caída.
+- **Sucesso.** Como o sucesso crítico, mas a criatura não fica caída.
+- **Falha.** Você não arremessa a criatura.
+- **Falha crítica.** Você não arremessa a criatura, e ela deixa de estar agarrada ou contida por você.
+
+*Base oficial: [Whirling Throw](https://pf2.d20pfsrd.com/feat/whirling-throw/) (monge, talento 6), três níveis depois e sem os ajustes por diferença de tamanho. O nome é o da obra.*
+
+#### Voz de Todas as Coisas · Talento 9
+
+`HUMANO` · **Pré-requisito** Primeiro Sussurro
+
+O olho abre. Você passa a ouvir o que não tem boca para falar.
+
+- **Feras.** Você pode fazer perguntas, receber respostas e usar Diplomacia com animais e feras, até com um Rei dos Mares, se ele quiser responder. Não é fala de bicho: é a Voz. Ouvir não é mandar.
+- **Coisas.** Uma vez por dia, você encosta a mão em um objeto por 1 minuto e ouve o eco do acontecimento mais forte ligado a ele. O eco alcança mais longe no tempo conforme o seu nível: o último ano no 9º, a última década no 11º, o último século no 15º, e a história inteira do objeto no 17º. É o efeito da magia *object reading*, de um círculo igual à metade do seu nível.
+
+*Base oficial: Animal Speaker e Speak with the Sleeping (sprite, talentos 5), que dão exatamente a conversa com animais e a leitura de objetos uma vez por dia. Aqui os dois chegam juntos, quatro níveis depois, e sem magia: na obra, a Voz de Todas as Coisas é o dom que o terceiro olho promete.*
+
 ### 13º nível
+
+#### Derruba-Casa · Talento 13
+
+`HUMANO` · **Pré-requisito** herança Anão Tontatta
+
+Na obra, um anão sozinho põe um prédio abaixo. O dano dos seus Golpes corpo a corpo ignora os primeiros 5 pontos de Dureza de objetos, estruturas e veículos.
+
+*Base oficial: Shattering Blows (bárbaro, talento 16), que ignora 5 de Dureza durante a Fúria. É o mesmo talento que o [Gigante](gigante.md) recebe com o nome de Quebra-Navios, e fica marcado para a mesma revisão.*
 
 #### Empunhadura Aprimorada · Talento 13
 
@@ -252,7 +372,32 @@ A empunhadura estendida não reduz mais o dado de dano da arma.
 
 *Base oficial: é o que Jotun's Battle Stance entrega no 5º nível às ancestralidades Grandes. Um humano Médio chega lá mais tarde.*
 
+#### Ouvir o Que Não Foi Dito ◆◆ · Talento 13
+
+`HUMANO` `MENTAL` · **Pré-requisito** Voz de Todas as Coisas · **Frequência** uma vez por dia
+
+Você escuta o pensamento de uma criatura que enxergue a até 30 pés, com o efeito da magia *mind reading*. A criatura faz um salvamento de Vontade contra a sua CD de classe (ou a sua CD de técnica, se for maior), e depois fica imune a este talento por 1 hora.
+
+- **Sucesso crítico.** A criatura percebe por um instante os seus pensamentos.
+- **Sucesso.** Você não ouve nada.
+- **Falha.** Você ouve os pensamentos de superfície da criatura naquele instante.
+- **Falha crítica.** Como a falha, e você pode continuar ouvindo por até 1 minuto, gastando uma ação por rodada para manter a escuta.
+
+*Base oficial: Sense Thoughts (elfo, talento 9, incomum), que dá a mesma magia uma vez por dia.*
+
 ### 17º nível
+
+#### Despertar Verdadeiro · Talento 17
+
+`HUMANO` · **Pré-requisito** Voz de Todas as Coisas
+
+A Voz deixa de ser sussurro.
+
+- **Pensamento.** Você se comunica em silêncio com qualquer criatura que enxergue a até 30 pés: ela ouve você na própria cabeça e pode responder do mesmo jeito.
+- **Eco.** Você pode usar o eco de objetos de Voz de Todas as Coisas uma vez por hora, em vez de uma vez por dia.
+- **Poneglyphs.** Diante de um texto na língua antiga, você entende do que ele trata e a quem ele se dirige, e o Mestre resume isso em poucas frases. Ler palavra por palavra continua sendo trabalho de arqueólogo.
+
+*Base oficial: a telepatia de Arcane Communication (automaton, talento 1) e da herança Draxie Sprite, com alcance maior, e a troca de uma vez por dia para uma vez por hora de [Incredible Ferocity](https://pf2.d20pfsrd.com/feat/incredible-ferocity/) (orc, talento 13). A parte dos Poneglyphs não tem base oficial: é o que Big Mom espera do terceiro olho, limitado ao que Roger conseguia, que era ouvir o sentido sem ler o texto.*
 
 #### Estatura de Lenda · Talento 17
 
@@ -268,23 +413,32 @@ O sangue de Elbaf termina de despertar, e você passa a ter o porte das lendas d
 
 ## Como fica na mesa
 
-Três personagens de 1º nível, só com as escolhas de ancestralidade:
+Cinco personagens de 1º nível, só com as escolhas de ancestralidade:
 
 - **Pugilista dos Braços Longos.** Herança Braço Longo e o talento Sonho Grandioso (um talento de classe a mais). Com uma mão livre, soca a 10 pés desde o primeiro turno e abre a porta da cabine sem sair do lugar.
 - **Lutador de Jao Kun Do.** Herança Perna Longa e o talento Jao Kun Do. Velocidade 30, salto horizontal de 15 pés e um chute de 1d6 que alcança 10 pés no próprio turno.
 - **Sangue de Elbaf.** Herança Meio-Gigante e o talento Arremesso de Rochedo. Ocupa quatro quadrados do convés, tem 10 PV de ancestralidade e resolve o primeiro encontro jogando o bote salva-vidas no inimigo.
+- **Fada de Green Bit.** Herança Anão Tontatta e o talento Shippo Hammer. Viaja no chapéu do capitão, derruba gente de tamanho normal com Titan Wrestler e desce a cauda de 1d6 de dentro do espaço do alvo. Com uma lança, alcança o quadrado ao lado.
+- **A filha da franja.** Herança Três Olhos e o talento Atrás da Franja. Difícil de enganar, treinada em enganar os outros, e com um olho que ninguém a bordo viu ainda.
 
 ## Notas de design
 
-- **Orçamento de herança.** Uma herança oficial vale um talento de 1º nível: a Versatile Heritage literalmente dá um talento geral. As três tribos foram fechadas nessa conta, para que o Humano Comum continue sendo uma escolha boa. A Perna Longa, por exemplo, vale exatamente o mesmo que um Humano Comum que pegou o talento geral Fleet. O que ela traz de diferente é o acesso aos talentos da tribo.
+- **Orçamento de herança.** Uma herança oficial vale um talento de 1º nível: a Versatile Heritage literalmente dá um talento geral. Todas as tribos foram fechadas nessa conta, para que o Humano Comum continue sendo uma escolha boa. A Perna Longa, por exemplo, vale exatamente o mesmo que um Humano Comum que pegou o talento geral Fleet. O que ela traz de diferente é o acesso aos talentos da tribo.
 - **Grande sem alcance.** A regra oficial para personagens Grandes diz que o tamanho sozinho não aumenta o alcance, e que isso vem de talentos. O Meio-Gigante segue a mesma escada do Jotunborn: postura de alcance no 5º nível, tamanho Enorme no 17º.
 - **Alcance tem preço.** O Pathfinder cobra alcance de três jeitos: um passo de dado (Grasping Reach), uma ação de postura (Jotun's Battle Stance) ou valer só no próprio turno (Raise Neck). O soco longo paga o primeiro e ainda ocupa uma mão. O chute longo paga o terceiro. As empunhaduras e a postura copiam os originais.
 - **Braço e perna em paralelo.** As duas tribos rivais chegam ao mesmo lugar por caminhos diferentes. O Braço Longo nasce com o alcance e evolui para força e controle de espaço. O Perna Longa nasce com a Velocidade, compra o alcance com um talento e evolui para mobilidade.
 - **Talentos de classe convertidos.** Quando um talento novo copia um talento de classe, ele entra alguns níveis acima do original ou com números menores: Power Attack (classe 1) vira talento de ancestralidade 5, Swipe (classe 4) vira 9, e Oversized Throw (classe 4) desce para o 1º nível com o dado reduzido.
-- **Lacunas propositais.** No 13º nível só o Braço Longo tem talento próprio, e no 17º, só o Meio-Gigante. Nos outros casos, o personagem usa os talentos oficiais.
+- **Lacunas propositais.** No 13º nível o Meio-Gigante e o Perna Longa não têm talento próprio, e no 17º só o Meio-Gigante e o Três Olhos têm. Nos outros casos, o personagem usa os talentos oficiais.
+- **Miúdo é o espelho do Grande.** O Anão Tontatta é o Meio-Gigante ao contrário: muda o tamanho, muda os PV de ancestralidade (6 em vez de 10) e recebe um quadro com as regras oficiais do tamanho novo. A obra diz que um anão é forte como gente grande, e a herança traduz isso tirando as duas punições do tamanho Miúdo: o limite de manobras e o de carga. Ele continua com alcance 0, e é por isso que a tribo luta de lança.
+- **Os anões como tribo humana.** Na obra eles são uma raça à parte. Entraram como herança de humano por decisão de mesa, e a obra ajuda: para um Tontatta, o resto do mundo é feito de "humanos grandes".
+- **Três Olhos é quase todo extrapolação.** A obra mostra um olho, a vergonha de tê-lo e uma promessa: quando desperta de verdade, ele ouve a Voz de Todas as Coisas. A herança e o talento de 1º nível ficam no que foi mostrado. Os talentos do 5º ao 17º constroem o despertar aos poucos, sempre copiando um talento oficial de escuta, e cada um diz de onde veio.
 - **Bárbaro de instinto gigante.** O talento Giant's Stature exige ser Médio ou menor, então um Meio-Gigante não aproveita esse talento. O mesmo vale para o Minotaur e o Jotunborn oficiais.
 
 ### Para decidir depois de testar
 
 1. **Meio-Gigante em navio.** Um personagem de 2 × 2 quadrados em mapas de convés e corredores pode travar a mesa. Se travar, a saída oficial existe: uma herança que nasce Média e cresce por talento, como o Oni Form do Hungerseed.
 2. **Soco longo e chute longo.** São a parte mais forte do protótipo, principalmente para quem luta desarmado. Os freios escolhidos foram a mão livre no soco e o alcance só no próprio turno no chute. Vale observar em jogo se ficaram no ponto.
+3. **Até onde vai a força do anão.** Com Titan Wrestler, um Tontatta derruba e agarra gente Média, e precisa de Derruba-Gigante (5º nível) para ir além. Na obra eles amarram gente muito maior. Se parecer pouco, a herança pode contar como tamanho Médio para todas as manobras, o que leva o limite até criaturas Grandes já no 1º nível.
+4. **Alcance 0.** É a regra oficial de personagens Miúdos e muda bastante o jogo: para bater, o anão entra no espaço do alvo. Vale ver se isso diverte ou atrapalha antes de mexer.
+5. **O despertar do terceiro olho.** Na obra, um mestiço talvez nem consiga despertar, e ninguém sabe como se desperta. Aqui o despertar é uma cadeia de talentos aberta a qualquer personagem com a herança. A alternativa é tirar os talentos de 9º, 13º e 17º nível e tratar a Voz de Todas as Coisas como Dádiva do Mestre, do mesmo jeito que a Vontade de Rei.
+6. **Poneglyphs.** O talento Despertar Verdadeiro deixa o personagem sentir o assunto de um Poneglyph sem ler o texto. Isso mexe no maior segredo do cenário, e o Mestre precisa querer isso na campanha.
